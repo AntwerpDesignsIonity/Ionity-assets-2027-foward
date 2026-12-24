@@ -1,0 +1,9 @@
+# Ionity Global (Pty) Ltd | AEDI | Policy 986 AED
+# RFC 9116 security.txt — Official Asset Directory
+Contact: mailto:ai@ionity.today
+Contact: mailto:info@ionity.today
+Expires: 2027-12-15T23:59:59.000Z
+Preferred-Languages: en, af
+Canonical: https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/.well-known/security.txt
+Policy: https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Brand-and-Licensing.html
+Acknowledgments: https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward
