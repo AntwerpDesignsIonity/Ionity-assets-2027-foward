@@ -1,0 +1,26 @@
+* text=auto eol=lf
+*.ans   -text
+*.bin   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.webp  binary
+*.avif  binary
+*.gif   binary
+*.ico   binary
+*.mp4   binary
+*.mp3   binary
+*.wav   binary
+*.zip   binary
+*.7z    binary
+*.gz    binary
+*.pdf   binary
+*.docx  binary
+*.jsonl linguist-generated=true
+*.tsv   linguist-generated=true
+derivatives/** linguist-generated=true
+external/**    linguist-vendored=true
+rag/**         linguist-generated=true
+# Ionity-Stickers-Emojis-ALL.zip (706 MB) exceeds GitHub's 100 MB file limit and the
+# account LFS budget, so it is published as a GitHub Release asset:
+# https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/releases/tag/assets-2027
