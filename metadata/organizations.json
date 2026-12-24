@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-15T16:22:33.503Z",
+  "governance": "Policy 986 AED",
+  "organizations": [
+    {
+      "login": "Ionity-Global-Pty-Ltd",
+      "name": "Ionity Global (Pty) Ltd",
+      "description": "www.ionity.co.za",
+      "blog": "www.ionity.co.za",
+      "location": "South Africa",
+      "public_repos": 32,
+      "html_url": "https://github.com/Ionity-Global-Pty-Ltd",
+      "avatar_url": "https://avatars.githubusercontent.com/u/301417800?v=4",
+      "local_avatar": "brand/org-avatars/ionity-global-pty-ltd-avatar.png",
+      "created_at": "2026-07-08T16:55:26Z"
+    },
+    {
+      "login": "Ionity-Global",
+      "name": "Ionity Global",
+      "description": "Offical Ionity | Ionity Global (Pty) Ltd Repo and relation.",
+      "blog": "https://www.ionity.co.za",
+      "location": "South Africa",
+      "public_repos": 28,
+      "html_url": "https://github.com/Ionity-Global",
+      "avatar_url": "https://avatars.githubusercontent.com/u/294956805?v=4",
+      "local_avatar": "brand/org-avatars/ionity-global-avatar.png",
+      "created_at": "2026-06-18T22:23:54Z"
+    },
+    {
+      "login": "Antwerp-Ecosystem-Designs-Ionity",
+      "name": "Ionity | Automated Ecosystems Design Intelegence ",
+      "description": "IoT | Ai | Dev | Creation | AioT | Development }| Hardware Software",
+      "blog": "www.ionity.world | www.ionity.live | www.ionty.today",
+      "location": "South Africa",
+      "public_repos": 29,
+      "html_url": "https://github.com/Antwerp-Ecosystem-Designs-Ionity",
+      "avatar_url": "https://avatars.githubusercontent.com/u/218375814?v=4",
+      "local_avatar": "brand/org-avatars/antwerp-ecosystem-designs-ionity-avatar.png",
+      "created_at": "2025-06-28T13:35:26Z"
+    }
+  ],
+  "founder_account": {
+    "login": "AntwerpDesignsIonity",
+    "name": "Johan Wilhelm van Antwerp // Antwerp  Ecosystems Designs Ionity ÆĐï",
+    "bio": "Solutionist | Tech-acholic | Design Engineer | South African\r\n\r\ngravatar.com/ionity\r\n\r\nHi, let us build!\r\n\r\nIoT, software, hardware, code, languages, math, tree",
+    "blog": "ionity.today",
+    "location": "Africa, global",
+    "public_repos": 152,
+    "html_url": "https://github.com/AntwerpDesignsIonity",
+    "orcid": "0009-0005-7181-0347",
+    "local_avatar": "brand/org-avatars/antwerpdesignsionity-avatar.png"
+  }
+}

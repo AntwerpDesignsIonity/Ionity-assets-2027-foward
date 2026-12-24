@@ -1,0 +1,17 @@
+{
+  "name": "Ionity Control Center",
+  "short_name": "ICC",
+  "description": "AEDi thermal intelligence, ARGB studio, local & cloud LLM core, RAG memory, DAQ/PdM pipelines and node fleet management. Ionity (Pty) Ltd | Antwerp Designs | AEDI.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0D1B2A",
+  "theme_color": "#00C6FF",
+  "lang": "en-ZA",
+  "categories": ["utilities", "productivity", "developer"],
+  "author": "Johan Wilhelm van Antwerp",
+  "icons": [
+    { "src": "/assets/icc-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

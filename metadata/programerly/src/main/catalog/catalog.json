@@ -1,0 +1,5794 @@
+{
+  "$schema": "./catalog.schema.json",
+  "meta": {
+    "title": "ProGramerly - Basic Coding Software for All",
+    "documentId": "DOC-2026-10-005",
+    "version": "1.5.0",
+    "governance": "Policy 986 AED",
+    "author": "Johan Wilhelm van Antwerp",
+    "organisation": "Ionity (Pty) Ltd | Antwerp Designs | AEDI",
+    "web": "https://www.ionity.today",
+    "updated": "2026-10-18"
+  },
+  "profiles": {
+    "full": {
+      "label": "Full Stack",
+      "desc": "Everything. Every app, every runtime, every SDK, every shell, comms and drives. Local AI is opt-in (tick AEDi local core). ~50-80 GB, 70-140 min.",
+      "recommended": true
+    },
+    "ai": {
+      "label": "AI Dev",
+      "desc": "Claude, Gemini, Codex, Copilot, MCP servers, Firebase, Node, Python, Git, VS Code. Local models are opt-in (tick AEDi local core). ~8-14 GB.",
+      "recommended": false
+    },
+    "minimal": {
+      "label": "Minimal",
+      "desc": "Git, Node, Python, VS Code, Chrome, PowerShell. ~4-8 GB.",
+      "recommended": false
+    },
+    "embedded": {
+      "label": "Maker & Embedded",
+      "desc": "Arduino IDE 2 + cores, PlatformIO, ESP-IDF, MicroPython, serial tools, KiCad, Pi Imager, VS Code with the embedded extension set, Python, Git. ~8-14 GB.",
+      "recommended": false
+    },
+    "custom": {
+      "label": "Custom",
+      "desc": "Nothing preselected. You pick.",
+      "recommended": false
+    }
+  },
+  "groups": [
+    {
+      "id": "bootstrap",
+      "label": "Package Managers",
+      "desc": "The engines everything else rides on - winget, Chocolatey, Homebrew, apt/dnf/pacman, Flatpak, snap."
+    },
+    {
+      "id": "vcs",
+      "label": "Source Control",
+      "desc": "Git, GitHub CLI, GitHub Desktop, GitKraken, lazygit - on Windows, macOS and Linux."
+    },
+    {
+      "id": "shells",
+      "label": "Shells & Terminal",
+      "desc": "All shells, updated."
+    },
+    {
+      "id": "runtimes",
+      "label": "Language Runtimes",
+      "desc": "Node (fnm + system + toolbelt), Bun, Deno, Python, .NET, Java, Go, Rust, C/C++."
+    },
+    {
+      "id": "ide",
+      "label": "IDEs & Editors",
+      "desc": "Visual Studio 2026, VS Code, Kiro, Cursor, Windsurf, Zed, JetBrains, Eclipse, Sublime, Android Studio, Unity, Godot."
+    },
+    {
+      "id": "apps",
+      "label": "Desktop Apps",
+      "desc": "Claude, Chrome, OBS, Canva, Obsidian, Notion, Miro, PowerToys, LibreOffice."
+    },
+    {
+      "id": "browser",
+      "label": "Browsers & Extensions",
+      "desc": "Chrome, Edge, Firefox Dev, ad blocking, Claude in Chrome."
+    },
+    {
+      "id": "comms",
+      "label": "Communication",
+      "desc": "WhatsApp, Teams, Zoom, Slack, Discord, Telegram, Signal. Installed, never signed in."
+    },
+    {
+      "id": "drives",
+      "label": "Cloud Drives & Sync",
+      "desc": "Google Drive, OneDrive, Dropbox, rclone. Installed - you sign in, ProGramerly never does."
+    },
+    {
+      "id": "ai",
+      "label": "AI CLIs & Models",
+      "desc": "Claude Code, Gemini CLI, Codex CLI, Copilot CLI, Ollama, LM Studio."
+    },
+    {
+      "id": "ml",
+      "label": "ML & AI Frameworks",
+      "desc": "Managed venv, PyTorch, TensorFlow, Transformers, LangChain."
+    },
+    {
+      "id": "mcp",
+      "label": "MCP Servers",
+      "desc": "Model Context Protocol servers Claude Desktop uses."
+    },
+    {
+      "id": "db",
+      "label": "Databases",
+      "desc": "SQLite, MongoDB, PostgreSQL, MySQL, SQL Server, Redis, clients."
+    },
+    {
+      "id": "web",
+      "label": "Web Stacks",
+      "desc": "Apache + MySQL + PHP, Laravel, Rails, Django, React, Express, .NET."
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile & Cross-platform",
+      "desc": "Flutter, Dart, Kotlin, Android SDK, React Native, Expo."
+    },
+    {
+      "id": "embedded",
+      "label": "Embedded & IoT",
+      "desc": "Arduino IDE 2 + cores, arduino-cli, PlatformIO, ESP-IDF, MicroPython, Thonny, serial terminals, Pi Imager."
+    },
+    {
+      "id": "maker",
+      "label": "Maker · CAD · PCB · 3D",
+      "desc": "Blender, FreeCAD, KiCad, PrusaSlicer, Cura."
+    },
+    {
+      "id": "apis",
+      "label": "APIs & Testing",
+      "desc": "Postman, Insomnia, HTTPie, Newman, OpenAPI tooling."
+    },
+    {
+      "id": "sdk",
+      "label": "SDKs / ADKs / Cloud",
+      "desc": "Android SDK, Google ADK, Firebase, Azure/AWS/GCP CLIs, n8n."
+    },
+    {
+      "id": "libs",
+      "label": "Core Libraries & Tools",
+      "desc": "Build tools, CLI utilities, formatters."
+    },
+    {
+      "id": "wsl",
+      "label": "WSL (Windows only)",
+      "desc": "Windows Subsystem for Linux: WSL 2, Ubuntu, Debian, and a ready dev toolchain inside it."
+    },
+    {
+      "id": "ionity",
+      "label": "Ionity / AEDI",
+      "desc": "archify (Ionity fork), brand assets, Policy 986 AED workspace."
+    }
+  ],
+  "items": [
+    {
+      "id": "winget",
+      "name": "winget (Windows Package Manager)",
+      "group": "bootstrap",
+      "desc": "Verifies winget is present; repairs the App Installer source if broken.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "elevate": true,
+      "win": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "winget --version",
+            "check": true
+          },
+          {
+            "type": "shell",
+            "cmd": "winget source update --disable-interactivity",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "chocolatey",
+      "name": "Chocolatey",
+      "group": "bootstrap",
+      "desc": "Fallback package engine for anything winget cannot resolve.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "elevate": true,
+      "win": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "if (-not (Get-Command choco -ErrorAction SilentlyContinue)) { Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1')) } else { choco --version }"
+          }
+        ]
+      }
+    },
+    {
+      "id": "homebrew",
+      "name": "Homebrew",
+      "group": "bootstrap",
+      "desc": "The macOS package engine. Installed non-interactively if missing.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "platforms": [
+        "mac"
+      ],
+      "mac": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "command -v brew >/dev/null 2>&1 || NONINTERACTIVE=1 /bin/bash -c \"$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)\""
+          },
+          {
+            "type": "shell",
+            "cmd": "eval \"$(/opt/homebrew/bin/brew shellenv 2>/dev/null || /usr/local/bin/brew shellenv)\" && brew update",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "xcode-clt",
+      "name": "Xcode Command Line Tools",
+      "group": "bootstrap",
+      "desc": "Apple's compiler toolchain. Required by Homebrew and most native builds.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "platforms": [
+        "mac"
+      ],
+      "mac": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "xcode-select -p >/dev/null 2>&1 || xcode-select --install",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "linux-pkg",
+      "name": "Linux package sources (apt/dnf/pacman + Flatpak + snap)",
+      "group": "bootstrap",
+      "desc": "Refreshes the native package index, installs Flatpak with the Flathub remote and snapd where the distro allows it. Every Linux item rides on this.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "platforms": [
+        "linux"
+      ],
+      "elevate": true,
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'if command -v apt-get >/dev/null; then sudo apt-get update; elif command -v dnf >/dev/null; then sudo dnf makecache; elif command -v pacman >/dev/null; then sudo pacman -Sy --noconfirm; elif command -v zypper >/dev/null; then sudo zypper refresh; fi'",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "sh -c 'if command -v apt-get >/dev/null; then sudo apt-get install -y flatpak curl wget ca-certificates gnupg; elif command -v dnf >/dev/null; then sudo dnf install -y flatpak curl wget; elif command -v pacman >/dev/null; then sudo pacman -S --noconfirm --needed flatpak curl wget; fi'",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "sh -c 'if command -v apt-get >/dev/null && ! command -v snap >/dev/null; then sudo apt-get install -y snapd; fi'",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "group": "vcs",
+      "desc": "Distributed version control. On Windows this also brings Git Bash.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "Git.Git"
+        ],
+        "choco": [
+          "git"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "git"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "git"
+        ],
+        "dnf": [
+          "git"
+        ],
+        "pacman": [
+          "git"
+        ]
+      }
+    },
+    {
+      "id": "gh-cli",
+      "name": "GitHub CLI",
+      "group": "vcs",
+      "desc": "gh - clone, PR, release and auth from the terminal.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "GitHub.cli"
+        ],
+        "choco": [
+          "gh"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "gh"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "gh"
+        ],
+        "dnf": [
+          "gh"
+        ],
+        "pacman": [
+          "github-cli"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "github-desktop",
+      "name": "GitHub Desktop",
+      "group": "vcs",
+      "desc": "GitHub Desktop - the graphical Git client. Windows and macOS from GitHub; Linux from the shiftkey community build (apt/rpm repo, Flatpak fallback).",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "GitHub.GitHubDesktop"
+        ],
+        "choco": [
+          "github-desktop"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "github"
+          ]
+        }
+      },
+      "linux": {
+        "pre": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'if command -v apt-get >/dev/null; then wget -qO- https://apt.packages.shiftkey.dev/gpg.key | gpg --dearmor | sudo tee /usr/share/keyrings/shiftkey-packages.gpg >/dev/null && echo \"deb [arch=amd64 signed-by=/usr/share/keyrings/shiftkey-packages.gpg] https://apt.packages.shiftkey.dev/ubuntu/ any main\" | sudo tee /etc/apt/sources.list.d/shiftkey-packages.list >/dev/null && sudo apt-get update; elif command -v dnf >/dev/null; then sudo rpm --import https://rpm.packages.shiftkey.dev/gpg.key && printf \"[shiftkey-packages]\\nname=GitHub Desktop\\nbaseurl=https://rpm.packages.shiftkey.dev/rpm/\\nenabled=1\\ngpgcheck=1\\nrepo_gpgcheck=1\\ngpgkey=https://rpm.packages.shiftkey.dev/gpg.key\\n\" | sudo tee /etc/yum.repos.d/shiftkey-packages.repo >/dev/null; fi'",
+            "allowFail": true
+          }
+        ],
+        "apt": [
+          "github-desktop"
+        ],
+        "dnf": [
+          "github-desktop"
+        ],
+        "flatpak": [
+          "io.github.shiftey.Desktop"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "git-lfs",
+      "name": "Git LFS",
+      "group": "vcs",
+      "desc": "Large file storage for binary assets.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "GitHub.GitLFS"
+        ],
+        "choco": [
+          "git-lfs"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "git-lfs"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "git-lfs"
+        ],
+        "dnf": [
+          "git-lfs"
+        ],
+        "pacman": [
+          "git-lfs"
+        ]
+      }
+    },
+    {
+      "id": "github-extras",
+      "name": "GitKraken + lazygit",
+      "group": "vcs",
+      "desc": "A GUI and a TUI for the day the terminal is not enough.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "git"
+      ],
+      "win": {
+        "winget": [
+          "Axosoft.GitKraken",
+          "JesseDuffield.lazygit"
+        ],
+        "choco": [
+          "gitkraken",
+          "lazygit"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "formula": [
+            "lazygit"
+          ],
+          "cask": [
+            "gitkraken"
+          ]
+        },
+        "allowPartial": true
+      },
+      "linux": {
+        "apt": [
+          "lazygit"
+        ],
+        "dnf": [
+          "lazygit"
+        ],
+        "pacman": [
+          "lazygit",
+          "gitkraken"
+        ],
+        "flatpak": [
+          "com.axosoft.GitKraken"
+        ],
+        "snap": [
+          "gitkraken --classic",
+          "lazygit-gm"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell 7+",
+      "group": "shells",
+      "desc": "Cross-platform PowerShell (pwsh). Sits alongside Windows PowerShell 5.1.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.PowerShell"
+        ],
+        "choco": [
+          "powershell-core"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "powershell"
+          ]
+        }
+      },
+      "linux": {
+        "snap": [
+          "powershell --classic"
+        ]
+      }
+    },
+    {
+      "id": "windows-terminal",
+      "name": "Windows Terminal",
+      "group": "shells",
+      "desc": "Tabbed terminal host for cmd, PowerShell, WSL and Git Bash.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.WindowsTerminal"
+        ],
+        "choco": [
+          "microsoft-windows-terminal"
+        ]
+      }
+    },
+    {
+      "id": "openssh",
+      "name": "OpenSSH (client + agent)",
+      "group": "shells",
+      "desc": "The ssh client, ssh-keygen and ssh-add, plus the ssh-agent service enabled so a passphrase-protected key is typed once per boot instead of once per push.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal"
+      ],
+      "platforms": [
+        "win",
+        "mac"
+      ],
+      "elevate": true,
+      "win": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "$c = Get-WindowsCapability -Online -Name 'OpenSSH.Client*' | Where-Object { $_.State -ne 'Installed' }; if ($c) { Add-WindowsCapability -Online -Name $c.Name | Out-Null }; (Get-Command ssh -ErrorAction Stop).Source"
+          },
+          {
+            "type": "shell",
+            "cmd": "Set-Service ssh-agent -StartupType Automatic; Start-Service ssh-agent; Write-Output \"ssh-agent: $((Get-Service ssh-agent).Status)\"",
+            "allowFail": true
+          }
+        ]
+      },
+      "mac": {
+        "brew": [
+          "openssh"
+        ]
+      }
+    },
+    {
+      "id": "nushell",
+      "name": "Nushell",
+      "group": "shells",
+      "desc": "Structured-data shell. Good for pipelines that carry tables, not text.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Nushell.Nushell"
+        ],
+        "choco": [
+          "nushell"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "nushell"
+        ]
+      },
+      "linux": {
+        "pacman": [
+          "nushell"
+        ],
+        "snap": [
+          "nushell --classic"
+        ]
+      }
+    },
+    {
+      "id": "oh-my-posh",
+      "name": "Oh My Posh",
+      "group": "shells",
+      "desc": "Prompt theme engine for every shell.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "JanDeDobbeleer.OhMyPosh"
+        ],
+        "choco": [
+          "oh-my-posh"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "oh-my-posh"
+        ]
+      }
+    },
+    {
+      "id": "starship",
+      "name": "Starship prompt",
+      "group": "shells",
+      "desc": "Minimal, fast, cross-shell prompt.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Starship.Starship"
+        ],
+        "choco": [
+          "starship"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "starship"
+        ]
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "curl -sS https://starship.rs/install.sh | sh -s -- -y"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shell-update",
+      "name": "Update all shells & package sources",
+      "group": "shells",
+      "desc": "winget source update + choco upgrade all / brew update && brew upgrade.",
+      "profiles": [
+        "full"
+      ],
+      "elevate": true,
+      "win": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "winget upgrade --all --silent --accept-package-agreements --accept-source-agreements",
+            "allowFail": true
+          }
+        ]
+      },
+      "mac": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "brew update && brew upgrade",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "node",
+      "name": "Node.js (LTS + Latest via fnm)",
+      "group": "runtimes",
+      "desc": "fnm version manager, then Node LTS and Node Latest, LTS set as default.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal"
+      ],
+      "win": {
+        "winget": [
+          "Schniz.fnm"
+        ],
+        "choco": [
+          "fnm"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "fnm install --lts",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "fnm install latest",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "fnm default lts-latest",
+            "allowFail": true
+          }
+        ]
+      },
+      "mac": {
+        "brew": [
+          "fnm"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "eval \"$(fnm env)\" && fnm install --lts && fnm install latest && fnm default lts-latest",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "node-system",
+      "name": "Node.js LTS (system install)",
+      "group": "runtimes",
+      "desc": "A plain system Node so global CLIs work even before fnm is on PATH.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "OpenJS.NodeJS.LTS"
+        ],
+        "choco": [
+          "nodejs-lts"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "node"
+        ]
+      },
+      "linux": {
+        "pre": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'if command -v apt-get >/dev/null; then curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -; fi'",
+            "allowFail": true
+          }
+        ],
+        "apt": [
+          "nodejs"
+        ],
+        "dnf": [
+          "nodejs",
+          "npm"
+        ],
+        "pacman": [
+          "nodejs",
+          "npm"
+        ]
+      }
+    },
+    {
+      "id": "pnpm-yarn",
+      "name": "pnpm, Yarn, npm-check-updates",
+      "group": "runtimes",
+      "desc": "The other JS package managers plus a dependency upgrader.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "npm": [
+        "pnpm",
+        "yarn",
+        "npm-check-updates"
+      ]
+    },
+    {
+      "id": "node-toolbelt",
+      "name": "Node toolbelt (pm2, nodemon, vite, tsx, eslint, prettier, ncu, serve)",
+      "group": "runtimes",
+      "desc": "The globals every Node project reaches for: process manager, watcher, bundler, TS runner, linter, formatter, dependency updater, static server.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "npm": [
+        "pm2",
+        "nodemon",
+        "vite",
+        "tsx",
+        "eslint",
+        "prettier",
+        "npm-check-updates",
+        "serve",
+        "http-server",
+        "concurrently",
+        "dotenv-cli"
+      ]
+    },
+    {
+      "id": "bun-deno",
+      "name": "Bun + Deno",
+      "group": "runtimes",
+      "desc": "The two other JavaScript runtimes.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Oven-sh.Bun",
+          "DenoLand.Deno"
+        ],
+        "choco": [
+          "bun",
+          "deno"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "oven-sh/bun/bun",
+          "deno"
+        ],
+        "allowPartial": true,
+        "pre": [
+          {
+            "type": "shell",
+            "cmd": "brew tap oven-sh/bun",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "electron",
+      "name": "Electron + Electron Builder + Forge",
+      "group": "runtimes",
+      "desc": "Desktop app stack (this installer is built on it).",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "npm": [
+        "electron",
+        "electron-builder",
+        "@electron-forge/cli"
+      ]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript + tsx + ESLint + Prettier",
+      "group": "runtimes",
+      "desc": "The standard TS toolchain, installed globally.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "npm": [
+        "typescript",
+        "tsx",
+        "eslint",
+        "prettier"
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python 3 (latest + 3.12)",
+      "group": "runtimes",
+      "desc": "Latest CPython plus 3.12 for compatibility, with py launcher on Windows.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "Python.Python.3.13",
+          "Python.Python.3.12"
+        ],
+        "choco": [
+          "python"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "winCmd": "py -3 -m pip install --upgrade pip setuptools wheel",
+            "cmd": "python3 -m pip install --upgrade pip setuptools wheel",
+            "allowFail": true
+          }
+        ]
+      },
+      "mac": {
+        "brew": [
+          "python@3.13",
+          "python@3.12"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "python3 -m pip install --upgrade --break-system-packages pip setuptools wheel",
+            "allowFail": true
+          }
+        ]
+      },
+      "linux": {
+        "apt": [
+          "python3",
+          "python3-pip",
+          "python3-venv",
+          "python3-dev"
+        ],
+        "dnf": [
+          "python3",
+          "python3-pip",
+          "python3-devel"
+        ],
+        "pacman": [
+          "python",
+          "python-pip"
+        ]
+      }
+    },
+    {
+      "id": "python-tooling",
+      "name": "uv, pipx, poetry, ruff",
+      "group": "runtimes",
+      "desc": "Modern Python packaging and lint stack.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "win": {
+        "winget": [
+          "astral-sh.uv"
+        ],
+        "choco": [
+          "uv"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "py -3 -m pip install --user pipx poetry ruff",
+            "allowFail": true
+          }
+        ]
+      },
+      "mac": {
+        "brew": [
+          "uv",
+          "pipx",
+          "poetry",
+          "ruff"
+        ]
+      }
+    },
+    {
+      "id": "dotnet",
+      "name": ".NET SDK (all supported LTS + current)",
+      "group": "runtimes",
+      "desc": ".NET 10, 9 and 8 SDKs side by side, plus the ASP.NET runtimes.",
+      "profiles": [
+        "full",
+        "minimal"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.DotNet.SDK.10",
+          "Microsoft.DotNet.SDK.9",
+          "Microsoft.DotNet.SDK.8"
+        ],
+        "choco": [
+          "dotnet-sdk"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "dotnet-sdk"
+          ]
+        }
+      },
+      "linux": {
+        "apt": [
+          "dotnet-sdk-8.0"
+        ],
+        "dnf": [
+          "dotnet-sdk-8.0"
+        ],
+        "pacman": [
+          "dotnet-sdk"
+        ],
+        "snap": [
+          "dotnet-sdk --classic"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "dotnet-framework",
+      "name": ".NET Framework 4.8 Dev Pack",
+      "group": "runtimes",
+      "desc": "Legacy Framework targeting pack for older Windows projects.",
+      "profiles": [
+        "full"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.DotNet.Framework.DeveloperPack_4"
+        ],
+        "choco": [
+          "netfx-4.8-devpack"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "java",
+      "name": "Java JDK (Temurin 21 LTS + 17 LTS)",
+      "group": "runtimes",
+      "desc": "Eclipse Temurin OpenJDK builds.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "EclipseAdoptium.Temurin.21.JDK",
+          "EclipseAdoptium.Temurin.17.JDK"
+        ],
+        "choco": [
+          "temurin21"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "temurin@21",
+            "temurin@17"
+          ]
+        }
+      },
+      "linux": {
+        "apt": [
+          "openjdk-21-jdk",
+          "openjdk-17-jdk"
+        ],
+        "dnf": [
+          "java-21-openjdk-devel",
+          "java-17-openjdk-devel"
+        ],
+        "pacman": [
+          "jdk21-openjdk",
+          "jdk17-openjdk"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "group": "runtimes",
+      "desc": "The Go toolchain.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "GoLang.Go"
+        ],
+        "choco": [
+          "golang"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "go"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "golang-go"
+        ],
+        "dnf": [
+          "golang"
+        ],
+        "pacman": [
+          "go"
+        ],
+        "snap": [
+          "go --classic"
+        ]
+      }
+    },
+    {
+      "id": "rust",
+      "name": "Rust (rustup)",
+      "group": "runtimes",
+      "desc": "rustup, cargo and the stable toolchain.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Rustlang.Rustup"
+        ],
+        "choco": [
+          "rustup.install"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "rustup default stable",
+            "allowFail": true
+          }
+        ]
+      },
+      "mac": {
+        "brew": [
+          "rustup"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "rustup-init -y --no-modify-path || rustup default stable",
+            "allowFail": true
+          }
+        ]
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --no-modify-path"
+          },
+          {
+            "type": "shell",
+            "cmd": "$HOME/.cargo/bin/rustup default stable",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpp",
+      "name": "C/C++ toolchain (LLVM, CMake, Ninja)",
+      "group": "runtimes",
+      "desc": "Clang/LLVM, CMake and Ninja. MSVC comes with Visual Studio.",
+      "profiles": [
+        "full",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "LLVM.LLVM",
+          "Kitware.CMake",
+          "Ninja-build.Ninja"
+        ],
+        "choco": [
+          "llvm",
+          "cmake",
+          "ninja"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "llvm",
+          "cmake",
+          "ninja"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "build-essential",
+          "clang",
+          "lldb",
+          "cmake",
+          "ninja-build",
+          "gdb"
+        ],
+        "dnf": [
+          "gcc",
+          "gcc-c++",
+          "clang",
+          "lldb",
+          "cmake",
+          "ninja-build",
+          "gdb"
+        ],
+        "pacman": [
+          "base-devel",
+          "clang",
+          "lldb",
+          "cmake",
+          "ninja",
+          "gdb"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "ruby-php",
+      "name": "Ruby & PHP",
+      "group": "runtimes",
+      "desc": "Rounds out the mainstream scripting languages.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "RubyInstallerTeam.Ruby.3.3",
+          "PHP.PHP.8.3"
+        ],
+        "choco": [
+          "ruby",
+          "php"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "ruby",
+          "php"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "ruby-full",
+          "php-cli",
+          "php-mbstring",
+          "php-xml",
+          "php-curl",
+          "composer"
+        ],
+        "dnf": [
+          "ruby",
+          "php-cli",
+          "composer"
+        ],
+        "pacman": [
+          "ruby",
+          "php",
+          "composer"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "group": "ide",
+      "desc": "The editor. Extensions are installed in a follow-up step.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.VisualStudioCode"
+        ],
+        "choco": [
+          "vscode"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "visual-studio-code"
+          ]
+        }
+      },
+      "linux": {
+        "pre": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'if command -v apt-get >/dev/null; then wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor | sudo tee /usr/share/keyrings/microsoft.gpg >/dev/null && echo \"deb [arch=amd64,arm64 signed-by=/usr/share/keyrings/microsoft.gpg] https://packages.microsoft.com/repos/code stable main\" | sudo tee /etc/apt/sources.list.d/vscode.list >/dev/null && sudo apt-get update; elif command -v dnf >/dev/null; then sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc && printf \"[code]\\nname=Visual Studio Code\\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\\nenabled=1\\ngpgcheck=1\\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc\\n\" | sudo tee /etc/yum.repos.d/vscode.repo >/dev/null; fi'",
+            "allowFail": true
+          }
+        ],
+        "apt": [
+          "code"
+        ],
+        "dnf": [
+          "code"
+        ],
+        "flatpak": [
+          "com.visualstudio.code"
+        ],
+        "snap": [
+          "code --classic"
+        ]
+      }
+    },
+    {
+      "id": "vscode-insiders",
+      "name": "Visual Studio Code Insiders",
+      "group": "ide",
+      "desc": "The nightly VS Code build, installed beside stable as `code-insiders`. Same settings sync, separate extensions.",
+      "profiles": [],
+      "win": {
+        "winget": [
+          "Microsoft.VisualStudioCode.Insiders"
+        ],
+        "choco": [
+          "vscode-insiders"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "visual-studio-code@insiders"
+          ]
+        }
+      },
+      "linux": {
+        "snap": [
+          "code-insiders --classic"
+        ]
+      }
+    },
+    {
+      "id": "vscode-extensions",
+      "name": "VS Code extension pack (critical set)",
+      "group": "ide",
+      "desc": "Every language server, debugger, database client, cloud tool and AI assistant a mixed stack needs - 57 extensions, installed with --force so a re-run repairs a broken one.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "vscode"
+      ],
+      "steps": [
+        {
+          "type": "vscodeExt",
+          "ids": [
+            "ms-python.python",
+            "ms-python.vscode-pylance",
+            "ms-python.debugpy",
+            "charliermarsh.ruff",
+            "ms-toolsai.jupyter",
+            "ms-dotnettools.csharp",
+            "ms-dotnettools.csdevkit",
+            "ms-vscode.cpptools-extension-pack",
+            "ms-vscode.cmake-tools",
+            "twxs.cmake",
+            "ms-vscode.makefile-tools",
+            "golang.go",
+            "rust-lang.rust-analyzer",
+            "vscjava.vscode-java-pack",
+            "fwcd.kotlin",
+            "Dart-Code.dart-code",
+            "Dart-Code.flutter",
+            "bmewburn.vscode-intelephense-client",
+            "Shopify.ruby-lsp",
+            "dbaeumer.vscode-eslint",
+            "esbenp.prettier-vscode",
+            "bradlc.vscode-tailwindcss",
+            "dsznajder.es7-react-js-snippets",
+            "ritwickdey.LiveServer",
+            "ms-azuretools.vscode-docker",
+            "ms-azuretools.vscode-azurefunctions",
+            "ms-azuretools.vscode-azureresourcegroups",
+            "ms-kubernetes-tools.vscode-kubernetes-tools",
+            "ms-vscode-remote.remote-wsl",
+            "ms-vscode-remote.remote-ssh",
+            "ms-vscode-remote.remote-containers",
+            "ms-vscode.powershell",
+            "ms-mssql.mssql",
+            "mongodb.mongodb-vscode",
+            "ckolkman.vscode-postgres",
+            "cweijan.vscode-mysql-client2",
+            "humao.rest-client",
+            "rangav.vscode-thunder-client",
+            "platformio.platformio-ide",
+            "espressif.esp-idf-extension",
+            "eamodio.gitlens",
+            "GitHub.vscode-pull-request-github",
+            "GitHub.vscode-github-actions",
+            "anthropic.claude-code",
+            "continue.continue",
+            "saoudrizwan.claude-dev",
+            "RooVeterinaryInc.roo-cline",
+            "redhat.vscode-yaml",
+            "tamasfe.even-better-toml",
+            "yzhang.markdown-all-in-one",
+            "streetsidesoftware.code-spell-checker",
+            "EditorConfig.EditorConfig",
+            "usernamehw.errorlens",
+            "PKief.material-icon-theme",
+            "ms-vscode.hexeditor",
+            "mechatroner.rainbow-csv",
+            "Gruntfuggly.todo-tree",
+            "GitHub.copilot",
+            "GitHub.copilot-chat",
+            "Google.geminicodeassist",
+            "GoogleCloudTools.firebase-dataconnect-vscode",
+            "toba.vsfire"
+          ],
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "visual-studio",
+      "name": "Visual Studio Community 2026",
+      "group": "ide",
+      "desc": "The full Microsoft IDE, current release. Workloads: .NET desktop, ASP.NET & web, C++ desktop, Node.js, Azure, .NET MAUI, Python, Unity game dev, plus the recommended components. Large download (~15-30 GB). Falls back to the 2022 package if the 2026 manifest is not reachable.",
+      "profiles": [
+        "full"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "elevate": true,
+      "win": {
+        "winget": [
+          "Microsoft.VisualStudio.Community",
+          "Microsoft.VisualStudio.2022.Community"
+        ],
+        "wingetArgs": "--override \"--quiet --wait --norestart --add Microsoft.VisualStudio.Workload.ManagedDesktop --add Microsoft.VisualStudio.Workload.NetWeb --add Microsoft.VisualStudio.Workload.NativeDesktop --add Microsoft.VisualStudio.Workload.Node --add Microsoft.VisualStudio.Workload.Azure --add Microsoft.VisualStudio.Workload.NetCrossPlat --add Microsoft.VisualStudio.Workload.Python --add Microsoft.VisualStudio.Workload.ManagedGame --add Microsoft.VisualStudio.Component.Git --includeRecommended\"",
+        "choco": [
+          "visualstudio2026community",
+          "visualstudio2022community"
+        ],
+        "allowPartial": true,
+        "stopOnFirstSuccess": true
+      }
+    },
+    {
+      "id": "visual-studio-2022",
+      "name": "Visual Studio Community 2022 (side by side)",
+      "group": "ide",
+      "desc": "The previous major release, for solutions and extensions that still pin 2022. Installs beside 2026 with the same workload set. Pick this only if you need it - it is another ~15-25 GB.",
+      "profiles": [],
+      "platforms": [
+        "win"
+      ],
+      "elevate": true,
+      "win": {
+        "winget": [
+          "Microsoft.VisualStudio.2022.Community"
+        ],
+        "wingetArgs": "--override \"--quiet --wait --norestart --add Microsoft.VisualStudio.Workload.ManagedDesktop --add Microsoft.VisualStudio.Workload.NetWeb --add Microsoft.VisualStudio.Workload.NativeDesktop --add Microsoft.VisualStudio.Workload.Node --add Microsoft.VisualStudio.Workload.Azure --add Microsoft.VisualStudio.Workload.NetCrossPlat --includeRecommended\"",
+        "choco": [
+          "visualstudio2022community"
+        ]
+      }
+    },
+    {
+      "id": "vs-buildtools",
+      "name": "Visual Studio Build Tools",
+      "group": "ide",
+      "desc": "MSVC compiler, Windows SDK and CMake without the full IDE. Needed by node-gyp, native npm modules, Rust MSVC targets and PlatformIO on Windows. 2022 Build Tools are what node-gyp expects; the 2026 package is tried first and 2022 is kept as the fallback.",
+      "profiles": [
+        "full",
+        "ai",
+        "embedded"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "elevate": true,
+      "win": {
+        "winget": [
+          "Microsoft.VisualStudio.2022.BuildTools"
+        ],
+        "wingetArgs": "--override \"--quiet --wait --norestart --add Microsoft.VisualStudio.Workload.VCTools --add Microsoft.VisualStudio.Component.VC.CMake.Project --includeRecommended\"",
+        "choco": [
+          "visualstudio2022buildtools"
+        ]
+      }
+    },
+    {
+      "id": "android-studio",
+      "name": "Android Studio + Android SDK",
+      "group": "ide",
+      "desc": "Android IDE, SDK, platform tools and emulator.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Google.AndroidStudio"
+        ],
+        "choco": [
+          "androidstudio"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "android-studio"
+          ]
+        }
+      },
+      "linux": {
+        "flatpak": [
+          "com.google.AndroidStudio"
+        ],
+        "snap": [
+          "android-studio --classic"
+        ]
+      }
+    },
+    {
+      "id": "claude-desktop",
+      "name": "Claude Desktop",
+      "group": "apps",
+      "desc": "Anthropic's desktop client. MCP servers configure into this.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "Anthropic.Claude"
+        ],
+        "choco": [
+          "claude"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "claude"
+          ]
+        }
+      }
+    },
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "group": "browser",
+      "desc": "Browser. Also the host for the Claude in Chrome extension.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "Google.Chrome"
+        ],
+        "choco": [
+          "googlechrome"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "google-chrome"
+          ]
+        }
+      },
+      "linux": {
+        "flatpak": [
+          "com.google.Chrome"
+        ],
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'if command -v apt-get >/dev/null; then wget -qO /tmp/chrome.deb https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb && sudo apt-get install -y /tmp/chrome.deb; elif command -v dnf >/dev/null; then sudo dnf install -y https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm; else exit 3; fi'",
+            "allowFail": true
+          }
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "group": "apps",
+      "desc": "Screen recording and streaming.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "OBSProject.OBSStudio"
+        ],
+        "choco": [
+          "obs-studio"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "obs"
+          ]
+        }
+      },
+      "linux": {
+        "apt": [
+          "obs-studio"
+        ],
+        "dnf": [
+          "obs-studio"
+        ],
+        "pacman": [
+          "obs-studio"
+        ],
+        "flatpak": [
+          "com.obsproject.Studio"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "group": "apps",
+      "desc": "Design app.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Canva.Canva"
+        ],
+        "choco": [
+          "canva"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "canva"
+          ]
+        }
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "group": "apps",
+      "desc": "Local-first markdown knowledge base.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "win": {
+        "winget": [
+          "Obsidian.Obsidian"
+        ],
+        "choco": [
+          "obsidian"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "obsidian"
+          ]
+        }
+      },
+      "linux": {
+        "flatpak": [
+          "md.obsidian.Obsidian"
+        ],
+        "snap": [
+          "obsidian --classic"
+        ]
+      }
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "group": "apps",
+      "desc": "Workspace and docs.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Notion.Notion"
+        ],
+        "choco": [
+          "notion"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "notion"
+          ]
+        }
+      },
+      "linux": {
+        "snap": [
+          "notion-snap-reborn"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "miro",
+      "name": "Miro (MIRA)",
+      "group": "apps",
+      "desc": "Collaborative whiteboard desktop client.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Miro.Miro"
+        ],
+        "choco": [
+          "miro"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "miro"
+          ]
+        }
+      }
+    },
+    {
+      "id": "docker",
+      "name": "Docker Desktop",
+      "group": "apps",
+      "desc": "Containers. Several MCP servers ship as container images.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "elevate": true,
+      "win": {
+        "winget": [
+          "Docker.DockerDesktop"
+        ],
+        "choco": [
+          "docker-desktop"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "docker"
+          ]
+        }
+      },
+      "linux": {
+        "apt": [
+          "docker.io",
+          "docker-compose-v2",
+          "docker-buildx"
+        ],
+        "dnf": [
+          "moby-engine",
+          "docker-compose"
+        ],
+        "pacman": [
+          "docker",
+          "docker-compose",
+          "docker-buildx"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "sudo systemctl enable --now docker",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "sudo usermod -aG docker $USER",
+            "allowFail": true
+          }
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "7zip",
+      "name": "7-Zip / Keka",
+      "group": "apps",
+      "desc": "Archive tool.",
+      "profiles": [
+        "full",
+        "minimal"
+      ],
+      "win": {
+        "winget": [
+          "7zip.7zip"
+        ],
+        "choco": [
+          "7zip"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "keka"
+          ]
+        }
+      },
+      "linux": {
+        "apt": [
+          "7zip",
+          "p7zip-full"
+        ],
+        "dnf": [
+          "p7zip",
+          "p7zip-plugins"
+        ],
+        "pacman": [
+          "p7zip"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "powertoys",
+      "name": "Microsoft PowerToys",
+      "group": "apps",
+      "platforms": [
+        "win"
+      ],
+      "desc": "FancyZones, PowerRename, Run, Color Picker, Always on Top.",
+      "profiles": [
+        "full",
+        "minimal"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.PowerToys"
+        ],
+        "choco": [
+          "powertoys"
+        ]
+      }
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "group": "apps",
+      "desc": "Writer, Calc, Impress - and the headless converter the document pipeline uses (docx -> pdf).",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "TheDocumentFoundation.LibreOffice"
+        ],
+        "choco": [
+          "libreoffice-fresh"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "libreoffice"
+          ]
+        }
+      },
+      "linux": {
+        "apt": [
+          "libreoffice"
+        ],
+        "dnf": [
+          "libreoffice"
+        ],
+        "pacman": [
+          "libreoffice-fresh"
+        ],
+        "flatpak": [
+          "org.libreoffice.LibreOffice"
+        ]
+      }
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code CLI",
+      "group": "ai",
+      "desc": "Anthropic's agentic coding CLI. Pair it with 'Claude Code ⇄ GitHub relations' for the repo workflow.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "Anthropic.ClaudeCode"
+        ],
+        "npm": [
+          "@anthropic-ai/claude-code"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "claude-code"
+          ]
+        },
+        "npm": [
+          "@anthropic-ai/claude-code"
+        ],
+        "allowPartial": true
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "curl -fsSL https://claude.ai/install.sh | bash",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen-code",
+      "name": "Qwen Code CLI",
+      "group": "ai",
+      "desc": "Alibaba's open-source terminal coding agent (Qwen3-Coder).",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "npm": [
+        "@qwen-code/qwen-code"
+      ]
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "group": "ai",
+      "desc": "Google's terminal agent (@google/gemini-cli). Sign in later with `gemini` - nothing is linked by ProGramerly.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "npm": [
+        "@google/gemini-cli"
+      ]
+    },
+    {
+      "id": "codex-cli",
+      "name": "OpenAI Codex CLI",
+      "group": "ai",
+      "desc": "OpenAI's terminal agent. winget build on Windows, npm everywhere.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "win": {
+        "winget": [
+          "OpenAI.Codex"
+        ],
+        "npm": [
+          "@openai/codex"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "npm": [
+          "@openai/codex"
+        ]
+      }
+    },
+    {
+      "id": "kiro-cli",
+      "name": "Kiro CLI (kiro-cli)",
+      "group": "ai",
+      "desc": "Amazon's terminal agent, installed with Kiro's own script: Windows `irm https://cli.kiro.dev/install.ps1 | iex`, macOS/Linux `curl -fsSL https://cli.kiro.dev/install | bash`. Binary is `kiro-cli`; run `kiro-cli` once to sign in, `kiro-cli doctor` to check it.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "win": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "irm 'https://cli.kiro.dev/install.ps1' | iex"
+          },
+          {
+            "type": "shell",
+            "cmd": "$p = @(\"$env:LOCALAPPDATA\\Programs\\kiro-cli\\kiro-cli.exe\", \"$env:USERPROFILE\\.kiro\\bin\\kiro-cli.exe\", \"$env:LOCALAPPDATA\\kiro-cli\\kiro-cli.exe\") | Where-Object { Test-Path $_ } | Select-Object -First 1; if ($p) { & $p --version } else { kiro-cli --version }",
+            "allowFail": true
+          }
+        ]
+      },
+      "mac": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "curl -fsSL https://cli.kiro.dev/install | bash"
+          },
+          {
+            "type": "shell",
+            "cmd": "~/.local/bin/kiro-cli --version || kiro-cli --version",
+            "allowFail": true
+          }
+        ]
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "curl -fsSL https://cli.kiro.dev/install | bash"
+          },
+          {
+            "type": "shell",
+            "cmd": "~/.local/bin/kiro-cli --version || kiro-cli --version",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "copilot-cli",
+      "name": "GitHub Copilot CLI",
+      "group": "ai",
+      "desc": "GitHub Copilot in the terminal (@github/copilot). Sign in later with `copilot` - never by ProGramerly.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "node-system",
+        "gh-cli"
+      ],
+      "npm": [
+        "@github/copilot"
+      ]
+    },
+    {
+      "id": "claude-code-github",
+      "name": "Claude Code ⇄ GitHub relations",
+      "group": "ai",
+      "desc": "Everything Claude Code needs to work a GitHub repo: git, gh, the official claude-code-action workflow template cloned into the dev root, and a version check of each. No token, no login.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "git",
+        "gh-cli",
+        "claude-code"
+      ],
+      "steps": [
+        {
+          "type": "gitClone",
+          "repo": "https://github.com/anthropics/claude-code-action.git",
+          "dest": "claude-code-action",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "claude --version",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "gh --version",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "git --version",
+          "allowFail": true
+        }
+      ],
+      "allowPartial": true
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "group": "ai",
+      "desc": "Run open models locally. Qwen, Llama, Mistral, DeepSeek.",
+      "profiles": [],
+      "win": {
+        "winget": [
+          "Ollama.Ollama"
+        ],
+        "choco": [
+          "ollama"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "ollama"
+          ]
+        }
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "curl -fsSL https://ollama.com/install.sh | sh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ollama-small",
+      "name": "Local AI starter model (llama3.2:1b, ~1.3 GB)",
+      "group": "ai",
+      "desc": "The small model the Command Center copilot uses by default. Runs on CPU, answers in seconds on a laptop, and is enough for health briefs, checklists and log triage without leaving the machine.",
+      "profiles": [],
+      "dependsOn": [
+        "ollama"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "ollama pull llama3.2:1b",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "ollama-models",
+      "name": "Pull starter models (coder, chat, reasoning, embeddings, vision)",
+      "group": "ai",
+      "desc": "qwen2.5-coder for code, llama3.2 for chat, deepseek-r1 for reasoning, nomic-embed-text for embeddings and llava for vision. Roughly 12 GB.",
+      "profiles": [],
+      "dependsOn": [
+        "ollama"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "ollama pull qwen2.5-coder:7b",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "ollama pull llama3.2:3b",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "ollama pull deepseek-r1:7b",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "ollama pull nomic-embed-text",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "ollama pull llava:7b",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "group": "ai",
+      "desc": "GUI for running and serving local models (the closest thing to a 'Qwen Studio').",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "win": {
+        "winget": [
+          "ElementLabs.LMStudio"
+        ],
+        "choco": [
+          "lmstudio"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "lm-studio"
+          ]
+        }
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'mkdir -p $HOME/.local/bin && curl -fsSL -o $HOME/.local/bin/LM-Studio.AppImage \"https://installers.lmstudio.ai/linux/x64/latest/LM-Studio-latest-x64.AppImage\" && chmod +x $HOME/.local/bin/LM-Studio.AppImage'",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "mcp-runtime",
+      "name": "MCP runtime prerequisites",
+      "group": "mcp",
+      "desc": "uvx and npx must be on PATH for MCP servers to launch.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "node-system",
+        "python-tooling"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "npx --version",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "uvx --version",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "mcp-servers",
+      "name": "MCP servers (filesystem, memory, git, fetch, time, playwright, context7, firebase, desktop-commander)",
+      "group": "mcp",
+      "desc": "Pre-caches the reference MCP servers so Claude Desktop launches them instantly.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "mcp-runtime"
+      ],
+      "npm": [
+        "@modelcontextprotocol/server-filesystem",
+        "@modelcontextprotocol/server-memory",
+        "@modelcontextprotocol/server-sequential-thinking",
+        "@modelcontextprotocol/server-everything",
+        "@playwright/mcp",
+        "@upstash/context7-mcp",
+        "@wonderwhy-er/desktop-commander"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "uvx --help >/dev/null 2>&1 && uvx --from mcp-server-git mcp-server-git --help",
+          "winCmd": "uvx --from mcp-server-git mcp-server-git --help",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "uvx mcp-server-fetch --help",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "uvx mcp-server-time --help",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "npx -y firebase-tools@latest --version",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "mcp-config",
+      "name": "Write claude_desktop_config.json",
+      "group": "mcp",
+      "desc": "Merges the installed MCP servers into Claude Desktop's config. Existing entries are preserved; a .bak is written first.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "mcp-servers"
+      ],
+      "steps": [
+        {
+          "type": "mcpConfig"
+        }
+      ]
+    },
+    {
+      "id": "mcp-config-ides",
+      "name": "Write MCP config for Kiro, Cursor, Windsurf and Claude Code",
+      "group": "mcp",
+      "desc": "Merges the same MCP server set into each IDE's own config - ~/.kiro/settings/mcp.json, ~/.cursor/mcp.json, ~/.codeium/windsurf/mcp_config.json and the user scope of ~/.claude.json. Existing entries are kept; a .bak is written first. Nothing is signed in.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "mcp-servers"
+      ],
+      "steps": [
+        {
+          "type": "mcpConfig",
+          "target": "kiro"
+        },
+        {
+          "type": "mcpConfig",
+          "target": "cursor"
+        },
+        {
+          "type": "mcpConfig",
+          "target": "windsurf"
+        },
+        {
+          "type": "mcpConfig",
+          "target": "claude-code"
+        }
+      ]
+    },
+    {
+      "id": "cloud-clis",
+      "name": "Azure CLI, AWS CLI, Google Cloud CLI",
+      "group": "sdk",
+      "desc": "The three cloud command lines.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.AzureCLI",
+          "Amazon.AWSCLI",
+          "Google.CloudSDK"
+        ],
+        "choco": [
+          "azure-cli",
+          "awscli",
+          "gcloudsdk"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "azure-cli",
+          "awscli"
+        ],
+        "brewCask": [
+          "google-cloud-sdk"
+        ]
+      }
+    },
+    {
+      "id": "google-adk",
+      "name": "Google ADK (Agent Development Kit)",
+      "group": "sdk",
+      "desc": "Python agent framework: pip install google-adk.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "python"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "py -3 -m pip install --user google-adk",
+          "macCmd": "python3 -m pip install --user google-adk --break-system-packages",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "ai-sdks",
+      "name": "AI SDKs (Anthropic, OpenAI, Google GenAI)",
+      "group": "sdk",
+      "desc": "Python and Node SDKs for the major model providers.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "python",
+        "node-system"
+      ],
+      "npm": [
+        "@anthropic-ai/sdk",
+        "openai",
+        "@google/genai",
+        "ai"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "py -3 -m pip install --user anthropic openai google-genai mcp",
+          "macCmd": "python3 -m pip install --user anthropic openai google-genai mcp --break-system-packages",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "windows-sdk",
+      "name": "Windows SDK",
+      "group": "sdk",
+      "desc": "Headers, libs and tools for native Windows development.",
+      "profiles": [
+        "full"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "elevate": true,
+      "win": {
+        "winget": [
+          "Microsoft.WindowsSDK.10.0.26100"
+        ],
+        "choco": [
+          "windows-sdk-10-version-2004-all"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "cli-tools",
+      "name": "CLI toolbelt (jq, ripgrep, fzf, curl, wget, fd, bat, delta)",
+      "group": "libs",
+      "desc": "The utilities every other script assumes you have.",
+      "profiles": [
+        "full",
+        "ai",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "jqlang.jq",
+          "BurntSushi.ripgrep.MSVC",
+          "junegunn.fzf",
+          "cURL.cURL",
+          "JernejSimoncic.Wget",
+          "sharkdp.fd",
+          "sharkdp.bat",
+          "dandavison.delta"
+        ],
+        "choco": [
+          "jq",
+          "ripgrep",
+          "fzf",
+          "curl",
+          "wget",
+          "fd",
+          "bat",
+          "delta"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "jq",
+          "ripgrep",
+          "fzf",
+          "curl",
+          "wget",
+          "fd",
+          "bat",
+          "git-delta"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "jq",
+          "ripgrep",
+          "fzf",
+          "curl",
+          "wget",
+          "fd-find",
+          "bat",
+          "git-delta",
+          "htop",
+          "tmux",
+          "unzip"
+        ],
+        "dnf": [
+          "jq",
+          "ripgrep",
+          "fzf",
+          "curl",
+          "wget",
+          "fd-find",
+          "bat",
+          "git-delta",
+          "htop",
+          "tmux",
+          "unzip"
+        ],
+        "pacman": [
+          "jq",
+          "ripgrep",
+          "fzf",
+          "curl",
+          "wget",
+          "fd",
+          "bat",
+          "git-delta",
+          "htop",
+          "tmux",
+          "unzip"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "build-libs",
+      "name": "Build libraries (OpenSSL, pkg-config, libffi, protobuf)",
+      "group": "libs",
+      "desc": "Native dependencies most language ecosystems link against.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "ShiningLight.OpenSSL.Light",
+          "protocolbuffers.Protobuf"
+        ],
+        "choco": [
+          "openssl",
+          "protoc"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "openssl@3",
+          "pkg-config",
+          "libffi",
+          "protobuf"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "pkg-config",
+          "libssl-dev",
+          "libffi-dev",
+          "zlib1g-dev",
+          "libsqlite3-dev",
+          "libbz2-dev",
+          "libreadline-dev"
+        ],
+        "dnf": [
+          "pkgconf-pkg-config",
+          "openssl-devel",
+          "libffi-devel",
+          "zlib-devel",
+          "sqlite-devel",
+          "bzip2-devel",
+          "readline-devel"
+        ],
+        "pacman": [
+          "pkgconf",
+          "openssl",
+          "libffi",
+          "zlib",
+          "sqlite",
+          "bzip2",
+          "readline"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "nerd-fonts",
+      "name": "Cascadia Code + JetBrains Mono Nerd Font",
+      "group": "libs",
+      "desc": "Terminal fonts with the glyphs Oh My Posh and Starship expect.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.CascadiaCode",
+          "DEVCOM.JetBrainsMonoNerdFont"
+        ],
+        "choco": [
+          "cascadiacode",
+          "nerd-fonts-jetbrainsmono"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "font-caskaydia-cove-nerd-font",
+            "font-jetbrains-mono-nerd-font"
+          ]
+        }
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'set -e; d=$HOME/.local/share/fonts; mkdir -p $d; for f in CascadiaCode JetBrainsMono; do curl -fsSL -o /tmp/$f.tar.xz https://github.com/ryanoasis/nerd-fonts/releases/latest/download/$f.tar.xz && tar -xJf /tmp/$f.tar.xz -C $d; done; fc-cache -f'",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "wsl",
+      "name": "WSL 2 + Ubuntu 24.04",
+      "group": "wsl",
+      "desc": "Windows Subsystem for Linux with Ubuntu 24.04 LTS as the default distro. Updates the WSL kernel, pins version 2 and enables systemd. Needs a reboot before the distro can start.",
+      "profiles": [
+        "full",
+        "ai",
+        "embedded"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "elevate": true,
+      "reboot": true,
+      "win": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "wsl --install --no-launch --distribution Ubuntu-24.04",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "wsl --install --no-launch --distribution Ubuntu",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "wsl --update",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "wsl --set-default-version 2",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "$cfg = Join-Path $HOME '.wslconfig'; if (-not (Test-Path $cfg)) { Set-Content -Path $cfg -Value \"[wsl2]`nmemory=50%`nswap=4GB`nnetworkingMode=mirrored`n\" -Encoding ASCII; Write-Output 'wrote .wslconfig' } else { Write-Output '.wslconfig already present - left as is' }",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "wsl-devtools",
+      "name": "WSL: dev toolchain inside Ubuntu",
+      "group": "wsl",
+      "desc": "Inside the Ubuntu distro: build-essential, git, curl, python3 + venv + pip, Node.js LTS (NodeSource), Docker CLI, OpenSSH, and systemd turned on. Runs only after WSL has rebooted once; re-run this item if Ubuntu is not registered yet.",
+      "profiles": [
+        "full",
+        "ai",
+        "embedded"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "dependsOn": [
+        "wsl"
+      ],
+      "win": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "$d = (wsl -l -q 2>$null | ForEach-Object { $_.Trim() } | Where-Object { $_ -match '^Ubuntu' } | Select-Object -First 1); if (-not $d) { Write-Output 'no Ubuntu distro registered yet - reboot, then re-run this item'; exit 2 }; Write-Output \"using $d\"",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "$d = (wsl -l -q 2>$null | ForEach-Object { $_.Trim() } | Where-Object { $_ -match '^Ubuntu' } | Select-Object -First 1); if ($d) { wsl -d $d -u root -- bash -lc 'printf \"[boot]\\nsystemd=true\\n\" > /etc/wsl.conf; apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y build-essential git curl wget unzip ca-certificates gnupg python3 python3-pip python3-venv pkg-config libssl-dev openssh-client jq ripgrep fzf htop' }",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "$d = (wsl -l -q 2>$null | ForEach-Object { $_.Trim() } | Where-Object { $_ -match '^Ubuntu' } | Select-Object -First 1); if ($d) { wsl -d $d -u root -- bash -lc 'curl -fsSL https://deb.nodesource.com/setup_lts.x | bash - && apt-get install -y nodejs' }",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "$d = (wsl -l -q 2>$null | ForEach-Object { $_.Trim() } | Where-Object { $_ -match '^Ubuntu' } | Select-Object -First 1); if ($d) { wsl -d $d -u root -- bash -lc 'apt-get install -y docker.io docker-compose-v2 && usermod -aG docker $(logname 2>/dev/null || echo ubuntu)' }",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "wsl --shutdown",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "wsl-distros",
+      "name": "WSL: Debian + Kali (extra distros)",
+      "group": "wsl",
+      "desc": "Debian and Kali Linux registered beside Ubuntu. Pick this if you want a clean Debian or a pen-testing distro inside Windows.",
+      "profiles": [],
+      "platforms": [
+        "win"
+      ],
+      "dependsOn": [
+        "wsl"
+      ],
+      "win": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "wsl --install --no-launch --distribution Debian",
+            "allowFail": true
+          },
+          {
+            "type": "shell",
+            "cmd": "wsl --install --no-launch --distribution kali-linux",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "archify",
+      "name": "archify (Ionity fork)",
+      "group": "ionity",
+      "desc": "Clones github.com/Ionity-Global-Pty-Ltd/archify (MIT upstream tt-a1i/archify) into the dev root, installs its Node dependencies, and registers it as a global agent skill for Claude Code / Codex / Cursor.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "steps": [
+        {
+          "type": "gitClone",
+          "repo": "https://github.com/Ionity-Global-Pty-Ltd/archify.git",
+          "dest": "archify",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "cd \"${PROGRAMERLY_DEV_ROOT:-$HOME/Development}/archify/archify\" && npm install --no-fund --no-audit",
+          "winCmd": "$r = if ($env:PROGRAMERLY_DEV_ROOT) { $env:PROGRAMERLY_DEV_ROOT } else { Join-Path $HOME Development }; Set-Location (Join-Path $r \"archify\\archify\"); npm install --no-fund --no-audit",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "npx -y skills add Ionity-Global-Pty-Ltd/archify -g",
+          "allowFail": true
+        }
+      ],
+      "dependsOn": [
+        "git",
+        "node-system"
+      ],
+      "allowPartial": true
+    },
+    {
+      "id": "ionity-assets",
+      "name": "Ionity brand assets",
+      "group": "ionity",
+      "desc": "Clones github.com/AntwerpDesignsIonity/ionity-assets1 for logos, icons and Policy 986 AED documents.",
+      "profiles": [
+        "full"
+      ],
+      "steps": [
+        {
+          "type": "gitClone",
+          "repo": "https://github.com/AntwerpDesignsIonity/ionity-assets1.git",
+          "dest": "ionity-assets1",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "ionity-workspace",
+      "name": "Create Ionity dev workspace",
+      "group": "ionity",
+      "desc": "Creates the standard folder tree and drops a Policy 986 AED README at the dev root.",
+      "profiles": [
+        "full",
+        "embedded"
+      ],
+      "steps": [
+        {
+          "type": "workspace"
+        }
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "group": "ide",
+      "desc": "AI-native fork of VS Code.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "win": {
+        "winget": [
+          "Anysphere.Cursor"
+        ],
+        "choco": [
+          "cursoride"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "cursor"
+          ]
+        }
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'mkdir -p $HOME/.local/bin $HOME/.local/share/applications && curl -fsSL -o $HOME/.local/bin/cursor.AppImage \"https://downloader.cursor.sh/linux/appImage/x64\" && chmod +x $HOME/.local/bin/cursor.AppImage && printf \"[Desktop Entry]\\nName=Cursor\\nExec=%s/.local/bin/cursor.AppImage --no-sandbox %%U\\nType=Application\\nCategories=Development;IDE;\\n\" \"$HOME\" > $HOME/.local/share/applications/cursor.desktop'",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "kiro",
+      "name": "Kiro (AWS agentic IDE)",
+      "group": "ide",
+      "desc": "Amazon's agentic IDE - specs, steering files and hooks on a VS Code base. winget on Windows, Homebrew cask on macOS, the signed .deb or tarball on Linux. Sign in yourself on first launch; ProGramerly links nothing.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "win": {
+        "winget": [
+          "Amazon.Kiro"
+        ],
+        "choco": [
+          "kiro"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "kiro"
+          ]
+        }
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'set -e; arch=$(uname -m); case $arch in x86_64) a=x64;; aarch64|arm64) a=arm64;; *) echo \"unsupported arch $arch\"; exit 3;; esac; ver=$(curl -fsSL https://kiro.dev/downloads/ | grep -oE \"kiro-ide-[0-9]+\\.[0-9]+\\.[0-9]+-stable-linux-$a\\.deb\" | head -1 | sed -E \"s/kiro-ide-([0-9.]+)-stable.*/\\1/\"); [ -n \"$ver\" ] || ver=1.2.4; base=https://prod.download.desktop.kiro.dev/releases/stable/linux-$a/signed/$ver; if command -v apt-get >/dev/null; then curl -fsSL -o /tmp/kiro.deb $base/deb/kiro-ide-$ver-stable-linux-$a.deb && sudo apt-get install -y /tmp/kiro.deb; else mkdir -p $HOME/.local/opt && curl -fsSL $base/tar/kiro-ide-$ver-stable-linux-$a.tar.gz | tar -xz -C $HOME/.local/opt && ln -sf $HOME/.local/opt/Kiro*/kiro $HOME/.local/bin/kiro 2>/dev/null || true; fi'"
+          }
+        ]
+      }
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "group": "ide",
+      "desc": "Codeium's agentic editor.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Codeium.Windsurf"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "windsurf"
+          ]
+        }
+      },
+      "linux": {
+        "pre": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'if command -v apt-get >/dev/null; then curl -fsSL https://windsurf-stable.codeiumdata.com/wVxQEIWkwPUEAGf3/windsurf.gpg | gpg --dearmor | sudo tee /usr/share/keyrings/windsurf-stable-archive-keyring.gpg >/dev/null && echo \"deb [signed-by=/usr/share/keyrings/windsurf-stable-archive-keyring.gpg arch=amd64] https://windsurf-stable.codeiumdata.com/wVxQEIWkwPUEAGf3/apt stable main\" | sudo tee /etc/apt/sources.list.d/windsurf.list >/dev/null && sudo apt-get update; fi'",
+            "allowFail": true
+          }
+        ],
+        "apt": [
+          "windsurf"
+        ]
+      }
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "group": "ide",
+      "desc": "Rust-built editor, very fast, good multiplayer.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Zed.Zed"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "zed"
+          ]
+        }
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "curl -f https://zed.dev/install.sh | sh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jetbrains-toolbox",
+      "name": "JetBrains Toolbox",
+      "group": "ide",
+      "desc": "One launcher that installs and updates every JetBrains IDE. Tick the individual IDEs below if you want them installed outright.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "JetBrains.Toolbox"
+        ],
+        "choco": [
+          "jetbrainstoolbox"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "jetbrains-toolbox"
+          ]
+        }
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'set -e; url=$(curl -fsSL \"https://data.services.jetbrains.com/products/releases?code=TBA&latest=true&type=release\" | python3 -c \"import json,sys; print(json.load(sys.stdin)[\\\"TBA\\\"][0][\\\"downloads\\\"][\\\"linux\\\"][\\\"link\\\"])\"); mkdir -p $HOME/.local/share/JetBrains && curl -fsSL \"$url\" | tar -xz -C $HOME/.local/share/JetBrains && \"$(ls -d $HOME/.local/share/JetBrains/jetbrains-toolbox-*/ | tail -1)jetbrains-toolbox\" >/dev/null 2>&1 &'",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "intellij-idea",
+      "name": "IntelliJ IDEA Community",
+      "group": "ide",
+      "desc": "Java and Kotlin IDE, the free Community edition.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "JetBrains.IntelliJIDEA.Community"
+        ],
+        "choco": [
+          "intellijidea-community"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "intellij-idea-ce"
+          ]
+        }
+      },
+      "linux": {
+        "snap": [
+          "intellij-idea-community --classic"
+        ],
+        "flatpak": [
+          "com.jetbrains.IntelliJ-IDEA-Community"
+        ]
+      }
+    },
+    {
+      "id": "pycharm",
+      "name": "PyCharm Community",
+      "group": "ide",
+      "desc": "Python IDE, the free Community edition. Pairs with the managed venv.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "win": {
+        "winget": [
+          "JetBrains.PyCharm.Community"
+        ],
+        "choco": [
+          "pycharm-community"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "pycharm-ce"
+          ]
+        }
+      },
+      "linux": {
+        "snap": [
+          "pycharm-community --classic"
+        ],
+        "flatpak": [
+          "com.jetbrains.PyCharm-Community"
+        ]
+      }
+    },
+    {
+      "id": "webstorm",
+      "name": "WebStorm",
+      "group": "ide",
+      "desc": "JavaScript and TypeScript IDE. Free for non-commercial use.",
+      "profiles": [],
+      "win": {
+        "winget": [
+          "JetBrains.WebStorm"
+        ],
+        "choco": [
+          "webstorm"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "webstorm"
+          ]
+        }
+      },
+      "linux": {
+        "snap": [
+          "webstorm --classic"
+        ],
+        "flatpak": [
+          "com.jetbrains.WebStorm"
+        ]
+      }
+    },
+    {
+      "id": "rider",
+      "name": "JetBrains Rider",
+      "group": "ide",
+      "desc": ".NET and Unity IDE. Free for non-commercial use.",
+      "profiles": [],
+      "win": {
+        "winget": [
+          "JetBrains.Rider"
+        ],
+        "choco": [
+          "jetbrains-rider"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "rider"
+          ]
+        }
+      },
+      "linux": {
+        "snap": [
+          "rider --classic"
+        ],
+        "flatpak": [
+          "com.jetbrains.Rider"
+        ]
+      }
+    },
+    {
+      "id": "clion",
+      "name": "CLion",
+      "group": "ide",
+      "desc": "C and C++ IDE with CMake and embedded (OpenOCD, ST-Link, PlatformIO) support. Free for non-commercial use.",
+      "profiles": [
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "JetBrains.CLion"
+        ],
+        "choco": [
+          "clion-ide"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "clion"
+          ]
+        }
+      },
+      "linux": {
+        "snap": [
+          "clion --classic"
+        ],
+        "flatpak": [
+          "com.jetbrains.CLion"
+        ]
+      }
+    },
+    {
+      "id": "eclipse",
+      "name": "Eclipse IDE (Java + C/C++)",
+      "group": "ide",
+      "desc": "Eclipse IDE for Java Developers and Eclipse IDE for C/C++ Developers (CDT - the base many vendor IDEs such as STM32CubeIDE build on).",
+      "profiles": [],
+      "dependsOn": [
+        "java"
+      ],
+      "win": {
+        "winget": [
+          "EclipseFoundation.Eclipse.Java",
+          "EclipseFoundation.Eclipse.CPP"
+        ],
+        "choco": [
+          "eclipse"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "eclipse-java",
+            "eclipse-cpp"
+          ]
+        },
+        "allowPartial": true
+      },
+      "linux": {
+        "snap": [
+          "eclipse --classic"
+        ],
+        "flatpak": [
+          "org.eclipse.Java"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "sublime-text",
+      "name": "Sublime Text 4",
+      "group": "ide",
+      "desc": "Fast native text editor. Evaluation licence until you buy one.",
+      "profiles": [],
+      "win": {
+        "winget": [
+          "SublimeHQ.SublimeText.4"
+        ],
+        "choco": [
+          "sublimetext4"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "sublime-text"
+          ]
+        }
+      },
+      "linux": {
+        "snap": [
+          "sublime-text --classic"
+        ],
+        "flatpak": [
+          "com.sublimetext.three"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "notepad-plus-plus",
+      "name": "Notepad++",
+      "group": "ide",
+      "desc": "The Windows quick editor. Opens anything, instantly.",
+      "profiles": [
+        "full",
+        "minimal"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "win": {
+        "winget": [
+          "Notepad++.Notepad++"
+        ],
+        "choco": [
+          "notepadplusplus"
+        ]
+      }
+    },
+    {
+      "id": "helix-lapce",
+      "name": "Helix + Lapce",
+      "group": "ide",
+      "desc": "Two Rust-built editors: Helix in the terminal (modal, tree-sitter, LSP built in) and Lapce on the desktop.",
+      "profiles": [],
+      "win": {
+        "winget": [
+          "Helix.Helix",
+          "Lapce.Lapce"
+        ],
+        "choco": [
+          "helix",
+          "lapce"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "helix"
+        ],
+        "brewCask": [
+          "lapce"
+        ],
+        "allowPartial": true
+      },
+      "linux": {
+        "snap": [
+          "helix --classic"
+        ],
+        "flatpak": [
+          "com.helix_editor.Helix",
+          "dev.lapce.lapce"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "neovim",
+      "name": "Neovim",
+      "group": "ide",
+      "desc": "Modal editor for the terminal.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Neovim.Neovim"
+        ],
+        "choco": [
+          "neovim"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "neovim"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "neovim"
+        ],
+        "dnf": [
+          "neovim"
+        ],
+        "pacman": [
+          "neovim"
+        ]
+      }
+    },
+    {
+      "id": "unity-hub",
+      "name": "Unity Hub",
+      "group": "ide",
+      "desc": "Installs the Hub; pick editor versions inside it. Sign in there, not here.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Unity.UnityHub"
+        ],
+        "choco": [
+          "unity-hub"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "unity-hub"
+          ]
+        }
+      },
+      "linux": {
+        "pre": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'if command -v apt-get >/dev/null; then wget -qO- https://hub.unity3d.com/linux/keys/public | gpg --dearmor | sudo tee /usr/share/keyrings/Unity_Technologies_ApS.gpg >/dev/null && echo \"deb [signed-by=/usr/share/keyrings/Unity_Technologies_ApS.gpg] https://hub.unity3d.com/linux/repos/deb stable main\" | sudo tee /etc/apt/sources.list.d/unityhub.list >/dev/null && sudo apt-get update; fi'",
+            "allowFail": true
+          }
+        ],
+        "apt": [
+          "unityhub"
+        ]
+      }
+    },
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "group": "ide",
+      "desc": "Open-source 2D/3D engine, standard build.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "GodotEngine.GodotEngine"
+        ],
+        "choco": [
+          "godot"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "godot"
+          ]
+        }
+      },
+      "linux": {
+        "flatpak": [
+          "org.godotengine.Godot"
+        ]
+      }
+    },
+    {
+      "id": "browsers-extra",
+      "name": "Edge Dev + Firefox Developer Edition",
+      "group": "browser",
+      "desc": "The other two engines, so a site can be tested where it actually breaks.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Mozilla.Firefox.DeveloperEdition",
+          "Microsoft.Edge.Dev"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "firefox@developer-edition",
+            "microsoft-edge"
+          ]
+        },
+        "allowPartial": true
+      },
+      "linux": {
+        "flatpak": [
+          "org.mozilla.firefox"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "chrome-extensions",
+      "name": "Chrome extensions (uBlock Origin Lite + Claude)",
+      "group": "browser",
+      "desc": "Ad and tracker blocking plus Claude in Chrome. On Windows with administrator rights both are added to Chrome's force-install policy list; otherwise the Web Store pages open so you can add them with one click.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal"
+      ],
+      "dependsOn": [
+        "chrome"
+      ],
+      "steps": [
+        {
+          "type": "chromeExt",
+          "ids": [
+            {
+              "id": "ddkjiahejlhfcafbddmgiahcphecmpfh",
+              "name": "uBlock Origin Lite",
+              "url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh"
+            },
+            {
+              "id": "fcoeoabgfenejglbffodgkkbkcdhcgfn",
+              "name": "Claude in Chrome",
+              "url": "https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn"
+            }
+          ],
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp Desktop",
+      "group": "comms",
+      "desc": "The desktop client. Link your phone yourself afterwards - ProGramerly never touches an account.",
+      "profiles": [
+        "full",
+        "minimal"
+      ],
+      "win": {
+        "winget": [
+          "9NKSQGP7F2NH"
+        ],
+        "choco": [
+          "whatsapp"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "whatsapp"
+          ]
+        }
+      },
+      "linux": {
+        "flatpak": [
+          "io.github.mimbrero.WhatsAppDesktop"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "teams",
+      "name": "Microsoft Teams",
+      "group": "comms",
+      "desc": "The new Teams client.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.Teams"
+        ],
+        "choco": [
+          "microsoft-teams-new-bootstrapper"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "microsoft-teams"
+          ]
+        }
+      },
+      "linux": {
+        "flatpak": [
+          "com.github.IsmaelMartinez.teams_for_linux"
+        ]
+      }
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "group": "comms",
+      "desc": "Meetings client.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Zoom.Zoom"
+        ],
+        "choco": [
+          "zoom"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "zoom"
+          ]
+        }
+      },
+      "linux": {
+        "flatpak": [
+          "us.zoom.Zoom"
+        ]
+      }
+    },
+    {
+      "id": "slack-discord",
+      "name": "Slack + Discord",
+      "group": "comms",
+      "desc": "Team chat and community chat.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "SlackTechnologies.Slack",
+          "Discord.Discord"
+        ],
+        "choco": [
+          "slack",
+          "discord"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "slack",
+            "discord"
+          ]
+        },
+        "allowPartial": true
+      },
+      "linux": {
+        "flatpak": [
+          "com.slack.Slack",
+          "com.discordapp.Discord"
+        ],
+        "snap": [
+          "slack",
+          "discord"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "telegram-signal",
+      "name": "Telegram + Signal",
+      "group": "comms",
+      "desc": "Two more messengers, both desktop clients.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Telegram.TelegramDesktop",
+          "OpenWhisperSystems.Signal"
+        ],
+        "choco": [
+          "telegram",
+          "signal"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "telegram",
+            "signal"
+          ]
+        },
+        "allowPartial": true
+      },
+      "linux": {
+        "flatpak": [
+          "org.telegram.desktop",
+          "org.signal.Signal"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "google-drive",
+      "name": "Google Drive for desktop",
+      "group": "drives",
+      "desc": "Streams or mirrors My Drive and shared drives as a local drive letter. Sign in yourself afterwards.",
+      "profiles": [
+        "full",
+        "minimal"
+      ],
+      "win": {
+        "winget": [
+          "Google.GoogleDrive"
+        ],
+        "choco": [
+          "googledrive"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "google-drive"
+          ]
+        }
+      }
+    },
+    {
+      "id": "onedrive",
+      "name": "Microsoft OneDrive",
+      "group": "drives",
+      "desc": "Usually already on Windows - this item makes sure it is current. Sign in yourself afterwards.",
+      "profiles": [
+        "full",
+        "minimal"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.OneDrive"
+        ],
+        "choco": [
+          "onedrive"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "onedrive"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "group": "drives",
+      "desc": "The desktop sync client.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Dropbox.Dropbox"
+        ],
+        "choco": [
+          "dropbox"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "dropbox"
+          ]
+        }
+      },
+      "linux": {
+        "flatpak": [
+          "com.dropbox.Client"
+        ]
+      }
+    },
+    {
+      "id": "rclone",
+      "name": "rclone",
+      "group": "drives",
+      "desc": "One CLI for every cloud - Drive, OneDrive, Dropbox, S3, B2 - sync, mount, copy. Run `rclone config` to add remotes yourself.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Rclone.Rclone"
+        ],
+        "choco": [
+          "rclone"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "rclone"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "rclone"
+        ],
+        "dnf": [
+          "rclone"
+        ],
+        "pacman": [
+          "rclone"
+        ]
+      }
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "group": "ai",
+      "desc": "Terminal coding agent, provider agnostic.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "win": {
+        "winget": [
+          "SST.opencode"
+        ],
+        "npm": [
+          "opencode-ai"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "npm": [
+          "opencode-ai"
+        ]
+      }
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "group": "ai",
+      "desc": "Pair programming in the terminal against your git history.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "python-tooling"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "uv tool install --force aider-chat",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "pipx install --force aider-chat",
+          "allowFail": true
+        }
+      ],
+      "allowPartial": true
+    },
+    {
+      "id": "ai-agent-clis",
+      "name": "More agent CLIs (Cline, Goose, Continue, Aichat)",
+      "group": "ai",
+      "desc": "A second bench of terminal agents so you are never stuck on one vendor.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "npm": [
+        "@continuedev/cli",
+        "@vscode/vsce"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "uv tool install --force goose-ai",
+          "allowFail": true
+        }
+      ],
+      "allowPartial": true
+    },
+    {
+      "id": "python-venv",
+      "name": "Managed Python environment (.venvs/ionity)",
+      "group": "ml",
+      "desc": "One virtual environment every AI and data item below installs into, at Development/.venvs/ionity. Nothing lands in the system Python.",
+      "profiles": [
+        "full",
+        "ai",
+        "embedded"
+      ],
+      "dependsOn": [
+        "python"
+      ],
+      "steps": [
+        {
+          "type": "venv"
+        },
+        {
+          "type": "venvPip",
+          "packages": [
+            "pip",
+            "setuptools",
+            "wheel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch (torch, torchvision, torchaudio)",
+      "group": "ml",
+      "desc": "CPU wheels by default - they work on every machine. Swap in a CUDA or ROCm index later if you have the hardware.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "python-venv"
+      ],
+      "steps": [
+        {
+          "type": "venvPip",
+          "packages": [
+            "torch",
+            "torchvision",
+            "torchaudio"
+          ],
+          "args": "--index-url https://download.pytorch.org/whl/cpu"
+        }
+      ]
+    },
+    {
+      "id": "transformers",
+      "name": "Hugging Face stack (transformers, datasets, accelerate)",
+      "group": "ml",
+      "desc": "transformers, datasets, accelerate, tokenizers, safetensors, sentence-transformers and the huggingface CLI.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "python-venv"
+      ],
+      "steps": [
+        {
+          "type": "venvPip",
+          "packages": [
+            "transformers",
+            "datasets",
+            "accelerate",
+            "tokenizers",
+            "safetensors",
+            "sentence-transformers",
+            "huggingface_hub[cli]",
+            "peft",
+            "trl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tensorflow",
+      "name": "TensorFlow + Keras",
+      "group": "ml",
+      "desc": "TensorFlow with Keras 3 and TensorBoard.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "python-venv"
+      ],
+      "steps": [
+        {
+          "type": "venvPip",
+          "packages": [
+            "tensorflow",
+            "keras",
+            "tensorboard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ml-toolkit",
+      "name": "Data science toolkit (numpy, pandas, sklearn, Jupyter)",
+      "group": "ml",
+      "desc": "numpy, pandas, scipy, scikit-learn, matplotlib, seaborn, JupyterLab, ipykernel, OpenCV, Pillow.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "python-venv"
+      ],
+      "steps": [
+        {
+          "type": "venvPip",
+          "packages": [
+            "numpy",
+            "pandas",
+            "scipy",
+            "scikit-learn",
+            "matplotlib",
+            "seaborn",
+            "jupyterlab",
+            "ipykernel",
+            "opencv-python",
+            "pillow",
+            "polars",
+            "pyarrow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agent-frameworks",
+      "name": "Agent frameworks (LangChain, LangGraph, LlamaIndex, CrewAI)",
+      "group": "ml",
+      "desc": "The orchestration layer plus the Anthropic, OpenAI and Google SDKs, inside the managed venv.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "python-venv"
+      ],
+      "steps": [
+        {
+          "type": "venvPip",
+          "packages": [
+            "langchain",
+            "langgraph",
+            "langchain-community",
+            "llama-index",
+            "crewai",
+            "anthropic",
+            "openai",
+            "google-genai",
+            "chromadb",
+            "faiss-cpu",
+            "tiktoken",
+            "mcp",
+            "fastapi",
+            "uvicorn",
+            "pydantic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite + DB Browser",
+      "group": "db",
+      "desc": "The engine, the CLI and a GUI that opens a .db file without ceremony.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal"
+      ],
+      "win": {
+        "winget": [
+          "SQLite.SQLite",
+          "DBBrowserForSQLite.DBBrowserForSQLite"
+        ],
+        "choco": [
+          "sqlite",
+          "sqlitebrowser"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "sqlite"
+        ],
+        "brewCask": [
+          "db-browser-for-sqlite"
+        ],
+        "allowPartial": true
+      },
+      "linux": {
+        "apt": [
+          "sqlite3",
+          "sqlitebrowser"
+        ],
+        "dnf": [
+          "sqlite",
+          "sqlitebrowser"
+        ],
+        "pacman": [
+          "sqlite",
+          "sqlitebrowser"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB Community + Compass + mongosh",
+      "group": "db",
+      "desc": "Server, shell, database tools and the Compass GUI.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "MongoDB.Server",
+          "MongoDB.Shell",
+          "MongoDB.Compass.Full",
+          "MongoDB.DatabaseTools"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "mongodb/brew/mongodb-community",
+          "mongosh"
+        ],
+        "brewCask": [
+          "mongodb-compass"
+        ],
+        "allowPartial": true,
+        "pre": [
+          {
+            "type": "shell",
+            "cmd": "brew tap mongodb/brew",
+            "allowFail": true
+          }
+        ]
+      },
+      "linux": {
+        "flatpak": [
+          "com.mongodb.Compass"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL + pgAdmin",
+      "group": "db",
+      "desc": "PostgreSQL server, client tools and the pgAdmin console.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "PostgreSQL.PostgreSQL.17",
+          "PostgreSQL.pgAdmin"
+        ],
+        "choco": [
+          "postgresql",
+          "pgadmin4"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "postgresql@17",
+          "libpq"
+        ],
+        "brewCask": [
+          "pgadmin4"
+        ],
+        "allowPartial": true
+      },
+      "linux": {
+        "apt": [
+          "postgresql",
+          "postgresql-contrib"
+        ],
+        "dnf": [
+          "postgresql-server",
+          "postgresql-contrib"
+        ],
+        "pacman": [
+          "postgresql"
+        ],
+        "flatpak": [
+          "io.pgadmin.pgadmin4"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL + Workbench",
+      "group": "db",
+      "desc": "MySQL Community Server and MySQL Workbench.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Oracle.MySQL",
+          "Oracle.MySQLWorkbench"
+        ],
+        "choco": [
+          "mysql",
+          "mysql.workbench"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "mysql"
+        ],
+        "brewCask": [
+          "mysqlworkbench"
+        ],
+        "allowPartial": true
+      },
+      "linux": {
+        "apt": [
+          "mariadb-server",
+          "mariadb-client"
+        ],
+        "dnf": [
+          "mariadb-server"
+        ],
+        "pacman": [
+          "mariadb"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "sqlserver",
+      "name": "SQL Server Express + SSMS + Azure Data Studio",
+      "group": "db",
+      "desc": "Microsoft's stack: the Express engine, Management Studio and Azure Data Studio.",
+      "profiles": [
+        "full"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.SQLServer.2022.Express",
+          "Microsoft.SQLServerManagementStudio",
+          "Microsoft.AzureDataStudio"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "redis-dbeaver",
+      "name": "Redis + DBeaver universal client",
+      "group": "db",
+      "desc": "DBeaver talks to every engine above. Redis runs natively on macOS; on Windows it lives in WSL or Docker, and RedisInsight is the console for it.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "dbeaver.dbeaver",
+          "Redis.RedisInsight"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "redis"
+        ],
+        "brewCask": [
+          "dbeaver-community"
+        ],
+        "allowPartial": true
+      },
+      "linux": {
+        "apt": [
+          "redis-server"
+        ],
+        "dnf": [
+          "redis"
+        ],
+        "pacman": [
+          "redis"
+        ],
+        "flatpak": [
+          "io.dbeaver.DBeaverCommunity"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "xampp",
+      "name": "XAMPP (Apache + MariaDB + PHP + Perl)",
+      "group": "web",
+      "desc": "The classic local LAMP stack in one installer.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "ApacheFriends.Xampp.8.2"
+        ],
+        "choco": [
+          "xampp-82"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "xampp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "php-laravel",
+      "name": "PHP + Composer + Laravel + Symfony",
+      "group": "web",
+      "desc": "PHP CLI, Composer, the Laravel installer and the Symfony CLI.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "PHP.PHP.8.3",
+          "Composer.Composer"
+        ],
+        "choco": [
+          "php",
+          "composer"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "php",
+          "composer",
+          "symfony-cli/tap/symfony-cli"
+        ],
+        "allowPartial": true
+      },
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "composer global require laravel/installer",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "ruby-rails",
+      "name": "Ruby on Rails",
+      "group": "web",
+      "desc": "Rails, Bundler and the Rails command line, on top of the Ruby runtime.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "ruby-php"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "gem install --no-document rails bundler rake",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "django-stack",
+      "name": "Django + DRF + PostgreSQL/MySQL drivers",
+      "group": "web",
+      "desc": "Django, Django REST Framework, Celery, Gunicorn and the drivers for both PostgreSQL and MySQL, in the managed venv.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "python-venv"
+      ],
+      "steps": [
+        {
+          "type": "venvPip",
+          "packages": [
+            "django",
+            "djangorestframework",
+            "django-cors-headers",
+            "django-environ",
+            "psycopg[binary]",
+            "PyMySQL",
+            "celery",
+            "redis",
+            "gunicorn",
+            "whitenoise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "node-web-stack",
+      "name": "React, Express, Vite, Nest, PM2",
+      "group": "web",
+      "desc": "The JavaScript side: Vite and create-vite for React, the Express generator, NestJS CLI, nodemon, PM2, serve and concurrently.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "npm": [
+        "vite",
+        "create-vite",
+        "express-generator",
+        "@nestjs/cli",
+        "nodemon",
+        "pm2",
+        "serve",
+        "concurrently",
+        "json-server"
+      ]
+    },
+    {
+      "id": "mern-starter",
+      "name": "MERN starter project",
+      "group": "web",
+      "desc": "Writes a working React + Express + MongoDB starter into Development/Sandbox/mern-starter - server, client, scripts and a README - ready to npm install and run.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "node-web-stack"
+      ],
+      "steps": [
+        {
+          "type": "scaffold",
+          "kind": "mern",
+          "dest": "Sandbox/mern-starter"
+        }
+      ]
+    },
+    {
+      "id": "dotnet-web",
+      "name": ".NET web tooling (EF Core, ASP.NET, Azure Functions)",
+      "group": "web",
+      "desc": "dotnet-ef, the ASP.NET scaffolder, the user-secrets tool and the Azure Functions Core Tools.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "dotnet"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "dotnet tool install --global dotnet-ef",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "dotnet tool install --global dotnet-aspnet-codegenerator",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "dotnet tool install --global dotnet-outdated-tool",
+          "allowFail": true
+        }
+      ],
+      "win": {
+        "winget": [
+          "Microsoft.AzureFunctionsCoreTools"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "azure-functions-core-tools@4"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "flutter-dart",
+      "name": "Flutter + Dart SDK",
+      "group": "mobile",
+      "desc": "The Flutter SDK and the Dart toolchain.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Google.Flutter",
+          "Flutter.Flutter",
+          "Google.Dart"
+        ],
+        "choco": [
+          "flutter",
+          "dart-sdk"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "flutter"
+          ]
+        },
+        "allowPartial": true
+      },
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "flutter --version",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "kotlin-gradle",
+      "name": "Kotlin + Gradle + Maven",
+      "group": "mobile",
+      "desc": "The Kotlin compiler and the two JVM build systems everything Android leans on.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "java"
+      ],
+      "win": {
+        "winget": [
+          "JetBrains.Kotlin",
+          "Gradle.Gradle",
+          "Apache.Maven"
+        ],
+        "choco": [
+          "kotlinc",
+          "gradle",
+          "maven"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "kotlin",
+          "gradle",
+          "maven"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "android-sdk",
+      "name": "Android SDK command line tools + platform tools",
+      "group": "mobile",
+      "desc": "sdkmanager, adb and fastboot without opening Android Studio, plus a licence acceptance pass.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Google.PlatformTools",
+          "Google.AndroidStudio"
+        ],
+        "choco": [
+          "android-sdk"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "android-platform-tools",
+            "android-commandlinetools"
+          ]
+        },
+        "allowPartial": true
+      },
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "yes | sdkmanager --licenses >/dev/null 2>&1 || true",
+          "winCmd": "if (Get-Command sdkmanager -ErrorAction SilentlyContinue) { cmd /c \"echo y| sdkmanager --licenses\" }",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "react-native",
+      "name": "React Native + Expo",
+      "group": "mobile",
+      "desc": "The Expo tooling, EAS CLI and the React Native community CLI.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "npm": [
+        "expo",
+        "eas-cli",
+        "@react-native-community/cli"
+      ]
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino IDE 2 + arduino-cli + cores",
+      "group": "embedded",
+      "desc": "Arduino IDE 2 and the arduino-cli it is built on, then the board cores: AVR (Uno/Nano/Mega), SAMD, Mbed RP2040 (Pico), ESP32 (Espressif), ESP8266 and the community RP2040 core. Linux also adds you to the dialout group so the serial port works without sudo.",
+      "profiles": [
+        "full",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "ArduinoSA.IDE.stable",
+          "ArduinoSA.CLI"
+        ],
+        "choco": [
+          "arduino",
+          "arduino-cli"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "arduino-ide"
+          ]
+        },
+        "brewCask": [],
+        "allowPartial": true
+      },
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "arduino-cli config init --overwrite",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "arduino-cli config set board_manager.additional_urls https://espressif.github.io/arduino-esp32/package_esp32_index.json,https://arduino.esp8266.com/stable/package_esp8266com_index.json,https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "arduino-cli core update-index",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "arduino-cli core install arduino:avr",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "arduino-cli core install arduino:samd",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "arduino-cli core install arduino:mbed_rp2040",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "arduino-cli core install esp32:esp32",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "arduino-cli core install esp8266:esp8266",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "arduino-cli core install rp2040:rp2040",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "arduino-cli lib update-index",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "arduino-cli lib install \"Adafruit NeoPixel\" \"Adafruit Unified Sensor\" \"DHT sensor library\" ArduinoJson PubSubClient WiFiManager \"Adafruit SSD1306\" \"Adafruit GFX Library\" \"OneWire\" \"DallasTemperature\" \"Servo\" \"LiquidCrystal I2C\" \"ESP32Servo\"",
+          "allowFail": true
+        }
+      ],
+      "dependsOn": [
+        "git"
+      ],
+      "linux": {
+        "flatpak": [
+          "cc.arduino.IDE2"
+        ],
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'mkdir -p $HOME/.local/bin && curl -fsSL https://raw.githubusercontent.com/arduino/arduino-cli/master/install.sh | BINDIR=$HOME/.local/bin sh'"
+          },
+          {
+            "type": "shell",
+            "cmd": "sudo usermod -aG dialout,uucp $USER 2>/dev/null || sudo usermod -aG dialout $USER",
+            "allowFail": true
+          }
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "platformio",
+      "name": "PlatformIO Core + IDE extension",
+      "group": "embedded",
+      "desc": "PlatformIO in the managed venv, the VS Code extension, and udev/driver setup where it applies. This is the best embedded IDE going.",
+      "profiles": [
+        "full",
+        "embedded"
+      ],
+      "dependsOn": [
+        "python-venv",
+        "vscode"
+      ],
+      "steps": [
+        {
+          "type": "venvPip",
+          "packages": [
+            "platformio"
+          ]
+        },
+        {
+          "type": "vscodeExt",
+          "ids": [
+            "platformio.platformio-ide"
+          ],
+          "allowFail": true
+        }
+      ],
+      "linux": {
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'curl -fsSL https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/system/99-platformio-udev.rules | sudo tee /etc/udev/rules.d/99-platformio-udev.rules >/dev/null && sudo udevadm control --reload-rules && sudo udevadm trigger && sudo usermod -aG dialout,plugdev $USER'",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "esp-embedded-extras",
+      "name": "ESP-IDF tooling, esptool, MicroPython, Thonny",
+      "group": "embedded",
+      "desc": "esptool, mpremote, adafruit-ampy and the Thonny editor, plus the ESP-IDF VS Code extension.",
+      "profiles": [
+        "full",
+        "embedded"
+      ],
+      "dependsOn": [
+        "python-venv"
+      ],
+      "steps": [
+        {
+          "type": "venvPip",
+          "packages": [
+            "esptool",
+            "mpremote",
+            "adafruit-ampy",
+            "pyserial",
+            "rshell"
+          ]
+        },
+        {
+          "type": "vscodeExt",
+          "ids": [
+            "espressif.esp-idf-extension"
+          ],
+          "allowFail": true
+        }
+      ],
+      "win": {
+        "winget": [
+          "AivarAnnamaa.Thonny"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "thonny"
+          ]
+        },
+        "allowPartial": true
+      },
+      "linux": {
+        "apt": [
+          "thonny"
+        ],
+        "dnf": [
+          "thonny"
+        ],
+        "pacman": [
+          "thonny"
+        ],
+        "flatpak": [
+          "org.thonny.Thonny"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "esp-idf",
+      "name": "ESP-IDF v5 (Espressif IoT Development Framework)",
+      "group": "embedded",
+      "desc": "A shallow clone of the current ESP-IDF v5 release into <dev root>/Hardware/esp-idf, then Espressif's own install script for the esp32, esp32s3, esp32c3, esp32c6 and esp32h2 targets. Activate with `export.ps1` / `export.sh`. ~3 GB.",
+      "profiles": [
+        "embedded"
+      ],
+      "dependsOn": [
+        "git",
+        "python",
+        "cpp"
+      ],
+      "steps": [
+        {
+          "type": "gitClone",
+          "repo": "https://github.com/espressif/esp-idf.git",
+          "dest": "Hardware/esp-idf",
+          "branch": "v5.5",
+          "recursive": true
+        }
+      ],
+      "win": {
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "$root = if ($env:PROGRAMERLY_DEV_ROOT) { $env:PROGRAMERLY_DEV_ROOT } else { Join-Path $HOME 'Development' }; & (Join-Path $root 'Hardware\\esp-idf\\install.ps1') esp32,esp32s3,esp32c3,esp32c6,esp32h2",
+            "allowFail": true
+          }
+        ]
+      },
+      "mac": {
+        "brew": [
+          "cmake",
+          "ninja",
+          "dfu-util",
+          "ccache"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "\"${PROGRAMERLY_DEV_ROOT:-$HOME/Development}/Hardware/esp-idf/install.sh\" esp32,esp32s3,esp32c3,esp32c6,esp32h2",
+            "allowFail": true
+          }
+        ],
+        "allowPartial": true
+      },
+      "linux": {
+        "apt": [
+          "git",
+          "wget",
+          "flex",
+          "bison",
+          "gperf",
+          "python3",
+          "python3-pip",
+          "python3-venv",
+          "cmake",
+          "ninja-build",
+          "ccache",
+          "libffi-dev",
+          "libssl-dev",
+          "dfu-util",
+          "libusb-1.0-0"
+        ],
+        "dnf": [
+          "git",
+          "wget",
+          "flex",
+          "bison",
+          "gperf",
+          "python3",
+          "cmake",
+          "ninja-build",
+          "ccache",
+          "dfu-util",
+          "libusbx"
+        ],
+        "pacman": [
+          "gcc",
+          "git",
+          "make",
+          "flex",
+          "bison",
+          "gperf",
+          "python",
+          "cmake",
+          "ninja",
+          "ccache",
+          "dfu-util",
+          "libusb"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "\"${PROGRAMERLY_DEV_ROOT:-$HOME/Development}/Hardware/esp-idf/install.sh\" esp32,esp32s3,esp32c3,esp32c6,esp32h2",
+            "allowFail": true
+          }
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "embedded-vscode",
+      "name": "VS Code embedded extension set",
+      "group": "embedded",
+      "desc": "Arduino (community), PlatformIO, ESP-IDF, Cortex-Debug, Serial Monitor, Wokwi simulator, C/C++ tools, CMake, MicroPython (Pymakr) and the Raspberry Pi Pico extension - installed with --force so a re-run repairs them.",
+      "profiles": [
+        "full",
+        "embedded"
+      ],
+      "dependsOn": [
+        "vscode"
+      ],
+      "steps": [
+        {
+          "type": "vscodeExt",
+          "ids": [
+            "vscode-arduino.vscode-arduino-community",
+            "platformio.platformio-ide",
+            "espressif.esp-idf-extension",
+            "marus25.cortex-debug",
+            "ms-vscode.vscode-serial-monitor",
+            "wokwi.wokwi-vscode",
+            "ms-vscode.cpptools-extension-pack",
+            "ms-vscode.cmake-tools",
+            "ms-vscode.vscode-embedded-tools",
+            "raspberry-pi.raspberry-pi-pico",
+            "pycom.pymakr",
+            "paulober.pico-w-go",
+            "dan-c-underwood.arm",
+            "zixuanwang.linkerscript",
+            "ms-python.python"
+          ],
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "serial-tools",
+      "name": "Serial terminals & flashing tools",
+      "group": "embedded",
+      "desc": "PuTTY and Tera Term 5 on Windows; minicom, picocom and screen on macOS and Linux. Plus esptool, pyserial and the serial-port permissions so a board shows up the moment it is plugged in.",
+      "profiles": [
+        "full",
+        "embedded"
+      ],
+      "dependsOn": [
+        "python-venv"
+      ],
+      "win": {
+        "winget": [
+          "PuTTY.PuTTY",
+          "TeraTermProject.teraterm5"
+        ],
+        "choco": [
+          "putty",
+          "teraterm"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "minicom",
+          "picocom",
+          "screen"
+        ],
+        "allowPartial": true
+      },
+      "linux": {
+        "apt": [
+          "minicom",
+          "picocom",
+          "screen",
+          "usbutils"
+        ],
+        "dnf": [
+          "minicom",
+          "picocom",
+          "screen",
+          "usbutils"
+        ],
+        "pacman": [
+          "minicom",
+          "picocom",
+          "screen",
+          "usbutils"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "sudo usermod -aG dialout,uucp $USER 2>/dev/null || sudo usermod -aG dialout $USER",
+            "allowFail": true
+          }
+        ],
+        "allowPartial": true
+      },
+      "steps": [
+        {
+          "type": "venvPip",
+          "packages": [
+            "pyserial",
+            "esptool",
+            "pyocd"
+          ],
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "pi-imager",
+      "name": "Raspberry Pi Imager + balenaEtcher",
+      "group": "embedded",
+      "desc": "Write Raspberry Pi OS, Ubuntu or any image to an SD card or USB stick. Pi Imager for Pi boards, Etcher for everything else.",
+      "profiles": [
+        "full",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "RaspberryPiFoundation.RaspberryPiImager",
+          "Balena.Etcher"
+        ],
+        "choco": [
+          "rpi-imager",
+          "etcher"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "raspberry-pi-imager",
+            "balenaetcher"
+          ]
+        },
+        "allowPartial": true
+      },
+      "linux": {
+        "apt": [
+          "rpi-imager"
+        ],
+        "dnf": [
+          "rpi-imager"
+        ],
+        "pacman": [
+          "rpi-imager"
+        ],
+        "flatpak": [
+          "org.raspberrypi.rpi-imager"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "stm32-tools",
+      "name": "STM32 & ARM Cortex tooling (OpenOCD, GNU Arm toolchain, stlink)",
+      "group": "embedded",
+      "desc": "The open toolchain for STM32 and other Cortex-M parts: arm-none-eabi-gcc, OpenOCD and the stlink tools. STM32CubeIDE itself needs an ST account to download, so it is left to you - CLion or VS Code + Cortex-Debug drive this toolchain directly.",
+      "profiles": [
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "Arm.ArmGnuToolchain",
+          "Arm.GnuArmEmbeddedToolchain"
+        ],
+        "stopOnFirstSuccess": true,
+        "choco": [
+          "gcc-arm-embedded"
+        ],
+        "post": [
+          {
+            "type": "shell",
+            "cmd": "if (Get-Command choco -ErrorAction SilentlyContinue) { choco install openocd stlink -y --no-progress --limit-output } else { Write-Output 'Chocolatey not present - OpenOCD/stlink skipped; pyocd (serial-tools) covers Cortex-M flashing' }",
+            "allowFail": true
+          }
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "open-ocd",
+          "stlink"
+        ],
+        "brewCask": [
+          "gcc-arm-embedded"
+        ],
+        "allowPartial": true
+      },
+      "linux": {
+        "apt": [
+          "gcc-arm-none-eabi",
+          "openocd",
+          "stlink-tools",
+          "gdb-multiarch"
+        ],
+        "dnf": [
+          "arm-none-eabi-gcc-cs",
+          "arm-none-eabi-newlib",
+          "openocd",
+          "stlink"
+        ],
+        "pacman": [
+          "arm-none-eabi-gcc",
+          "arm-none-eabi-newlib",
+          "arm-none-eabi-gdb",
+          "openocd",
+          "stlink"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "group": "maker",
+      "desc": "3D modelling, rendering, animation.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "BlenderFoundation.Blender"
+        ],
+        "choco": [
+          "blender"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "blender"
+          ]
+        }
+      },
+      "linux": {
+        "apt": [
+          "blender"
+        ],
+        "dnf": [
+          "blender"
+        ],
+        "pacman": [
+          "blender"
+        ],
+        "flatpak": [
+          "org.blender.Blender"
+        ],
+        "snap": [
+          "blender --classic"
+        ]
+      }
+    },
+    {
+      "id": "freecad",
+      "name": "FreeCAD",
+      "group": "maker",
+      "desc": "Parametric CAD - parts, assemblies, drawings, CAM path.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "FreeCAD.FreeCAD"
+        ],
+        "choco": [
+          "freecad"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "freecad"
+          ]
+        }
+      },
+      "linux": {
+        "apt": [
+          "freecad"
+        ],
+        "dnf": [
+          "freecad"
+        ],
+        "pacman": [
+          "freecad"
+        ],
+        "flatpak": [
+          "org.freecad.FreeCAD"
+        ]
+      }
+    },
+    {
+      "id": "kicad",
+      "name": "KiCad",
+      "group": "maker",
+      "desc": "Schematic capture and PCB layout, with the symbol and footprint libraries.",
+      "profiles": [
+        "full",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "KiCad.KiCad"
+        ],
+        "choco": [
+          "kicad"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "kicad"
+          ]
+        }
+      },
+      "linux": {
+        "apt": [
+          "kicad"
+        ],
+        "dnf": [
+          "kicad"
+        ],
+        "pacman": [
+          "kicad",
+          "kicad-library"
+        ],
+        "flatpak": [
+          "org.kicad.KiCad"
+        ]
+      }
+    },
+    {
+      "id": "slicers",
+      "name": "PrusaSlicer + Cura",
+      "group": "maker",
+      "desc": "Two slicers for 3D printing.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Prusa3D.PrusaSlicer",
+          "Ultimaker.Cura"
+        ],
+        "choco": [
+          "prusaslicer",
+          "cura"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "prusaslicer",
+            "ultimaker-cura"
+          ]
+        },
+        "allowPartial": true
+      },
+      "linux": {
+        "flatpak": [
+          "com.prusa3d.PrusaSlicer",
+          "com.ultimaker.cura"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "processing",
+      "name": "Processing 4",
+      "group": "maker",
+      "desc": "The sketchbook for visual art and interactive installations - the environment Arduino's IDE grew out of. Java under the hood.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "ProcessingFoundation.Processing"
+        ],
+        "choco": [
+          "processing"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "processing"
+          ]
+        }
+      },
+      "linux": {
+        "flatpak": [
+          "org.processing.processingide"
+        ]
+      }
+    },
+    {
+      "id": "postman",
+      "name": "Postman + Insomnia",
+      "group": "apis",
+      "desc": "Two API consoles - Postman for collections and teams, Insomnia when you want something lighter.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "win": {
+        "winget": [
+          "Postman.Postman",
+          "Insomnia.Insomnia"
+        ],
+        "choco": [
+          "postman",
+          "insomnia-rest-api-client"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "postman",
+            "insomnia"
+          ]
+        },
+        "allowPartial": true
+      },
+      "linux": {
+        "flatpak": [
+          "com.getpostman.Postman",
+          "rest.insomnia.Insomnia"
+        ],
+        "snap": [
+          "postman"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "api-tooling",
+      "name": "HTTPie, Newman, OpenAPI tooling",
+      "group": "apis",
+      "desc": "Newman for Postman collections in CI, Redocly and swagger tooling for specs, HTTPie for one-liners.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "npm": [
+        "newman",
+        "@redocly/cli",
+        "@apidevtools/swagger-cli",
+        "http-server"
+      ],
+      "win": {
+        "winget": [
+          "HTTPie.HTTPie"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "httpie"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "bruno",
+      "name": "Bruno",
+      "group": "apis",
+      "desc": "Offline-first API client; collections live in git as plain files.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Bruno.Bruno"
+        ],
+        "choco": [
+          "bruno"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "bruno"
+          ]
+        }
+      },
+      "linux": {
+        "flatpak": [
+          "com.usebruno.Bruno"
+        ],
+        "snap": [
+          "bruno"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "twilio-cli",
+      "name": "Twilio CLI",
+      "group": "apis",
+      "desc": "twilio-cli for SMS, WhatsApp Business, Verify and Voice from the terminal. Log in later with `twilio login`.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "npm": [
+        "twilio-cli"
+      ]
+    },
+    {
+      "id": "firebase-cli",
+      "name": "Firebase CLI + local emulators",
+      "group": "sdk",
+      "desc": "firebase-tools, then the Firestore, Database, Storage, Pub/Sub and Emulator UI jars so `firebase emulators:start` works offline. Needs Java. Nothing is deployed and no project is linked.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "node-system",
+        "java"
+      ],
+      "npm": [
+        "firebase-tools"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "firebase --version",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "firebase setup:emulators:firestore",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "firebase setup:emulators:database",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "firebase setup:emulators:storage",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "firebase setup:emulators:pubsub",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "firebase setup:emulators:ui",
+          "allowFail": true
+        }
+      ],
+      "allowPartial": true
+    },
+    {
+      "id": "serverless-clis",
+      "name": "Serverless CLIs (AWS SAM, Azure Functions, Wrangler, Vercel, Netlify)",
+      "group": "sdk",
+      "desc": "AWS Lambda through SAM, Azure Functions Core Tools, Cloudflare Workers via Wrangler, plus Vercel and Netlify. Firebase has its own item.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "npm": [
+        "wrangler",
+        "vercel",
+        "netlify-cli"
+      ],
+      "win": {
+        "winget": [
+          "Amazon.SAM-CLI",
+          "Microsoft.AzureFunctionsCoreTools"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": [
+          "aws-sam-cli",
+          "azure-functions-core-tools@4"
+        ],
+        "allowPartial": true,
+        "pre": [
+          {
+            "type": "shell",
+            "cmd": "brew tap aws/tap",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare WARP + cloudflared",
+      "group": "sdk",
+      "desc": "The Cloudflare desktop client and the tunnel daemon.",
+      "profiles": [
+        "full"
+      ],
+      "win": {
+        "winget": [
+          "Cloudflare.Warp",
+          "Cloudflare.cloudflared"
+        ],
+        "allowPartial": true
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "cloudflare-warp"
+          ]
+        },
+        "brewCask": [],
+        "allowPartial": true,
+        "pre": [
+          {
+            "type": "shell",
+            "cmd": "brew install cloudflared",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8n",
+      "name": "n8n (workflow automation, self-hosted)",
+      "group": "sdk",
+      "desc": "npm install -g n8n, then `n8n` opens the editor on http://localhost:5678. Runs on this machine only.",
+      "profiles": [
+        "full"
+      ],
+      "dependsOn": [
+        "node-system"
+      ],
+      "npm": [
+        "n8n"
+      ]
+    },
+    {
+      "id": "openrgb",
+      "name": "OpenRGB",
+      "group": "apps",
+      "desc": "Vendor-neutral RGB control: motherboard 12V and 5V ARGB headers, GPU, RAM, AIO, fans. ProGramerly's Hardware tab talks to its SDK server.",
+      "profiles": [
+        "full"
+      ],
+      "platforms": [
+        "win",
+        "mac",
+        "linux"
+      ],
+      "win": {
+        "winget": [
+          "CalcProgrammer1.OpenRGB"
+        ],
+        "choco": [
+          "openrgb"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "openrgb"
+          ]
+        }
+      },
+      "linux": {
+        "apt": [
+          "openrgb"
+        ],
+        "dnf": [
+          "openrgb"
+        ],
+        "pacman": [
+          "openrgb"
+        ],
+        "flatpak": [
+          "org.openrgb.OpenRGB"
+        ],
+        "allowPartial": true
+      }
+    },
+    {
+      "id": "fancontrol",
+      "name": "FanControl",
+      "group": "apps",
+      "desc": "Fan curves for every header, GPU and pump. Ships the signed kernel driver that makes writing to the EC possible.",
+      "profiles": [
+        "full"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "win": {
+        "winget": [
+          "Rem0o.FanControl"
+        ]
+      }
+    },
+    {
+      "id": "librehardwaremonitor",
+      "name": "LibreHardwareMonitor",
+      "group": "apps",
+      "desc": "Temperatures, fan RPM, voltages and power straight off the chips. The sensor source for ProGramerly's Hardware tab.",
+      "profiles": [
+        "full"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "win": {
+        "winget": [
+          "LibreHardwareMonitor.LibreHardwareMonitor"
+        ],
+        "choco": [
+          "librehardwaremonitor"
+        ]
+      }
+    },
+    {
+      "id": "curl",
+      "name": "curl",
+      "group": "libs",
+      "desc": "The transfer tool every install script assumes. Windows ships an older curl.exe; this puts the current one on PATH. Homebrew curl on macOS.",
+      "profiles": [
+        "full",
+        "ai",
+        "minimal",
+        "embedded"
+      ],
+      "win": {
+        "winget": [
+          "cURL.cURL"
+        ],
+        "choco": [
+          "curl"
+        ]
+      },
+      "mac": {
+        "brew": [
+          "curl"
+        ]
+      },
+      "linux": {
+        "apt": [
+          "curl"
+        ],
+        "dnf": [
+          "curl"
+        ],
+        "pacman": [
+          "curl"
+        ]
+      }
+    },
+    {
+      "id": "antigravity-ide",
+      "name": "Google Antigravity IDE",
+      "group": "ide",
+      "desc": "Google's agent-first IDE - agents across workspaces, VS Code-familiar editing. winget Google.AntigravityIDE; Homebrew cask antigravity.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "win": {
+        "winget": [
+          "Google.AntigravityIDE"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "cask": [
+            "antigravity"
+          ]
+        }
+      }
+    },
+    {
+      "id": "antigravity-cli",
+      "name": "Google Antigravity CLI (agy)",
+      "group": "ai",
+      "desc": "The Antigravity agent harness in the terminal. Installed with Google's own script: curl -fsSL https://antigravity.google/cli/install.cmd, run, delete. Binary is `agy`; run it once to sign in.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "curl"
+      ],
+      "win": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "cmd /c \"curl -fsSL https://antigravity.google/cli/install.cmd -o install.cmd && install.cmd && del install.cmd\""
+          },
+          {
+            "type": "shell",
+            "cmd": "& \"$env:LOCALAPPDATA\\agy\\bin\\agy.exe\" --version",
+            "allowFail": true
+          }
+        ]
+      },
+      "mac": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "curl -fsSL https://antigravity.google/cli/install.sh | bash"
+          },
+          {
+            "type": "shell",
+            "cmd": "~/.local/bin/agy --version",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "antigravity-auto-accept",
+      "name": "Antigravity auto-accept (Ionity)",
+      "group": "ionity",
+      "desc": "Clones github.com/Ionity-Global-Pty-Ltd/antigravity-auto-accept into your dev root - Ionity's utility that accepts Antigravity agent steps without a click each time.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "git",
+        "antigravity-ide"
+      ],
+      "steps": [
+        {
+          "type": "gitClone",
+          "repo": "https://github.com/Ionity-Global-Pty-Ltd/antigravity-auto-accept.git",
+          "dest": "antigravity-auto-accept",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "ollama-gemma",
+      "name": "Gemma family (gemma4:e2b + gemma3:1b)",
+      "group": "ai",
+      "desc": "Google's Gemma on this machine. gemma4:e2b is the everyday model - strong instruction following, reads long context, and still answers on a laptop; gemma3:1b is the pocket version for quick triage. Both run through the same local Ollama the Command Center uses, so nothing leaves the machine.",
+      "profiles": [],
+      "dependsOn": [
+        "ollama"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "ollama pull gemma4:e2b",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "ollama pull gemma3:1b",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "ollama-gemma-large",
+      "name": "Gemma, the larger cut (gemma4:e4b, gemma3:4b)",
+      "group": "ai",
+      "desc": "The bigger Gemma weights for a workstation with the memory to hold them: gemma4:e4b for long reasoning and document work, gemma3:4b as the middle step. Roughly 13 GB together.",
+      "profiles": [],
+      "dependsOn": [
+        "ollama"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "ollama pull gemma4:e4b",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "ollama pull gemma3:4b",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "ollama-ocr",
+      "name": "Tiny OCR and vision (moondream + granite3.2-vision)",
+      "group": "ai",
+      "desc": "Reading models small enough to run beside everything else. moondream is about 1.7 GB and describes and transcribes a screenshot in seconds; granite3.2-vision is built for documents - tables, forms, invoices and scanned pages. Both answer through the local Ollama, so a document never leaves the machine to be read.",
+      "profiles": [],
+      "dependsOn": [
+        "ollama"
+      ],
+      "steps": [
+        {
+          "type": "shell",
+          "cmd": "ollama pull moondream",
+          "allowFail": true
+        },
+        {
+          "type": "shell",
+          "cmd": "ollama pull granite3.2-vision",
+          "allowFail": true
+        }
+      ]
+    },
+    {
+      "id": "ocr-engine",
+      "name": "Tesseract OCR engine",
+      "group": "ml",
+      "desc": "The classic OCR engine, on PATH. Fast, deterministic, no model to load - the right tool for clean scans and screenshots, and the fallback when no vision model is pulled.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "win": {
+        "winget": [
+          "UB-Mannheim.TesseractOCR"
+        ],
+        "choco": [
+          "tesseract"
+        ]
+      },
+      "mac": {
+        "brew": {
+          "formula": [
+            "tesseract"
+          ]
+        }
+      },
+      "linux": {
+        "steps": [
+          {
+            "type": "shell",
+            "cmd": "sh -c 'if command -v apt-get >/dev/null; then sudo apt-get install -y tesseract-ocr; elif command -v dnf >/dev/null; then sudo dnf install -y tesseract; elif command -v pacman >/dev/null; then sudo pacman -S --noconfirm tesseract; else echo \"no supported package manager\"; exit 1; fi'",
+            "allowFail": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "ocr-toolkit",
+      "name": "OCR toolkit (RapidOCR, EasyOCR, PyMuPDF)",
+      "group": "ml",
+      "desc": "The document-reading stack in the managed Python environment: rapidocr-onnxruntime (tiny, CPU, no system dependency), easyocr for harder pages, pytesseract to drive the engine above, PyMuPDF and pdf2image to turn PDF pages into images, and Pillow for the rest.",
+      "profiles": [
+        "full",
+        "ai"
+      ],
+      "dependsOn": [
+        "python-venv"
+      ],
+      "steps": [
+        {
+          "type": "venvPip",
+          "packages": [
+            "rapidocr-onnxruntime",
+            "easyocr",
+            "pytesseract",
+            "pymupdf",
+            "pdf2image",
+            "pillow"
+          ]
+        }
+      ]
+    }
+  ]
+}

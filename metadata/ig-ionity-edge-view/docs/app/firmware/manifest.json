@@ -1,0 +1,12 @@
+{
+    "builds":  [
+                   {
+                       "name":  "edgeview",
+                       "file":  "edgeview.uf2",
+                       "size":  953344
+                   }
+               ],
+    "board":  "pico2_w",
+    "commit":  "84eb2db-dirty",
+    "built":  "2026-08-01T00:52:07Z"
+}

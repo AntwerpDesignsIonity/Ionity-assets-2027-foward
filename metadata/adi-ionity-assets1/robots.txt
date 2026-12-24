@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/sitemap.xml
