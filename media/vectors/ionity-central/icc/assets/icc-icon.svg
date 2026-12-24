@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ionity Control Center">
+  <title>Ionity Control Center — AEDI</title>
+  <desc>© 2018-2026 Antwerp Designs | Ionity (Pty) Ltd. Policy 986 AED. All Rights Reserved. TM2</desc>
+  <defs>
+    <linearGradient id="ic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00C6FF"/>
+      <stop offset="55%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#3366FF"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="35%" cy="28%">
+      <stop offset="0%" stop-color="#1B3A57"/>
+      <stop offset="100%" stop-color="#0D1B2A"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#1B3149" stroke-width="3"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#00C6FF" stroke-width="2" stroke-opacity=".35"
+          stroke-dasharray="10 16"/>
+
+  <!-- AEDI hex core -->
+  <g filter="url(#glow)">
+    <path d="M256 108 L384 182 L384 330 L256 404 L128 330 L128 182 Z"
+          fill="none" stroke="url(#ic)" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M256 168 L332 212 L332 300 L256 344 L180 300 L180 212 Z"
+          fill="url(#ic)" fill-opacity=".16" stroke="url(#ic)" stroke-width="6"/>
+  </g>
+
+  <!-- control nodes -->
+  <g fill="#00C6FF">
+    <circle cx="256" cy="108" r="15"/><circle cx="384" cy="182" r="12"/>
+    <circle cx="384" cy="330" r="12"/><circle cx="256" cy="404" r="15"/>
+    <circle cx="128" cy="330" r="12"/><circle cx="128" cy="182" r="12"/>
+  </g>
+
+  <!-- central Ɛi3 mark -->
+  <text x="256" y="286" font-family="Chakra Petch, sans-serif" font-size="86" font-weight="700"
+        fill="#FFFFFF" text-anchor="middle" letter-spacing="4">Ɛi3</text>
+</svg>
