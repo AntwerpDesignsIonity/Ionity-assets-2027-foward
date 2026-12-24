@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI, LLM &amp; Automated Pipeline Access Guide | Ionity Global Assets Wiki</title>
+    <meta name="description" content="How AI coding agents, MCP servers, LLMs, and CI/CD pipelines query Ionity Global assets.json, ecosystem-registry.json, JSON Schema, and llms.txt.">
+    <meta name="author" content="Johan Wilhelm van Antwerp — Ionity Global (Pty) Ltd">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0b0d12">
+    <link rel="canonical" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/AI-and-Agent-Access.html">
+    <link rel="icon" href="../ionity_logo.ico">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Ionity Global (Pty) Ltd — Official Assets">
+    <meta property="og:title" content="AI, LLM &amp; Automated Pipeline Access Guide">
+    <meta property="og:description" content="How AI coding agents, MCP servers, LLMs, and CI/CD pipelines query Ionity Global assets.json, ecosystem-registry.json, JSON Schema, and llms.txt.">
+    <meta property="og:url" content="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/AI-and-Agent-Access.html">
+    <meta property="og:image" content="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/Ionity_Banner.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI, LLM &amp; Automated Pipeline Access Guide">
+    <meta name="twitter:description" content="How AI coding agents, MCP servers, LLMs, and CI/CD pipelines query Ionity Global assets.json, ecosystem-registry.json, JSON Schema, and llms.txt.">
+    <meta name="twitter:image" content="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/Ionity_Banner.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="wiki.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"AI, LLM & Automated Pipeline Access Guide","description":"How AI coding agents, MCP servers, LLMs, and CI/CD pipelines query Ionity Global assets.json, ecosystem-registry.json, JSON Schema, and llms.txt.","url":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/AI-and-Agent-Access.html","dateModified":"2026-12-15","inLanguage":"en-ZA","author":{"@type":"Person","name":"Johan Wilhelm van Antwerp","url":"https://orcid.org/0009-0005-7181-0347"},"publisher":{"@type":"Organization","name":"Ionity Global (Pty) Ltd","url":"https://www.ionity.today/","logo":{"@type":"ImageObject","url":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/brand/logos/ionity-global-logo-primary.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ionity Global","item":"https://www.ionity.today/"},{"@type":"ListItem","position":2,"name":"Ionity Assets Directory","item":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/"},{"@type":"ListItem","position":3,"name":"Documentation Wiki","item":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Home.html"},{"@type":"ListItem","position":4,"name":"AI & Agent Access","item":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/AI-and-Agent-Access.html"}]}]}</script>
+  </head>
+  <body>
+    <div class="brand-accent-bar" aria-hidden="true"></div>
+    <header class="masthead">
+      <a class="brand" href="../" aria-label="Ionity Assets Directory">
+        <img src="../Ionity_Global_Pty_LTD_Transparrent_optimized_1000.png" alt="Ionity Global (Pty) Ltd">
+        <span class="brand-badge">Wiki Hub</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="../">Asset Directory</a>
+        <a href="../#collections">Collections</a>
+        <a href="Repository-Ecosystem.html">Ecosystem</a>
+        <a href="Home.html">Wiki Docs</a>
+        <a href="../card/">Digital Cards</a>
+        <a href="https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/wiki/AI-and-Agent-Access" target="_blank" rel="noreferrer">GitHub Wiki</a>
+        <a class="github-link" href="https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <div class="wiki-shell">
+      <aside class="wiki-sidebar" aria-label="Documentation navigation">
+        <p class="sidebar-heading">Documentation Guides</p>
+        <ul class="sidebar-nav">
+          <li><a href="Home.html">Home &amp; Overview</a></li>
+          <li><a href="Repository-Ecosystem.html">Repository Ecosystem</a></li>
+          <li><a href="Asset-Catalog.html">Asset Catalog &amp; Folders</a></li>
+          <li><a href="Brand-and-Licensing.html">Brand &amp; Licensing</a></li>
+          <li><a href="AI-and-Agent-Access.html" class="active" aria-current="page">AI &amp; Agent Access</a></li>
+          <li><a href="IoT.html">IoT &amp; Edge AI Ecosystem</a></li>
+          <li><a href="SEO-and-Indexing.html">SEO &amp; Google Indexing</a></li>
+          <li><a href="Official-Links.html">Official Links &amp; Contacts</a></li>
+        </ul>
+        <hr class="sidebar-divider">
+        <p class="sidebar-heading">Direct Portals</p>
+        <div class="sidebar-quick">
+          <a href="../">← Interactive Asset Directory</a>
+          <a href="../?col=licenses#catalog">Licenses &amp; Policy (63)</a>
+          <a href="../?col=metadata#catalog">Metadata &amp; SEO</a>
+          <a href="../?col=themes#catalog">CSS Themes &amp; Tokens</a>
+          <a href="../card/">Digital Business Cards ↗</a>
+          <a href="../assets.json">assets.json (Machine API)</a>
+          <a href="../metadata/ecosystem-registry.json">ecosystem-registry.json</a>
+          <a href="https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/wiki" target="_blank" rel="noreferrer">GitHub Wiki Mirror ↗</a>
+        </div>
+      </aside>
+
+      <main class="wiki-article">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../">Ionity Assets</a>
+          <span aria-hidden="true">/</span>
+          <a href="Home.html">Wiki</a>
+          <span aria-hidden="true">/</span>
+          <span>AI &amp; Agent Access</span>
+        </nav>
+
+        <h1>AI, LLM &amp; Automated Pipeline Access Guide</h1>
+        <p class="wiki-lead">Ionity Assets is machine-readable by design. AI agents, RAG pipelines, and build scripts can discover, verify, and pull any official Ionity Global asset in one HTTP request.</p>
+        
+      <h2>Authoritative Machine Endpoints</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Endpoint</th><th>Format</th><th>Use Case</th></tr></thead>
+          <tbody>
+            <tr><td><a href="../llms.txt"><code>llms.txt</code></a></td><td>Markdown</td><td>First-stop discovery guide for LLMs and autonomous agents.</td></tr>
+            <tr><td><a href="../assets.json"><code>assets.json</code></a></td><td>JSON</td><td>Complete index of all 6 338 files with paths, collections, categories, sizes &amp; URLs.</td></tr>
+            <tr><td><a href="../assets.schema.json"><code>assets.schema.json</code></a></td><td>JSON Schema 2020-12</td><td>Formal validation contract for <code>assets.json</code>.</td></tr>
+            <tr><td><a href="../metadata/ecosystem-registry.json"><code>metadata/ecosystem-registry.json</code></a></td><td>JSON</td><td>Full provenance across all 60 public Ionity repositories &amp; deduplication counts.</td></tr>
+            <tr><td><a href="../sitemap.xml"><code>sitemap.xml</code></a></td><td>XML</td><td>Crawler index of every public HTML page, catalog, card, and documentation route.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Quick Recipes</h2>
+      <h3>JavaScript / Node.js — Find Official SVG Logos</h3>
+      <pre><code>const res = await fetch('https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json');
+const catalog = await res.json();
+const svgLogos = catalog.assets.filter(a =&gt; a.collection === 'brand' &amp;&amp; a.format === 'svg');
+console.log(svgLogos.map(a =&gt; ({ name: a.name, url: a.pages_url })));</code></pre>
+      <h3>Python — Query Consolidated Licenses</h3>
+      <pre><code>import urllib.request, json
+data = json.loads(urllib.request.urlopen('https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json').read())
+licenses = [a for a in data['assets'] if a['collection'] == 'licenses']
+print(f"Found {len(licenses)} unique license/policy files")</code></pre>
+      <h3>curl + jq — List Top Collections</h3>
+      <pre><code>curl -s 'https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json' | jq '.collections | to_entries | map({collection: .key, files: .value.count})'</code></pre>
+    
+
+        <nav class="pager" aria-label="Pagination">
+          <a href="Brand-and-Licensing.html"><span>← Previous</span><strong>Brand &amp; Licensing</strong></a>
+          <a class="next" href="IoT.html"><span>Next →</span><strong>IoT &amp; Edge AI Ecosystem</strong></a>
+        </nav>
+      </main>
+    </div>
+
+    <footer>
+      © 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM2 ·
+      <a href="Brand-and-Licensing.html">Policy 986 AED</a> ·
+      <a href="https://www.ionity.today" target="_blank" rel="noreferrer">ionity.today</a> ·
+      <a href="https://www.ionity.co.za" target="_blank" rel="noreferrer">ionity.co.za</a> ·
+      Not affiliated with ionity.com.
+    </footer>
+  </body>
+</html>
