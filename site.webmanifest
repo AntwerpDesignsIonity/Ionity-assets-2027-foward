@@ -1,0 +1,23 @@
+{
+  "name": "Ionity Global — Official Digital Asset Directory",
+  "short_name": "Ionity Assets",
+  "description": "Official public digital asset, brand kit, license, metadata, and ecosystem directory for Ionity Global (Pty) Ltd / AEDI.",
+  "start_url": "/ionity-assets/",
+  "scope": "/ionity-assets/",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#00d2ff",
+  "lang": "en-ZA",
+  "icons": [
+    {
+      "src": "derivatives/pwa/ionity-global-logo-transparent/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "derivatives/pwa/ionity-global-logo-transparent/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

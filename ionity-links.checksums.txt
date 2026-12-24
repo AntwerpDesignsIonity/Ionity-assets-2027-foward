@@ -1,0 +1,20 @@
+# --------------------------------------------------------------------------------------
+# AEDI - IONITY GLOBAL - OFFICIAL LINKS & IDENTITY ASSETS
+# Author: Johan Wilhelm van Antwerp | Ionity (Pty) Ltd | AEDI
+# Document ID: DOC-2026-07-001 | Version: 1.1 | Updated: 2026-07-12 SAST
+# Governance: Policy 986 AED | License: AED 900 | CC BY-NC-SA 4.0 where stated
+# (c) 2018-2026 Antwerp Designs | Ionity (Pty) Ltd - All Rights Reserved - TM2
+# Web: https://www.ionity.today | Ref: https://www.ionity.co.za
+# Classification: PUBLIC | Building Tomorrow, Today. | Anything is Possible with God.
+# --------------------------------------------------------------------------------------
+# SHA256
+db0bb34fe09f32fe31d737c75a06864b2d6cd5f90fd016271370622973102530  ionity-links.yml
+55f777e5bf69df892fe2da63eb678348135fded5ced538dbef208f0b62b52f52  ionity-links.json
+096d58eeaefb661dd686c3a6a17f23395c10ee04b4ad586d3b6542613cd49a12  ionity-links.txt
+e5ceb489f3d8c05129e7005c153f92954580069a7f6e299e011b51d86ebcbaac  ionity-links.b64.txt
+
+# MD5
+ecda155e27d6d8712b2cfaebb44d945f  ionity-links.yml
+9f1410c5913959051781a20dde98a57d  ionity-links.json
+7c176a6688aad2b302fa9badff780280  ionity-links.txt
+058105afe87b3562435a01c7b4ce5853  ionity-links.b64.txt

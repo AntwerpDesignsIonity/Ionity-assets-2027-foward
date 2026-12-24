@@ -1,0 +1,24 @@
+/* TEAM */
+Founder, CEO & Lead Architect: Johan Wilhelm van Antwerp
+Organisation: Ionity Global (Pty) Ltd / Ionity (Pty) Ltd / AEDI
+Contact: ai [at] ionity.today | info [at] ionity.today
+ORCID: https://orcid.org/0009-0005-7181-0347
+GitHub: https://github.com/Ionity-Global-Pty-Ltd | https://github.com/Ionity-Global | https://github.com/AntwerpDesignsIonity
+LinkedIn: https://www.linkedin.com/in/ionity | https://www.linkedin.com/in/johanvanantwerp
+YouTube: https://www.youtube.com/@Ionityglobal
+Location: Centurion / Pretoria, Gauteng, South Africa
+
+/* SITE */
+Directory: https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/
+Official Websites: https://www.ionity.today | https://www.ionity.co.za
+Last Update: 2026-12-15
+Language: English (en-ZA) / Afrikaans
+Standards: HTML5, CSS3, ES Modules, Schema.org JSON-LD, Open Graph, llms.txt, RFC 9116, POPIA & GDPR aligned
+Components: AEDI — Antwerp Ecosystems Designs Ionity
+
+/* GOVERNANCE */
+Policy: Policy 986 AED | License AED 900 | HARDLOCKED AED 990
+Open Licenses: MIT (directory code), Apache-2.0 & CC BY-NC-SA 4.0 where explicitly stated
+Rights: (c) 2018-2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM2
+Notice: Ionity Global (Pty) Ltd (ionity.today / ionity.co.za) is NOT affiliated with ionity.com.
+Motto: Building Tomorrow, Today. | Anything is Possible with God.
