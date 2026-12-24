@@ -4,13 +4,13 @@
   "description": "Official public digital asset, metadata, license, and brand directory for Ionity Global (Pty) Ltd / AEDI.",
   "repository": "https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward",
   "homepage": "https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/",
-  "generated_at": "2026-12-24T14:28:53.516Z",
-  "asset_count": 6345,
-  "total_bytes": 4152174302,
+  "generated_at": "2026-12-24T14:35:34.095Z",
+  "asset_count": 6346,
+  "total_bytes": 4152177233,
   "counts": {
     "archive": 23,
     "audio": 29,
-    "code": 154,
+    "code": 155,
     "document": 402,
     "image": 4639,
     "metadata": 592,
@@ -123,8 +123,8 @@
       "bytes": 14037164
     },
     "scripts": {
-      "count": 1,
-      "bytes": 30116
+      "count": 2,
+      "bytes": 33047
     }
   },
   "formats": {
@@ -160,9 +160,9 @@
     "dat": 6,
     "ts": 5,
     "sh": 4,
+    "mjs": 4,
     "m4a": 4,
     "yaml": 4,
-    "mjs": 3,
     "cff": 3,
     "woff2": 3,
     "cmd": 2,
@@ -6490,6 +6490,7 @@
     {"id":"sally-2-jpeg","name":"Sally (2).jpeg","path":"Sally (2).jpeg","collection":"root","category":"image","format":"jpeg","bytes":37665,"raw_url":"https://raw.githubusercontent.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/main/Sally%20(2).jpeg","pages_url":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/Sally%20(2).jpeg","github_url":"https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/blob/main/Sally%20(2).jpeg"},
     {"id":"sally-3-jpeg","name":"Sally (3).jpeg","path":"Sally (3).jpeg","collection":"root","category":"image","format":"jpeg","bytes":647039,"raw_url":"https://raw.githubusercontent.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/main/Sally%20(3).jpeg","pages_url":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/Sally%20(3).jpeg","github_url":"https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/blob/main/Sally%20(3).jpeg"},
     {"id":"scripts-build-index-mjs","name":"build-index.mjs","path":"scripts/build-index.mjs","collection":"scripts","category":"code","format":"mjs","bytes":30116,"raw_url":"https://raw.githubusercontent.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/main/scripts/build-index.mjs","pages_url":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/scripts/build-index.mjs","github_url":"https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/blob/main/scripts/build-index.mjs"},
+    {"id":"scripts-publish-github-wiki-mjs","name":"publish-github-wiki.mjs","path":"scripts/publish-github-wiki.mjs","collection":"scripts","category":"code","format":"mjs","bytes":2931,"raw_url":"https://raw.githubusercontent.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/main/scripts/publish-github-wiki.mjs","pages_url":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/scripts/publish-github-wiki.mjs","github_url":"https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/blob/main/scripts/publish-github-wiki.mjs"},
     {"id":"themes-ig-ionity-css-and-theme-brand-ionity-brand-colors-css","name":"ionity-brand-colors.css","path":"themes/ig-ionity-css-and-theme/brand/ionity-brand-colors.css","collection":"themes","category":"code","format":"css","bytes":2265,"raw_url":"https://raw.githubusercontent.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/main/themes/ig-ionity-css-and-theme/brand/ionity-brand-colors.css","pages_url":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/themes/ig-ionity-css-and-theme/brand/ionity-brand-colors.css","github_url":"https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/blob/main/themes/ig-ionity-css-and-theme/brand/ionity-brand-colors.css"},
     {"id":"themes-ig-ionity-css-and-theme-theme-ionity-theme-css","name":"ionity-theme.css","path":"themes/ig-ionity-css-and-theme/theme/ionity-theme.css","collection":"themes","category":"code","format":"css","bytes":7249,"raw_url":"https://raw.githubusercontent.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/main/themes/ig-ionity-css-and-theme/theme/ionity-theme.css","pages_url":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/themes/ig-ionity-css-and-theme/theme/ionity-theme.css","github_url":"https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/blob/main/themes/ig-ionity-css-and-theme/theme/ionity-theme.css"},
     {"id":"themes-ig-ionity-css-and-theme-theme-variables-css","name":"variables.css","path":"themes/ig-ionity-css-and-theme/theme/variables.css","collection":"themes","category":"code","format":"css","bytes":4857,"raw_url":"https://raw.githubusercontent.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/main/themes/ig-ionity-css-and-theme/theme/variables.css","pages_url":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/themes/ig-ionity-css-and-theme/theme/variables.css","github_url":"https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/blob/main/themes/ig-ionity-css-and-theme/theme/variables.css"},
