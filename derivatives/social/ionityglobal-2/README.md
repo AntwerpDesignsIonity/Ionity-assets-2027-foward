@@ -1,0 +1,43 @@
+<!--
+========================================================================================
+AEDI - IONITY GLOBAL - DERIVATIVES/SOCIAL/IONITYGLOBAL-2
+Author: Johan Wilhelm van Antwerp | Ionity (Pty) Ltd | AEDI
+Version: 3.0.0 | Updated: 2026-08-31 SAST | Governance: Policy 986 AED
+(c) 2018-2026 Antwerp Designs | Ionity (Pty) Ltd - All Rights Reserved - TM2
+Web: https://www.ionity.today | Ref: https://www.ionity.co.za
+Classification: PUBLIC | Building Tomorrow, Today. | Anything is Possible with God.
+========================================================================================
+-->
+
+# `derivatives/social/ionityglobal-2`
+
+Platform-exact social scopes - OG, X, LinkedIn, Instagram, YouTube and more.
+
+**20 assets · 7.84 MB · 20 png**
+
+| File | Kind | Bytes | Dimensions |
+|---|---|---:|---|
+| `ionityglobal-2-avatar-400-400x400.png` | image | 87,920 | 400×400 |
+| `ionityglobal-2-avatar-512-512x512.png` | image | 137,464 | 512×512 |
+| `ionityglobal-2-discord-banner-960x540.png` | image | 258,733 | 960×540 |
+| `ionityglobal-2-email-signature-600x200.png` | image | 43,557 | 600×200 |
+| `ionityglobal-2-facebook-cover-1640x624.png` | image | 344,027 | 1640×624 |
+| `ionityglobal-2-github-social-1280x640.png` | image | 355,084 | 1280×640 |
+| `ionityglobal-2-instagram-portrait-1080x1350.png` | image | 536,156 | 1080×1350 |
+| `ionityglobal-2-instagram-square-1080x1080.png` | image | 533,941 | 1080×1080 |
+| `ionityglobal-2-instagram-story-1080x1920.png` | image | 539,989 | 1080×1920 |
+| `ionityglobal-2-linkedin-cover-1584x396.png` | image | 152,648 | 1584×396 |
+| `ionityglobal-2-linkedin-post-1200x627.png` | image | 341,475 | 1200×627 |
+| `ionityglobal-2-og-facebook-linkedin-1200x630.png` | image | 344,834 | 1200×630 |
+| `ionityglobal-2-og-twitter-x-1200x675.png` | image | 388,557 | 1200×675 |
+| `ionityglobal-2-pinterest-pin-1000x1500.png` | image | 469,030 | 1000×1500 |
+| `ionityglobal-2-presentation-16x9-1920x1080.png` | image | 893,226 | 1920×1080 |
+| `ionityglobal-2-tiktok-cover-1080x1920.png` | image | 539,989 | 1080×1920 |
+| `ionityglobal-2-whatsapp-profile-640x640.png` | image | 206,468 | 640×640 |
+| `ionityglobal-2-x-header-1500x500.png` | image | 229,919 | 1500×500 |
+| `ionityglobal-2-youtube-banner-2560x1440.png` | image | 1,377,871 | 2560×1440 |
+| `ionityglobal-2-youtube-thumbnail-1280x720.png` | image | 437,617 | 1280×720 |
+
+---
+
+*© 2018–2026 Antwerp Designs | Ionity (Pty) Ltd — All Rights Reserved — TM² · Policy 986 AED · [ionity.today](https://www.ionity.today) · Building Tomorrow, Today.*
