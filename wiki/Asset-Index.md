@@ -1,6 +1,6 @@
 # Ionity Assets — Complete Index
 
-> **6 345 files** across **27 classified collections** (4.15 GB total) — **Ionity Global (Pty) Ltd / AEDI** · Policy 986 AED.
+> **6 346 files** across **27 classified collections** (4.15 GB total) — **Ionity Global (Pty) Ltd / AEDI** · Policy 986 AED.
 
 - **Live HTML index:** https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html
 - **Machine-readable catalog:** https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json
@@ -6333,7 +6333,7 @@
 |---|---|---|---|
 | [AI-and-Agent-Access.html](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/AI-and-Agent-Access.html) | `wiki/AI-and-Agent-Access.html` | html | 10 KB |
 | [AI-and-Agent-Access.md](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/AI-and-Agent-Access.md) | `wiki/AI-and-Agent-Access.md` | md | 1 KB |
-| [Asset-Catalog.html](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Asset-Catalog.html) | `wiki/Asset-Catalog.html` | html | 21 KB |
+| [Asset-Catalog.html](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Asset-Catalog.html) | `wiki/Asset-Catalog.html` | html | 22 KB |
 | [Asset-Catalog.md](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Asset-Catalog.md) | `wiki/Asset-Catalog.md` | md | 7 KB |
 | [Asset-Index.html](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Asset-Index.html) | `wiki/Asset-Index.html` | html | 6.2 MB |
 | [Asset-Index.md](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Asset-Index.md) | `wiki/Asset-Index.md` | md | 1.5 MB |
@@ -6481,9 +6481,10 @@
 | [Zone-to-AiOS-Briefing.docx](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/process/Zone-to-AiOS-Briefing.docx) | `process/Zone-to-AiOS-Briefing.docx` | docx | 224 KB |
 | [zone-to-aios-mindmap.html](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/process/zone-to-aios-mindmap.html) | `process/zone-to-aios-mindmap.html` | html | 11.6 MB |
 
-## scripts/ — 1 files (30 KB)
+## scripts/ — 2 files (33 KB)
 
 | File | Path | Format | Size |
 |---|---|---|---|
 | [build-index.mjs](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/scripts/build-index.mjs) | `scripts/build-index.mjs` | mjs | 30 KB |
+| [publish-github-wiki.mjs](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/scripts/publish-github-wiki.mjs) | `scripts/publish-github-wiki.mjs` | mjs | 3 KB |
 

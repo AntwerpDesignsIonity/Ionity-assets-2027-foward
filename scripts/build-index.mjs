@@ -132,6 +132,7 @@ const STYLE = `
   .idx-tag { font-size: 11px; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted-strong); white-space: nowrap; }
   .idx-more { margin: 10px 0 0; }
   .idx-more summary { cursor: pointer; color: var(--cyan); font-size: 13px; }
+  .idx-more-body { margin-top: 8px; border-left: 2px solid var(--border-strong); padding-left: 8px; }
   .idx-empty { color: var(--muted); padding: 18px 0; }
   .nav-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin: 18px 0 26px; }
   .nav-card { display: block; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; transition: .15s; }
@@ -172,7 +173,7 @@ function indexHtml() {
     const limit = 60
     const rows = list.slice(0, limit).map(rowHtml).join('\n')
     const more = list.length > limit
-      ? `<details class="idx-more" data-group="${esc(c)}"><summary>Show all ${list.length} files in <strong>${esc(c === 'root' ? '/' : c + '/')}</strong></summary><div class="idx-more-body">${list.slice(limit).map(rowHtml).join('\n')}</div></details>`
+      ? `<details class="idx-more" data-group="${esc(c)}"><summary>Show all ${list.length} files in <strong>${esc(c === 'root' ? '/' : c + '/')}</strong></summary><div class="idx-more-body"><table class="idx-table"><tbody>${list.slice(limit).map(rowHtml).join('\n')}</tbody></table></div></details>`
       : ''
     sec += `<section class="idx-section" data-group="${esc(c)}" id="g-${esc(c.replace(/[^a-z0-9]+/gi, '-').toLowerCase())}">
       <h2>${esc(c === 'root' ? '/' : c + '/')} <span>${info.count.toLocaleString()} files &middot; ${fmtBytes(info.bytes)}</span></h2>

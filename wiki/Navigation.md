@@ -55,7 +55,7 @@
 | [media/fonts/](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-media-fonts) | 5 | 310 KB |
 | [archives/](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-archives) | 4 | 86.5 MB |
 | [process/](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-process) | 3 | 14.0 MB |
-| [scripts/](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-scripts) | 1 | 30 KB |
+| [scripts/](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-scripts) | 2 | 33 KB |
 
 ## Forks
 
