@@ -1,0 +1,19 @@
+{
+  "repository": "Ionity-Global-Pty-Ltd/ionity-metadata",
+  "branch": "main",
+  "generated_at": "2026-12-24T12:47:42Z",
+  "files": [
+    {
+      "source_path": ".gitignore",
+      "repo_path": "metadata/ionity-metadata/.gitignore"
+    },
+    {
+      "source_path": "LICENSE",
+      "repo_path": "metadata/ionity-metadata/LICENSE"
+    },
+    {
+      "source_path": "ionity-johan-wilhelm-van-antwerp-director.js",
+      "repo_path": "metadata/ionity-metadata/ionity-johan-wilhelm-van-antwerp-director.js"
+    }
+  ]
+}

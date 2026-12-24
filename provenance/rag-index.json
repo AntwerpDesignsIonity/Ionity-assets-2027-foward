@@ -1,0 +1,347 @@
+{
+  "repository": "Ionity-Global/ionity-public-rag-index",
+  "branch": "main",
+  "generated_at": "2026-12-24T12:47:42Z",
+  "files": [
+    {
+      "source_path": "public/ai.txt",
+      "repo_path": "rag/ai.txt"
+    },
+    {
+      "source_path": "public/codex-memoria.html",
+      "repo_path": "rag/codex-memoria.html"
+    },
+    {
+      "source_path": "public/global-directory-playbook.html",
+      "repo_path": "rag/global-directory-playbook.html"
+    },
+    {
+      "source_path": "public/index.html",
+      "repo_path": "rag/index.html"
+    },
+    {
+      "source_path": "public/llms-full.txt",
+      "repo_path": "rag/llms-full.txt"
+    },
+    {
+      "source_path": "public/llms.txt",
+      "repo_path": "rag/llms.txt"
+    },
+    {
+      "source_path": "public/schema.jsonld",
+      "repo_path": "rag/schema.jsonld"
+    },
+    {
+      "source_path": "public/assets/icon-ai-stack.svg",
+      "repo_path": "rag/assets/icon-ai-stack.svg"
+    },
+    {
+      "source_path": "public/assets/icon-games-books.svg",
+      "repo_path": "rag/assets/icon-games-books.svg"
+    },
+    {
+      "source_path": "public/assets/icon-games.svg",
+      "repo_path": "rag/assets/icon-games.svg"
+    },
+    {
+      "source_path": "public/assets/icon-github.svg",
+      "repo_path": "rag/assets/icon-github.svg"
+    },
+    {
+      "source_path": "public/assets/icon-hardware.svg",
+      "repo_path": "rag/assets/icon-hardware.svg"
+    },
+    {
+      "source_path": "public/assets/icon-identity.svg",
+      "repo_path": "rag/assets/icon-identity.svg"
+    },
+    {
+      "source_path": "public/assets/icon-legal-policy.svg",
+      "repo_path": "rag/assets/icon-legal-policy.svg"
+    },
+    {
+      "source_path": "public/assets/icon-markets.svg",
+      "repo_path": "rag/assets/icon-markets.svg"
+    },
+    {
+      "source_path": "public/assets/icon-policy.svg",
+      "repo_path": "rag/assets/icon-policy.svg"
+    },
+    {
+      "source_path": "public/assets/icon-private-lock.svg",
+      "repo_path": "rag/assets/icon-private-lock.svg"
+    },
+    {
+      "source_path": "public/assets/icon-products.svg",
+      "repo_path": "rag/assets/icon-products.svg"
+    },
+    {
+      "source_path": "public/assets/icon-rag-api.svg",
+      "repo_path": "rag/assets/icon-rag-api.svg"
+    },
+    {
+      "source_path": "public/assets/icon-socials.svg",
+      "repo_path": "rag/assets/icon-socials.svg"
+    },
+    {
+      "source_path": "public/assets/icon-templates.svg",
+      "repo_path": "rag/assets/icon-templates.svg"
+    },
+    {
+      "source_path": "public/assets/icon-websites.svg",
+      "repo_path": "rag/assets/icon-websites.svg"
+    },
+    {
+      "source_path": "public/assets/ionity-orb-mark.svg",
+      "repo_path": "rag/assets/ionity-orb-mark.svg"
+    },
+    {
+      "source_path": "public/assets/og-preview-card.svg",
+      "repo_path": "rag/assets/og-preview-card.svg"
+    },
+    {
+      "source_path": "public/assets/codex-memoria/fig-01-ionity-property-graph-pagerank.svg",
+      "repo_path": "rag/assets/codex-memoria/fig-01-ionity-property-graph-pagerank.svg"
+    },
+    {
+      "source_path": "public/assets/codex-memoria/fig-02-ionity-atomic-graphrag-router.svg",
+      "repo_path": "rag/assets/codex-memoria/fig-02-ionity-atomic-graphrag-router.svg"
+    },
+    {
+      "source_path": "public/assets/codex-memoria/fig-03-ionity-lsi-svd-decomposition.svg",
+      "repo_path": "rag/assets/codex-memoria/fig-03-ionity-lsi-svd-decomposition.svg"
+    },
+    {
+      "source_path": "public/assets/codex-memoria/fig-04-ionity-lsi-concept-projection.svg",
+      "repo_path": "rag/assets/codex-memoria/fig-04-ionity-lsi-concept-projection.svg"
+    },
+    {
+      "source_path": "public/assets/codex-memoria/fig-05-ionity-memory-paradigms-matrix.svg",
+      "repo_path": "rag/assets/codex-memoria/fig-05-ionity-memory-paradigms-matrix.svg"
+    },
+    {
+      "source_path": "public/assets/codex-memoria/fig-06-ionity-fusion-turn-lifecycle.svg",
+      "repo_path": "rag/assets/codex-memoria/fig-06-ionity-fusion-turn-lifecycle.svg"
+    },
+    {
+      "source_path": "public/assets/codex-memoria/fig-07-fast-weight-interference-curve.svg",
+      "repo_path": "rag/assets/codex-memoria/fig-07-fast-weight-interference-curve.svg"
+    },
+    {
+      "source_path": "public/assets/codex-memoria/fig-08-ionity-8-memory-strata.svg",
+      "repo_path": "rag/assets/codex-memoria/fig-08-ionity-8-memory-strata.svg"
+    },
+    {
+      "source_path": "public/assets/official/icc-logo.svg",
+      "repo_path": "rag/assets/official/icc-logo.svg"
+    },
+    {
+      "source_path": "public/assets/official/ionity-ai-logo.svg",
+      "repo_path": "rag/assets/official/ionity-ai-logo.svg"
+    },
+    {
+      "source_path": "public/assets/official/ionity-favicon.svg",
+      "repo_path": "rag/assets/official/ionity-favicon.svg"
+    },
+    {
+      "source_path": "public/assets/official/ionity-node-mark-transparent.svg",
+      "repo_path": "rag/assets/official/ionity-node-mark-transparent.svg"
+    },
+    {
+      "source_path": "public/assets/official/ionity-orbit-logo.svg",
+      "repo_path": "rag/assets/official/ionity-orbit-logo.svg"
+    },
+    {
+      "source_path": "public/assets/official/ionity-today-logo.svg",
+      "repo_path": "rag/assets/official/ionity-today-logo.svg"
+    },
+    {
+      "source_path": "public/assets/official/ionity-wordmark-transparent-dark.svg",
+      "repo_path": "rag/assets/official/ionity-wordmark-transparent-dark.svg"
+    },
+    {
+      "source_path": "public/assets/official/ionity-wordmark-transparent-light.svg",
+      "repo_path": "rag/assets/official/ionity-wordmark-transparent-light.svg"
+    },
+    {
+      "source_path": "public/files/codex-memoria/01-graphrag-and-graph-engine.md",
+      "repo_path": "rag/files/codex-memoria/01-graphrag-and-graph-engine.md"
+    },
+    {
+      "source_path": "public/files/codex-memoria/02-latent-semantic-indexing-lsi.md",
+      "repo_path": "rag/files/codex-memoria/02-latent-semantic-indexing-lsi.md"
+    },
+    {
+      "source_path": "public/files/codex-memoria/03-agent-memory-paradigms.md",
+      "repo_path": "rag/files/codex-memoria/03-agent-memory-paradigms.md"
+    },
+    {
+      "source_path": "public/files/codex-memoria/04-ionity-native-memory-architecture.md",
+      "repo_path": "rag/files/codex-memoria/04-ionity-native-memory-architecture.md"
+    },
+    {
+      "source_path": "public/files/codex-memoria/BOOK-CODEX-MEMORIA.md",
+      "repo_path": "rag/files/codex-memoria/BOOK-CODEX-MEMORIA.md"
+    },
+    {
+      "source_path": "public/files/codex-memoria/CODEX_MEMORIA_BOOK_IONITY_2026.pdf",
+      "repo_path": "rag/files/codex-memoria/CODEX_MEMORIA_BOOK_IONITY_2026.pdf"
+    },
+    {
+      "source_path": "public/files/codex-memoria/COOKBOOK.md",
+      "repo_path": "rag/files/codex-memoria/COOKBOOK.md"
+    },
+    {
+      "source_path": "public/files/codex-memoria/IMPORTANT-NOTES-MASTER.md",
+      "repo_path": "rag/files/codex-memoria/IMPORTANT-NOTES-MASTER.md"
+    },
+    {
+      "source_path": "public/files/codex-memoria/POC-DOCUMENT.md",
+      "repo_path": "rag/files/codex-memoria/POC-DOCUMENT.md"
+    },
+    {
+      "source_path": "public/files/codex-memoria/cover-codex-ionity.jpg",
+      "repo_path": "rag/files/codex-memoria/cover-codex-ionity.jpg"
+    },
+    {
+      "source_path": "public/files/codex-memoria/plate-01-graphrag.jpg",
+      "repo_path": "rag/files/codex-memoria/plate-01-graphrag.jpg"
+    },
+    {
+      "source_path": "public/files/codex-memoria/plate-02-lsi-svd.jpg",
+      "repo_path": "rag/files/codex-memoria/plate-02-lsi-svd.jpg"
+    },
+    {
+      "source_path": "public/files/codex-memoria/plate-03-agent-memory.jpg",
+      "repo_path": "rag/files/codex-memoria/plate-03-agent-memory.jpg"
+    },
+    {
+      "source_path": "public/files/codex-memoria/plate-04-ionity-fusion.jpg",
+      "repo_path": "rag/files/codex-memoria/plate-04-ionity-fusion.jpg"
+    },
+    {
+      "source_path": "public/files/codex-memoria/plate-05-cypher-traversal.jpg",
+      "repo_path": "rag/files/codex-memoria/plate-05-cypher-traversal.jpg"
+    },
+    {
+      "source_path": "public/files/codex-memoria/plate-06-eckart-young-geometry.jpg",
+      "repo_path": "rag/files/codex-memoria/plate-06-eckart-young-geometry.jpg"
+    },
+    {
+      "source_path": "public/files/codex-memoria/plate-07-sha256-chain-ledger.jpg",
+      "repo_path": "rag/files/codex-memoria/plate-07-sha256-chain-ledger.jpg"
+    },
+    {
+      "source_path": "public/files/codex-memoria/plate-08-back-cover-emblem.jpg",
+      "repo_path": "rag/files/codex-memoria/plate-08-back-cover-emblem.jpg"
+    },
+    {
+      "source_path": "public/files/playbooks/GLOBAL_DIRECTORY_AUTOMATION_INDEXING_MASTER_PLAYBOOK_54_NODES.md",
+      "repo_path": "rag/files/playbooks/GLOBAL_DIRECTORY_AUTOMATION_INDEXING_MASTER_PLAYBOOK_54_NODES.md"
+    },
+    {
+      "source_path": "public/files/playbooks/fig-01-closed-loop-entity-graph.jpg",
+      "repo_path": "rag/files/playbooks/fig-01-closed-loop-entity-graph.jpg"
+    },
+    {
+      "source_path": "public/files/playbooks/fig-02-automated-cicd-syndication-pipeline.jpg",
+      "repo_path": "rag/files/playbooks/fig-02-automated-cicd-syndication-pipeline.jpg"
+    },
+    {
+      "source_path": "public/files/playbooks/global_business_directory_automation_indexing_master_playbook_ionity_global.html",
+      "repo_path": "rag/files/playbooks/global_business_directory_automation_indexing_master_playbook_ionity_global.html"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_ADR_ARCHITECTURE_TEMPLATE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_ADR_ARCHITECTURE_TEMPLATE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_ADR_ARCHITECTURE_TEMPLATE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_ADR_ARCHITECTURE_TEMPLATE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_AI_GOVERNANCE_ADDENDUM_TEMPLATE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_AI_GOVERNANCE_ADDENDUM_TEMPLATE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_AI_GOVERNANCE_ADDENDUM_TEMPLATE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_AI_GOVERNANCE_ADDENDUM_TEMPLATE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_AI_POLICY_AND_GDPR_GOVERNANCE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_AI_POLICY_AND_GDPR_GOVERNANCE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_AI_POLICY_AND_GDPR_GOVERNANCE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_AI_POLICY_AND_GDPR_GOVERNANCE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_DPA_POPIA_TEMPLATE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_DPA_POPIA_TEMPLATE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_DPA_POPIA_TEMPLATE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_DPA_POPIA_TEMPLATE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_EXCO_DECISION_MEMO_TEMPLATE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_EXCO_DECISION_MEMO_TEMPLATE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_EXCO_DECISION_MEMO_TEMPLATE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_EXCO_DECISION_MEMO_TEMPLATE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_NDA_TEMPLATE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_NDA_TEMPLATE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_NDA_TEMPLATE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_NDA_TEMPLATE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_POC_TEMPLATE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_POC_TEMPLATE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_POC_TEMPLATE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_POC_TEMPLATE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_SCOPE_OF_WORK_TEMPLATE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_SCOPE_OF_WORK_TEMPLATE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_SCOPE_OF_WORK_TEMPLATE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_SCOPE_OF_WORK_TEMPLATE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_SIGNOFF_ACCEPTANCE_TEMPLATE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_SIGNOFF_ACCEPTANCE_TEMPLATE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_SIGNOFF_ACCEPTANCE_TEMPLATE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_SIGNOFF_ACCEPTANCE_TEMPLATE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_SLA_TEMPLATE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_SLA_TEMPLATE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_SLA_TEMPLATE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_SLA_TEMPLATE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_TECHNICAL_AUDIT_REPORT_TEMPLATE_2027.docx",
+      "repo_path": "rag/files/templates-2027/IONITY_TECHNICAL_AUDIT_REPORT_TEMPLATE_2027.docx"
+    },
+    {
+      "source_path": "public/files/templates-2027/IONITY_TECHNICAL_AUDIT_REPORT_TEMPLATE_2027.pdf",
+      "repo_path": "rag/files/templates-2027/IONITY_TECHNICAL_AUDIT_REPORT_TEMPLATE_2027.pdf"
+    },
+    {
+      "source_path": "public/files/templates-2027/README.md",
+      "repo_path": "rag/files/templates-2027/README.md"
+    }
+  ]
+}

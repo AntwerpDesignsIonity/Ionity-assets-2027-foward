@@ -1,0 +1,31 @@
+{
+  "repository": "Antwerp-Ecosystem-Designs-Ionity/ionity-assets",
+  "branch": "main-Ionity",
+  "generated_at": "2026-12-24T12:47:42Z",
+  "files": [
+    {
+      "source_path": "README.md",
+      "repo_path": "archive/aedi-general-assets/README.md"
+    },
+    {
+      "source_path": "-ASSETS-/assets/package-lock.json",
+      "repo_path": "archive/aedi-general-assets/-ASSETS-/assets/package-lock.json"
+    },
+    {
+      "source_path": "-ASSETS-/assets/js/cookie-manager.js",
+      "repo_path": "archive/aedi-general-assets/-ASSETS-/assets/js/cookie-manager.js"
+    },
+    {
+      "source_path": "-ASSETS-/assets/js/layout.js",
+      "repo_path": "archive/aedi-general-assets/-ASSETS-/assets/js/layout.js"
+    },
+    {
+      "source_path": "assets/lisences/Lisence governing AEDI.txt",
+      "repo_path": "archive/aedi-general-assets/assets/lisences/Lisence governing AEDI.txt"
+    },
+    {
+      "source_path": "seo/schema-organization.jsonld",
+      "repo_path": "archive/aedi-general-assets/seo/schema-organization.jsonld"
+    }
+  ]
+}

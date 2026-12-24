@@ -1,0 +1,75 @@
+{
+  "repository": "AntwerpDesignsIonity/ionity-assets1",
+  "branch": "main",
+  "generated_at": "2026-12-24T12:47:42Z",
+  "files": [
+    {
+      "source_path": "README.md",
+      "repo_path": "archive/ionity-assets1/README.md"
+    },
+    {
+      "source_path": "UUID-IONITY-GLOBAL",
+      "repo_path": "archive/ionity-assets1/UUID-IONITY-GLOBAL"
+    },
+    {
+      "source_path": "app.js",
+      "repo_path": "archive/ionity-assets1/app.js"
+    },
+    {
+      "source_path": "assets.json",
+      "repo_path": "archive/ionity-assets1/assets.json"
+    },
+    {
+      "source_path": "assets.schema.json",
+      "repo_path": "archive/ionity-assets1/assets.schema.json"
+    },
+    {
+      "source_path": "index.html",
+      "repo_path": "archive/ionity-assets1/index.html"
+    },
+    {
+      "source_path": "ionity-links.b64.txt",
+      "repo_path": "archive/ionity-assets1/ionity-links.b64.txt"
+    },
+    {
+      "source_path": "ionity-links.checksums.txt",
+      "repo_path": "archive/ionity-assets1/ionity-links.checksums.txt"
+    },
+    {
+      "source_path": "ionity-links.json",
+      "repo_path": "archive/ionity-assets1/ionity-links.json"
+    },
+    {
+      "source_path": "ionity-links.txt",
+      "repo_path": "archive/ionity-assets1/ionity-links.txt"
+    },
+    {
+      "source_path": "ionity-links.yml",
+      "repo_path": "archive/ionity-assets1/ionity-links.yml"
+    },
+    {
+      "source_path": "links-ionity-global-johan-wilhelm-van-antwerp.txt",
+      "repo_path": "archive/ionity-assets1/links-ionity-global-johan-wilhelm-van-antwerp.txt"
+    },
+    {
+      "source_path": "llms.txt",
+      "repo_path": "archive/ionity-assets1/llms.txt"
+    },
+    {
+      "source_path": "robots.txt",
+      "repo_path": "archive/ionity-assets1/robots.txt"
+    },
+    {
+      "source_path": "sitemap.xml",
+      "repo_path": "archive/ionity-assets1/sitemap.xml"
+    },
+    {
+      "source_path": "styles.css",
+      "repo_path": "archive/ionity-assets1/styles.css"
+    },
+    {
+      "source_path": "scripts/generate-catalog.mjs",
+      "repo_path": "archive/ionity-assets1/scripts/generate-catalog.mjs"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "repository": "AntwerpDesignsIonity/Ionity-Media-Clips",
+  "branch": "main",
+  "generated_at": "2026-12-24T12:47:42Z",
+  "files": [
+    {
+      "source_path": ".gitignore",
+      "repo_path": "media/motion/ionity-media-clips/.gitignore"
+    },
+    {
+      "source_path": "App.tsx",
+      "repo_path": "media/motion/ionity-media-clips/App.tsx"
+    },
+    {
+      "source_path": "README.md",
+      "repo_path": "media/motion/ionity-media-clips/README.md"
+    },
+    {
+      "source_path": "index.html",
+      "repo_path": "media/motion/ionity-media-clips/index.html"
+    },
+    {
+      "source_path": "index.tsx",
+      "repo_path": "media/motion/ionity-media-clips/index.tsx"
+    },
+    {
+      "source_path": "metadata.json",
+      "repo_path": "media/motion/ionity-media-clips/metadata.json"
+    },
+    {
+      "source_path": "package.json",
+      "repo_path": "media/motion/ionity-media-clips/package.json"
+    },
+    {
+      "source_path": "tsconfig.json",
+      "repo_path": "media/motion/ionity-media-clips/tsconfig.json"
+    },
+    {
+      "source_path": "types.ts",
+      "repo_path": "media/motion/ionity-media-clips/types.ts"
+    },
+    {
+      "source_path": "vite.config.ts",
+      "repo_path": "media/motion/ionity-media-clips/vite.config.ts"
+    },
+    {
+      "source_path": "components/ApiKeyDialog.tsx",
+      "repo_path": "media/motion/ionity-media-clips/components/ApiKeyDialog.tsx"
+    },
+    {
+      "source_path": "components/BackgroundAnimation.tsx",
+      "repo_path": "media/motion/ionity-media-clips/components/BackgroundAnimation.tsx"
+    },
+    {
+      "source_path": "components/LoadingIndicator.tsx",
+      "repo_path": "media/motion/ionity-media-clips/components/LoadingIndicator.tsx"
+    },
+    {
+      "source_path": "components/PromptForm.tsx",
+      "repo_path": "media/motion/ionity-media-clips/components/PromptForm.tsx"
+    },
+    {
+      "source_path": "components/VideoResult.tsx",
+      "repo_path": "media/motion/ionity-media-clips/components/VideoResult.tsx"
+    },
+    {
+      "source_path": "components/icons.tsx",
+      "repo_path": "media/motion/ionity-media-clips/components/icons.tsx"
+    },
+    {
+      "source_path": "services/geminiService.ts",
+      "repo_path": "media/motion/ionity-media-clips/services/geminiService.ts"
+    }
+  ]
+}

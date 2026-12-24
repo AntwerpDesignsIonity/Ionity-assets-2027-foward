@@ -1,0 +1,63 @@
+{
+  "repository": "AntwerpDesignsIonity/.ionity-assets",
+  "branch": "Root-Main",
+  "generated_at": "2026-12-24T12:47:42Z",
+  "files": [
+    {
+      "source_path": "LICENSE",
+      "repo_path": "archive/dot-ionity-assets/LICENSE"
+    },
+    {
+      "source_path": "README.md",
+      "repo_path": "archive/dot-ionity-assets/README.md"
+    },
+    {
+      "source_path": "manifest.json",
+      "repo_path": "archive/dot-ionity-assets/manifest.json"
+    },
+    {
+      "source_path": "metadata.json",
+      "repo_path": "archive/dot-ionity-assets/metadata.json"
+    },
+    {
+      "source_path": "package.json",
+      "repo_path": "archive/dot-ionity-assets/package.json"
+    },
+    {
+      "source_path": "colors/ionity-colors.css",
+      "repo_path": "archive/dot-ionity-assets/colors/ionity-colors.css"
+    },
+    {
+      "source_path": "colors/ionity-colors.json",
+      "repo_path": "archive/dot-ionity-assets/colors/ionity-colors.json"
+    },
+    {
+      "source_path": "fonts/README.md",
+      "repo_path": "archive/dot-ionity-assets/fonts/README.md"
+    },
+    {
+      "source_path": "icons/ionity-favicon.svg",
+      "repo_path": "archive/dot-ionity-assets/icons/ionity-favicon.svg"
+    },
+    {
+      "source_path": "icons/ionity-icon.svg",
+      "repo_path": "archive/dot-ionity-assets/icons/ionity-icon.svg"
+    },
+    {
+      "source_path": "images/README.md",
+      "repo_path": "archive/dot-ionity-assets/images/README.md"
+    },
+    {
+      "source_path": "logos/ionity-logo-dark.svg",
+      "repo_path": "archive/dot-ionity-assets/logos/ionity-logo-dark.svg"
+    },
+    {
+      "source_path": "logos/ionity-logo-light.svg",
+      "repo_path": "archive/dot-ionity-assets/logos/ionity-logo-light.svg"
+    },
+    {
+      "source_path": "logos/ionity-logo-primary.svg",
+      "repo_path": "archive/dot-ionity-assets/logos/ionity-logo-primary.svg"
+    }
+  ]
+}

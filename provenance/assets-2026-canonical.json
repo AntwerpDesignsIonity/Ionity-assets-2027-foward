@@ -1,0 +1,343 @@
+{
+  "repository": "Ionity-Global/ASSETS-IONITY-2026-",
+  "branch": "main",
+  "generated_at": "2026-12-24T12:47:42Z",
+  "files": [
+    {
+      "source_path": "CATALOG.html",
+      "repo_path": "archive/assets-2026/CATALOG.html"
+    },
+    {
+      "source_path": "README.md",
+      "repo_path": "archive/assets-2026/README.md"
+    },
+    {
+      "source_path": "Sally_IONITY_White_Brand_Kit_Complete.zip",
+      "repo_path": "archive/assets-2026/Sally_IONITY_White_Brand_Kit_Complete.zip"
+    },
+    {
+      "source_path": "ad-leaderboard-728x90.png",
+      "repo_path": "archive/assets-2026/ad-leaderboard-728x90.png"
+    },
+    {
+      "source_path": "ad-medium-rect-300x250.png",
+      "repo_path": "archive/assets-2026/ad-medium-rect-300x250.png"
+    },
+    {
+      "source_path": "ad-square-1080x1080.png",
+      "repo_path": "archive/assets-2026/ad-square-1080x1080.png"
+    },
+    {
+      "source_path": "ad-square-1080x1080.webp",
+      "repo_path": "archive/assets-2026/ad-square-1080x1080.webp"
+    },
+    {
+      "source_path": "ad-story-1080x1920.png",
+      "repo_path": "archive/assets-2026/ad-story-1080x1920.png"
+    },
+    {
+      "source_path": "ad-story-1080x1920.webp",
+      "repo_path": "archive/assets-2026/ad-story-1080x1920.webp"
+    },
+    {
+      "source_path": "ai-index.youtube.ionity.md",
+      "repo_path": "archive/assets-2026/ai-index.youtube.ionity.md"
+    },
+    {
+      "source_path": "ai.md",
+      "repo_path": "archive/assets-2026/ai.md"
+    },
+    {
+      "source_path": "android-chrome-192x192.png",
+      "repo_path": "archive/assets-2026/android-chrome-192x192.png"
+    },
+    {
+      "source_path": "android-chrome-512x512.png",
+      "repo_path": "archive/assets-2026/android-chrome-512x512.png"
+    },
+    {
+      "source_path": "app.js",
+      "repo_path": "archive/assets-2026/app.js"
+    },
+    {
+      "source_path": "apple-touch-icon.png",
+      "repo_path": "archive/assets-2026/apple-touch-icon.png"
+    },
+    {
+      "source_path": "email-header-600x200.png",
+      "repo_path": "archive/assets-2026/email-header-600x200.png"
+    },
+    {
+      "source_path": "favicon-16x16.png",
+      "repo_path": "archive/assets-2026/favicon-16x16.png"
+    },
+    {
+      "source_path": "favicon-32x32.png",
+      "repo_path": "archive/assets-2026/favicon-32x32.png"
+    },
+    {
+      "source_path": "favicon-48x48.png",
+      "repo_path": "archive/assets-2026/favicon-48x48.png"
+    },
+    {
+      "source_path": "favicon.ico",
+      "repo_path": "archive/assets-2026/favicon.ico"
+    },
+    {
+      "source_path": "index.html",
+      "repo_path": "archive/assets-2026/index.html"
+    },
+    {
+      "source_path": "ionity-sally-si-ai.gif",
+      "repo_path": "archive/assets-2026/ionity-sally-si-ai.gif"
+    },
+    {
+      "source_path": "johanwilhelmvanantwerp",
+      "repo_path": "archive/assets-2026/johanwilhelmvanantwerp"
+    },
+    {
+      "source_path": "johanwilhelmvanantwerp,southafrica,Aisolutionist.md.png",
+      "repo_path": "archive/assets-2026/johanwilhelmvanantwerp,southafrica,Aisolutionist.md.png"
+    },
+    {
+      "source_path": "linkedin-cover-1584x396.png",
+      "repo_path": "archive/assets-2026/linkedin-cover-1584x396.png"
+    },
+    {
+      "source_path": "llms.txt",
+      "repo_path": "archive/assets-2026/llms.txt"
+    },
+    {
+      "source_path": "og-share-1200x630.png",
+      "repo_path": "archive/assets-2026/og-share-1200x630.png"
+    },
+    {
+      "source_path": "og-share-1200x630.webp",
+      "repo_path": "archive/assets-2026/og-share-1200x630.webp"
+    },
+    {
+      "source_path": "robots.txt",
+      "repo_path": "archive/assets-2026/robots.txt"
+    },
+    {
+      "source_path": "sally-icon-128.png",
+      "repo_path": "archive/assets-2026/sally-icon-128.png"
+    },
+    {
+      "source_path": "sally-icon-256.png",
+      "repo_path": "archive/assets-2026/sally-icon-256.png"
+    },
+    {
+      "source_path": "sally-icon-64.png",
+      "repo_path": "archive/assets-2026/sally-icon-64.png"
+    },
+    {
+      "source_path": "sally-logo-mark.png",
+      "repo_path": "archive/assets-2026/sally-logo-mark.png"
+    },
+    {
+      "source_path": "sally-logo-mark.webp",
+      "repo_path": "archive/assets-2026/sally-logo-mark.webp"
+    },
+    {
+      "source_path": "sally-logo-sparkle.gif",
+      "repo_path": "archive/assets-2026/sally-logo-sparkle.gif"
+    },
+    {
+      "source_path": "sally-logo-transparent-1024.png",
+      "repo_path": "archive/assets-2026/sally-logo-transparent-1024.png"
+    },
+    {
+      "source_path": "sally-logo-white-1024.jpg",
+      "repo_path": "archive/assets-2026/sally-logo-white-1024.jpg"
+    },
+    {
+      "source_path": "sally-logo-white-1024.png",
+      "repo_path": "archive/assets-2026/sally-logo-white-1024.png"
+    },
+    {
+      "source_path": "sally-logo-white-1024.webp",
+      "repo_path": "archive/assets-2026/sally-logo-white-1024.webp"
+    },
+    {
+      "source_path": "sally-mark-white.svg",
+      "repo_path": "archive/assets-2026/sally-mark-white.svg"
+    },
+    {
+      "source_path": "sally-whatsapp-avatar.png",
+      "repo_path": "archive/assets-2026/sally-whatsapp-avatar.png"
+    },
+    {
+      "source_path": "sally-whatsapp-avatar.webp",
+      "repo_path": "archive/assets-2026/sally-whatsapp-avatar.webp"
+    },
+    {
+      "source_path": "sitemap.xml",
+      "repo_path": "archive/assets-2026/sitemap.xml"
+    },
+    {
+      "source_path": "styles.css",
+      "repo_path": "archive/assets-2026/styles.css"
+    },
+    {
+      "source_path": "twitter-card-1200x600.png",
+      "repo_path": "archive/assets-2026/twitter-card-1200x600.png"
+    },
+    {
+      "source_path": "wa-ocr-fix-needed.webp",
+      "repo_path": "archive/assets-2026/wa-ocr-fix-needed.webp"
+    },
+    {
+      "source_path": "wa-ocr-verified.png",
+      "repo_path": "archive/assets-2026/wa-ocr-verified.png"
+    },
+    {
+      "source_path": "wa-ocr-verified.webp",
+      "repo_path": "archive/assets-2026/wa-ocr-verified.webp"
+    },
+    {
+      "source_path": "wa-vault-card.png",
+      "repo_path": "archive/assets-2026/wa-vault-card.png"
+    },
+    {
+      "source_path": "wa-vault-card.webp",
+      "repo_path": "archive/assets-2026/wa-vault-card.webp"
+    },
+    {
+      "source_path": "wa-welcome-banner.png",
+      "repo_path": "archive/assets-2026/wa-welcome-banner.png"
+    },
+    {
+      "source_path": "wa-welcome-banner.webp",
+      "repo_path": "archive/assets-2026/wa-welcome-banner.webp"
+    },
+    {
+      "source_path": "Business Ionity/Compliance",
+      "repo_path": "archive/assets-2026/Business Ionity/Compliance"
+    },
+    {
+      "source_path": "Business Ionity/Copy of Portfolio_Johan_Wilhelm_van_Antwerp.docx.pdf",
+      "repo_path": "archive/assets-2026/Business Ionity/Copy of Portfolio_Johan_Wilhelm_van_Antwerp.docx.pdf"
+    },
+    {
+      "source_path": "card/contact.vcf",
+      "repo_path": "archive/assets-2026/card/contact.vcf"
+    },
+    {
+      "source_path": "card/index.html",
+      "repo_path": "archive/assets-2026/card/index.html"
+    },
+    {
+      "source_path": "card/signature.html",
+      "repo_path": "archive/assets-2026/card/signature.html"
+    },
+    {
+      "source_path": "card/dennis/contact.vcf",
+      "repo_path": "archive/assets-2026/card/dennis/contact.vcf"
+    },
+    {
+      "source_path": "card/dennis/index.html",
+      "repo_path": "archive/assets-2026/card/dennis/index.html"
+    },
+    {
+      "source_path": "card/dennis/signature.html",
+      "repo_path": "archive/assets-2026/card/dennis/signature.html"
+    },
+    {
+      "source_path": "card/ian/contact.vcf",
+      "repo_path": "archive/assets-2026/card/ian/contact.vcf"
+    },
+    {
+      "source_path": "card/ian/index.html",
+      "repo_path": "archive/assets-2026/card/ian/index.html"
+    },
+    {
+      "source_path": "card/ian/signature.html",
+      "repo_path": "archive/assets-2026/card/ian/signature.html"
+    },
+    {
+      "source_path": "card/robin/contact.vcf",
+      "repo_path": "archive/assets-2026/card/robin/contact.vcf"
+    },
+    {
+      "source_path": "card/robin/index.html",
+      "repo_path": "archive/assets-2026/card/robin/index.html"
+    },
+    {
+      "source_path": "card/robin/signature.html",
+      "repo_path": "archive/assets-2026/card/robin/signature.html"
+    },
+    {
+      "source_path": "card/william/contact.vcf",
+      "repo_path": "archive/assets-2026/card/william/contact.vcf"
+    },
+    {
+      "source_path": "card/william/index.html",
+      "repo_path": "archive/assets-2026/card/william/index.html"
+    },
+    {
+      "source_path": "card/william/signature.html",
+      "repo_path": "archive/assets-2026/card/william/signature.html"
+    },
+    {
+      "source_path": "scripts/generate-catalog.mjs",
+      "repo_path": "archive/assets-2026/scripts/generate-catalog.mjs"
+    },
+    {
+      "source_path": "wiki/Asset-Catalog.html",
+      "repo_path": "archive/assets-2026/wiki/Asset-Catalog.html"
+    },
+    {
+      "source_path": "wiki/Asset-Catalog.md",
+      "repo_path": "archive/assets-2026/wiki/Asset-Catalog.md"
+    },
+    {
+      "source_path": "wiki/Brand-and-Licensing.html",
+      "repo_path": "archive/assets-2026/wiki/Brand-and-Licensing.html"
+    },
+    {
+      "source_path": "wiki/Brand-and-Licensing.md",
+      "repo_path": "archive/assets-2026/wiki/Brand-and-Licensing.md"
+    },
+    {
+      "source_path": "wiki/Home.html",
+      "repo_path": "archive/assets-2026/wiki/Home.html"
+    },
+    {
+      "source_path": "wiki/Home.md",
+      "repo_path": "archive/assets-2026/wiki/Home.md"
+    },
+    {
+      "source_path": "wiki/IoT.html",
+      "repo_path": "archive/assets-2026/wiki/IoT.html"
+    },
+    {
+      "source_path": "wiki/IoT.md",
+      "repo_path": "archive/assets-2026/wiki/IoT.md"
+    },
+    {
+      "source_path": "wiki/Official-Links.html",
+      "repo_path": "archive/assets-2026/wiki/Official-Links.html"
+    },
+    {
+      "source_path": "wiki/Official-Links.md",
+      "repo_path": "archive/assets-2026/wiki/Official-Links.md"
+    },
+    {
+      "source_path": "wiki/README.md",
+      "repo_path": "archive/assets-2026/wiki/README.md"
+    },
+    {
+      "source_path": "wiki/SEO-and-Indexing.html",
+      "repo_path": "archive/assets-2026/wiki/SEO-and-Indexing.html"
+    },
+    {
+      "source_path": "wiki/SEO-and-Indexing.md",
+      "repo_path": "archive/assets-2026/wiki/SEO-and-Indexing.md"
+    },
+    {
+      "source_path": "wiki/index.html",
+      "repo_path": "archive/assets-2026/wiki/index.html"
+    }
+  ]
+}

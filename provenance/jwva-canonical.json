@@ -1,0 +1,263 @@
+{
+  "repository": "Ionity-Global/ionity-assets-ionity-global-jwva",
+  "branch": "main",
+  "generated_at": "2026-12-24T12:47:42Z",
+  "files": [
+    {
+      "source_path": ".gitattributes",
+      "repo_path": "archive/jwva/.gitattributes"
+    },
+    {
+      "source_path": "00-MAIN-4K-AI-Dashboard-and-Ball-HUD-3840x2160.png",
+      "repo_path": "archive/jwva/00-MAIN-4K-AI-Dashboard-and-Ball-HUD-3840x2160.png"
+    },
+    {
+      "source_path": "01-PosterArt-1440x2160.png",
+      "repo_path": "archive/jwva/01-PosterArt-1440x2160.png"
+    },
+    {
+      "source_path": "01b-PosterArt-720x1080.png",
+      "repo_path": "archive/jwva/01b-PosterArt-720x1080.png"
+    },
+    {
+      "source_path": "02-AppTileIcon-300x300.png",
+      "repo_path": "archive/jwva/02-AppTileIcon-300x300.png"
+    },
+    {
+      "source_path": "02b-AppTileIcon-VariantB-300x300.png",
+      "repo_path": "archive/jwva/02b-AppTileIcon-VariantB-300x300.png"
+    },
+    {
+      "source_path": "02c-AppTileIcon-150x150.png",
+      "repo_path": "archive/jwva/02c-AppTileIcon-150x150.png"
+    },
+    {
+      "source_path": "02d-AppTileIcon-71x71.png",
+      "repo_path": "archive/jwva/02d-AppTileIcon-71x71.png"
+    },
+    {
+      "source_path": "03-Screenshot-1-AI-Dashboard-and-Ball-HUD-1920x1080.png",
+      "repo_path": "archive/jwva/03-Screenshot-1-AI-Dashboard-and-Ball-HUD-1920x1080.png"
+    },
+    {
+      "source_path": "04-Screenshot-2-Smart-Fan-Curves-and-Pump-Guard-1920x1080.png",
+      "repo_path": "archive/jwva/04-Screenshot-2-Smart-Fan-Curves-and-Pump-Guard-1920x1080.png"
+    },
+    {
+      "source_path": "05-Screenshot-3-Live-Thermal-Heatmap-1920x1080.png",
+      "repo_path": "archive/jwva/05-Screenshot-3-Live-Thermal-Heatmap-1920x1080.png"
+    },
+    {
+      "source_path": "06-Screenshot-4-Universal-RGB-Studio-1920x1080.png",
+      "repo_path": "archive/jwva/06-Screenshot-4-Universal-RGB-Studio-1920x1080.png"
+    },
+    {
+      "source_path": "07-Screenshot-5-NetLimiter-and-Speed-Test-1920x1080.png",
+      "repo_path": "archive/jwva/07-Screenshot-5-NetLimiter-and-Speed-Test-1920x1080.png"
+    },
+    {
+      "source_path": "08-Screenshot-6-Cleaner-and-Maintenance-Suite-1920x1080.png",
+      "repo_path": "archive/jwva/08-Screenshot-6-Cleaner-and-Maintenance-Suite-1920x1080.png"
+    },
+    {
+      "source_path": "09-BoxArt-1080x1080.png",
+      "repo_path": "archive/jwva/09-BoxArt-1080x1080.png"
+    },
+    {
+      "source_path": "10-HeroBanner-4K-3840x2160.png",
+      "repo_path": "archive/jwva/10-HeroBanner-4K-3840x2160.png"
+    },
+    {
+      "source_path": "11-HeroBanner-2400x1200.png",
+      "repo_path": "archive/jwva/11-HeroBanner-2400x1200.png"
+    },
+    {
+      "source_path": "FANZi-by-Ionity-Trailer-1080p.mp4",
+      "repo_path": "archive/jwva/FANZi-by-Ionity-Trailer-1080p.mp4"
+    },
+    {
+      "source_path": "LICENSE",
+      "repo_path": "archive/jwva/LICENSE"
+    },
+    {
+      "source_path": "License-Ionity Global.txt",
+      "repo_path": "archive/jwva/License-Ionity Global.txt"
+    },
+    {
+      "source_path": "README.md",
+      "repo_path": "archive/jwva/README.md"
+    },
+    {
+      "source_path": "StoreIcon-300x300.png",
+      "repo_path": "archive/jwva/StoreIcon-300x300.png"
+    },
+    {
+      "source_path": "bench.png",
+      "repo_path": "archive/jwva/bench.png"
+    },
+    {
+      "source_path": "dashboard-stats.png",
+      "repo_path": "archive/jwva/dashboard-stats.png"
+    },
+    {
+      "source_path": "dashboard.png",
+      "repo_path": "archive/jwva/dashboard.png"
+    },
+    {
+      "source_path": "fans-curve.png",
+      "repo_path": "archive/jwva/fans-curve.png"
+    },
+    {
+      "source_path": "links.txt",
+      "repo_path": "archive/jwva/links.txt"
+    },
+    {
+      "source_path": "rgb.png",
+      "repo_path": "archive/jwva/rgb.png"
+    },
+    {
+      "source_path": "sensors-heatmap.png",
+      "repo_path": "archive/jwva/sensors-heatmap.png"
+    },
+    {
+      "source_path": "tools.png",
+      "repo_path": "archive/jwva/tools.png"
+    },
+    {
+      "source_path": "assets/assets/css/style.css",
+      "repo_path": "archive/jwva/assets/assets/css/style.css"
+    },
+    {
+      "source_path": "assets/assets/images/-transparrent-ionity-logo-edited - Copy.svg",
+      "repo_path": "archive/jwva/assets/assets/images/-transparrent-ionity-logo-edited - Copy.svg"
+    },
+    {
+      "source_path": "assets/assets/images/AEDI-LOGo.svg",
+      "repo_path": "archive/jwva/assets/assets/images/AEDI-LOGo.svg"
+    },
+    {
+      "source_path": "assets/assets/images/Eagle logo Ionity ECOSYSTEMS ionity world.svg",
+      "repo_path": "archive/jwva/assets/assets/images/Eagle logo Ionity ECOSYSTEMS ionity world.svg"
+    },
+    {
+      "source_path": "assets/assets/images/Edge intelegence eidi.svg",
+      "repo_path": "archive/jwva/assets/assets/images/Edge intelegence eidi.svg"
+    },
+    {
+      "source_path": "assets/assets/images/IONITY_REPO.svg",
+      "repo_path": "archive/jwva/assets/assets/images/IONITY_REPO.svg"
+    },
+    {
+      "source_path": "assets/assets/images/Ionity_GUI.svg",
+      "repo_path": "archive/jwva/assets/assets/images/Ionity_GUI.svg"
+    },
+    {
+      "source_path": "assets/assets/images/ai-m-custom-ionity-pcb.svg",
+      "repo_path": "archive/jwva/assets/assets/images/ai-m-custom-ionity-pcb.svg"
+    },
+    {
+      "source_path": "assets/assets/images/apple-touch-icon.svg",
+      "repo_path": "archive/jwva/assets/assets/images/apple-touch-icon.svg"
+    },
+    {
+      "source_path": "assets/assets/images/author-johan.svg",
+      "repo_path": "archive/jwva/assets/assets/images/author-johan.svg"
+    },
+    {
+      "source_path": "assets/assets/images/github-icon.svg",
+      "repo_path": "archive/jwva/assets/assets/images/github-icon.svg"
+    },
+    {
+      "source_path": "assets/assets/images/github.svg",
+      "repo_path": "archive/jwva/assets/assets/images/github.svg"
+    },
+    {
+      "source_path": "assets/assets/images/gravatar-icon.svg",
+      "repo_path": "archive/jwva/assets/assets/images/gravatar-icon.svg"
+    },
+    {
+      "source_path": "assets/assets/images/gravatar.svg",
+      "repo_path": "archive/jwva/assets/assets/images/gravatar.svg"
+    },
+    {
+      "source_path": "assets/assets/images/icon-192.svg",
+      "repo_path": "archive/jwva/assets/assets/images/icon-192.svg"
+    },
+    {
+      "source_path": "assets/assets/images/icon-512.svg",
+      "repo_path": "archive/jwva/assets/assets/images/icon-512.svg"
+    },
+    {
+      "source_path": "assets/assets/images/ionity-logo-edited.svg",
+      "repo_path": "archive/jwva/assets/assets/images/ionity-logo-edited.svg"
+    },
+    {
+      "source_path": "assets/assets/images/ionity-social-card.svg",
+      "repo_path": "archive/jwva/assets/assets/images/ionity-social-card.svg"
+    },
+    {
+      "source_path": "assets/assets/images/ionity-today-logo-edited -policy986aed-johanwilhelmvanantwerp-ionity-today-world-global-iot-ai-network-it.svg",
+      "repo_path": "archive/jwva/assets/assets/images/ionity-today-logo-edited -policy986aed-johanwilhelmvanantwerp-ionity-today-world-global-iot-ai-network-it.svg"
+    },
+    {
+      "source_path": "assets/assets/images/linkedin-icon.svg",
+      "repo_path": "archive/jwva/assets/assets/images/linkedin-icon.svg"
+    },
+    {
+      "source_path": "assets/assets/images/linkedin.svg",
+      "repo_path": "archive/jwva/assets/assets/images/linkedin.svg"
+    },
+    {
+      "source_path": "assets/assets/images/logo-dark-ionity-antwerp-designs-johan-wilhelm-van-antwerp-south-africa.svg",
+      "repo_path": "archive/jwva/assets/assets/images/logo-dark-ionity-antwerp-designs-johan-wilhelm-van-antwerp-south-africa.svg"
+    },
+    {
+      "source_path": "assets/assets/images/logo-ionity-clouds.svg",
+      "repo_path": "archive/jwva/assets/assets/images/logo-ionity-clouds.svg"
+    },
+    {
+      "source_path": "assets/assets/images/logo-white.svg",
+      "repo_path": "archive/jwva/assets/assets/images/logo-white.svg"
+    },
+    {
+      "source_path": "assets/assets/images/whatsapp.svg",
+      "repo_path": "archive/jwva/assets/assets/images/whatsapp.svg"
+    },
+    {
+      "source_path": "assets/assets/js/audio-manager.js",
+      "repo_path": "archive/jwva/assets/assets/js/audio-manager.js"
+    },
+    {
+      "source_path": "assets/assets/js/cookie-manager.js",
+      "repo_path": "archive/jwva/assets/assets/js/cookie-manager.js"
+    },
+    {
+      "source_path": "assets/assets/js/indexnow-manager.js",
+      "repo_path": "archive/jwva/assets/assets/js/indexnow-manager.js"
+    },
+    {
+      "source_path": "assets/assets/js/layout.js",
+      "repo_path": "archive/jwva/assets/assets/js/layout.js"
+    },
+    {
+      "source_path": "assets/assets/js/script.js",
+      "repo_path": "archive/jwva/assets/assets/js/script.js"
+    },
+    {
+      "source_path": "assets/css/css/style.css",
+      "repo_path": "archive/jwva/assets/css/css/style.css"
+    },
+    {
+      "source_path": "assets/js/seo-enhancement.js",
+      "repo_path": "archive/jwva/assets/js/seo-enhancement.js"
+    },
+    {
+      "source_path": "assets/js/js/cookie-manager.js",
+      "repo_path": "archive/jwva/assets/js/js/cookie-manager.js"
+    },
+    {
+      "source_path": "assets/js/js/script.js",
+      "repo_path": "archive/jwva/assets/js/js/script.js"
+    }
+  ]
+}
