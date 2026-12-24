@@ -1,0 +1,70 @@
+PROPRIETARY SOFTWARE LICENSE — GOVERNED BY POLICY 986 AED
+
+Copyright © 2018–2026 Antwerp Designs | Ionity (Pty) Ltd. All Rights Reserved. TM²
+
+Product:  Ionity Control Center (ICC)
+Author:   Johan Wilhelm van Antwerp
+ORCID:    0009-0005-7181-0347
+Web:      https://www.ionity.today | https://www.ionity.world
+Ref:      https://www.ionity.co.za
+Licence:  AED 900 (Hardware & Software) — governed by Policy 986 AED
+
+--------------------------------------------------------------------------------
+0. PRECEDENCE
+   All licences, permissions and grants relating to this Software are overruled
+   and governed by Policy 986 AED by default. Where a component of this
+   repository is explicitly marked "CC BY-NC-SA 4.0", that mark applies to that
+   component only and remains subordinate to Policy 986 AED.
+
+1. GRANT OF LICENCE
+   Subject to the terms of this licence, Licensor grants the end user a limited,
+   non-exclusive, non-transferable, revocable licence to install and use the
+   compiled, publicly released binary of the Software for personal or internal
+   business use only.
+
+2. RESTRICTIONS
+   Except as expressly permitted by applicable law or with prior written consent
+   from Licensor, you may NOT:
+   - Copy, modify, adapt, translate, or create derivative works of the Software;
+   - Reverse engineer, decompile, disassemble, or otherwise attempt to derive the
+     source code of the Software;
+   - Redistribute, sublicense, sell, rent, lease, or otherwise transfer the
+     Software to any third party;
+   - Remove or alter any proprietary notices, labels, watermarks, or marks;
+   - Use the Ionity, AEDI or Antwerp Designs marks on third-party deliverables.
+
+3. THIRD-PARTY COMPONENTS
+   ICC integrates with, but does not redistribute, the following independent
+   projects under their own licences: LibreHardwareMonitor (MPL-2.0), OpenRGB
+   (GPL-2.0), Ollama / llama.cpp (MIT), Playwright (Apache-2.0), RapidOCR
+   (Apache-2.0). Each remains the property of its respective authors.
+
+4. AI PROVIDER TERMS
+   Use of Alibaba Cloud Model Studio (Qwen / DashScope), Google AI Studio
+   (Gemini) or any OpenAI-compatible endpoint through ICC is subject to that
+   provider's own terms of service. ICC assists the user in configuring their
+   OWN accounts with human-in-the-loop consent. ICC does not create accounts
+   autonomously, does not circumvent authentication or anti-automation controls,
+   and does not share credentials.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. Direct hardware control (fan PWM, ARGB, SMBus/I2C) carries inherent
+   risk. The operator accepts full responsibility for thermal and electrical
+   outcomes on their own equipment.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL IONITY (PTY) LTD BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+   OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. TERMINATION
+   This licence is effective until terminated. Licensor may terminate at any time
+   on failure to comply with any term.
+
+8. GOVERNING LAW
+   The laws of the Republic of South Africa, together with Policy 986 AED and
+   WIPO intellectual property guidelines.
+
+Licensing enquiries: info@ionity.today | johan@ionity.today
+"Building Tomorrow, Today."  ·  "Anything is Possible with God."

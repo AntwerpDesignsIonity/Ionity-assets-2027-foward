@@ -1,0 +1,35 @@
+Ionity Control Center (iCC)
+Copyright 2018-2026 Johan Wilhelm van Antwerp — Antwerp Designs | Ionity Global (Pty) Ltd
+All trademarks, brand marks and the Ionity name remain the property of
+Ionity Global (Pty) Ltd (TM2). Governance: Policy 986 AED.
+
+This product includes software developed by Ionity Global (Pty) Ltd
+(https://www.ionity.today).
+
+Licensed under the Apache License, Version 2.0 — see the LICENSE file.
+
+--------------------------------------------------------------------------
+SIGNED
+
+   Johan Wilhelm van Antwerp
+   Founder, Technical Lead & Architect — Ionity Global (Pty) Ltd
+   ORCID: 0009-0005-7181-0347
+   Centurion, Gauteng, South Africa
+   johan@ionity.today · https://www.ionity.today
+
+   "Building Tomorrow, Today." — Anything is Possible with God.
+
+   Signed and released under the Apache License 2.0 on 2026-08-11 (SAST).
+--------------------------------------------------------------------------
+
+THIRD-PARTY NOTICES
+
+ * LibreHardwareMonitorLib (https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
+   Mozilla Public License 2.0 — used as an unmodified library dependency
+   for fan/sensor telemetry.
+
+ * OpenRGB (https://openrgb.org) — iCC contains NO OpenRGB source code.
+   The IonityRGB SDK ships an independent, clean-room implementation of the
+   publicly documented OpenRGB SDK network protocol and connects to a
+   user-installed OpenRGB server as an external process. OpenRGB itself is
+   a separate work, licensed under GPL-2.0 by its authors.

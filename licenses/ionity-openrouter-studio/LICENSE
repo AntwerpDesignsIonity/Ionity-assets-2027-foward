@@ -1,0 +1,62 @@
+IONITY (PTY) LTD - SOFTWARE LICENCE
+Ionity Global OpenRouter Studio
+Governed by Policy 986 AED | Licence AED 900 (Hardware & Software)
+
+Copyright (c) 2018-2026 Antwerp Designs | Ionity (Pty) Ltd - AEDI
+Author: Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347)
+All Rights Reserved - TM2
+
+--------------------------------------------------------------------------
+1. GRANT
+--------------------------------------------------------------------------
+Except where a file header states otherwise, this software is released under
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0), overruled and governed at all times by Policy 986 AED.
+
+You may:
+  - Use, study and run this software for non-commercial purposes.
+  - Modify and redistribute derivative works under the same terms.
+
+You must:
+  - Credit the original author: Johan Wilhelm van Antwerp, Ionity (Pty) Ltd.
+  - Preserve this licence, the AEDI headers and all provenance metadata.
+  - Mark additions as #A# and removals as #R# with a reason, per AEDI
+    fair-usage convention.
+
+You may not:
+  - Use this software commercially without a written business-relations
+    licence from Ionity (Pty) Ltd.
+  - Remove, obscure or re-attribute the Ionity / AEDI identity, watermarks
+    or brand marks.
+
+--------------------------------------------------------------------------
+2. BRAND MARKS
+--------------------------------------------------------------------------
+Ionity, AEDI, Antwerp Designs, the Ionity wordmark, the eagle mark and all
+logos in web/public/brand are the property of Ionity (Pty) Ltd (TM2). They
+are licensed for use ONLY within this project and other Ionity / Johan
+Wilhelm van Antwerp deliverables. They are NOT covered by the CC licence
+above and may not be used on third-party work.
+
+--------------------------------------------------------------------------
+3. THIRD-PARTY SERVICES
+--------------------------------------------------------------------------
+This software is an independent client for the OpenRouter API. It is not
+affiliated with, endorsed by, or sponsored by OpenRouter. Your use of
+OpenRouter is subject to their terms. You are responsible for all charges
+incurred against API keys you configure.
+
+Ionity exclusively refers to www.ionity.today and www.ionity.world. This
+entity is not affiliated with www.ionity.com or any related domains.
+
+--------------------------------------------------------------------------
+4. WARRANTY
+--------------------------------------------------------------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR OR IONITY (PTY) LTD BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+--------------------------------------------------------------------------
+Contact: info@ionity.today | ai@ionity.today | +27 646 999 877
+Web: https://www.ionity.today | https://www.ionity.world
+Building Tomorrow, Today. | Anything is Possible with God.
