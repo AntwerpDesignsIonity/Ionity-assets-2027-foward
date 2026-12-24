@@ -10,3 +10,5 @@ Browse the styled HTML hub at https://antwerpdesignsionity.github.io/Ionity-asse
 - [IoT & Edge AI Ecosystem](IoT.md) ([HTML](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/IoT.html))
 - [SEO & Google Indexing](SEO-and-Indexing.md) ([HTML](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/SEO-and-Indexing.html))
 - [Official Links & Contacts](Official-Links.md) ([HTML](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Official-Links.html))
+- [Asset Index (All Files)](Asset-Index.md) ([HTML](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Asset-Index.html))
+- [Navigation Hub](Navigation.md) ([HTML](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Navigation.html))

@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en-ZA" data-theme="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation | Ionity Global Assets</title>
+    <meta name="description" content="Branded navigation hub for the unified Ionity Global (Pty) Ltd / AEDI assets repository - jump to any collection, portal, resource or fork.">
+    <meta name="author" content="Johan Wilhelm van Antwerp - Ionity Global (Pty) Ltd">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#0b0d12">
+    <link rel="canonical" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-navigation.html">
+    <link rel="icon" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/ionity_logo.ico">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ionity Global (Pty) Ltd - Official Assets">
+    <meta property="og:title" content="Navigation">
+    <meta property="og:description" content="Branded navigation hub for the unified Ionity Global (Pty) Ltd / AEDI assets repository - jump to any collection, portal, resource or fork.">
+    <meta property="og:url" content="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-navigation.html">
+    <meta property="og:image" content="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/Ionity_Banner.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Navigation">
+    <meta name="twitter:description" content="Branded navigation hub for the unified Ionity Global (Pty) Ltd / AEDI assets repository - jump to any collection, portal, resource or fork.">
+    <meta name="twitter:image" content="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/Ionity_Banner.png">
+    <link rel="stylesheet" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/styles.css">
+    
+<style>
+  .idx-main { max-width: 1240px; margin: 0 auto; padding: 32px 24px 64px; }
+  .idx-hero { padding: 36px 0 20px; }
+  .idx-hero h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 44px); letter-spacing: -0.02em; }
+  .idx-hero .lede { color: var(--muted-strong); max-width: 820px; }
+  .idx-stats { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0 26px; }
+  .idx-stat { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; min-width: 130px; }
+  .idx-stat b { display: block; font-size: 22px; color: var(--cyan); }
+  .idx-stat span { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  .idx-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 18px; }
+  .idx-tools input { flex: 1 1 280px; min-width: 240px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; }
+  .idx-tools select { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+  .idx-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 22px; }
+  .idx-chip { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; color: var(--ink); text-decoration: none; }
+  .idx-chip:hover { border-color: var(--cyan); }
+  .idx-chip.active { background: var(--cyan-soft); border-color: var(--cyan); color: var(--cyan); }
+  .idx-section { margin: 34px 0 10px; }
+  .idx-section h2 { font-size: 20px; margin: 0 0 4px; display: flex; align-items: baseline; gap: 10px; }
+  .idx-section h2 span { font-size: 13px; color: var(--muted); font-weight: 400; }
+  .idx-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .idx-table th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border-strong); color: var(--muted-strong); font-weight: 600; position: sticky; top: 0; background: var(--bg); }
+  .idx-table td { padding: 7px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  .idx-table tr:hover td { background: var(--surface-hover); }
+  .idx-table a { color: var(--cyan); word-break: break-all; }
+  .idx-path { color: var(--muted); font-size: 12px; word-break: break-all; }
+  .idx-size { white-space: nowrap; color: var(--muted-strong); }
+  .idx-tag { font-size: 11px; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted-strong); white-space: nowrap; }
+  .idx-more { margin: 10px 0 0; }
+  .idx-more summary { cursor: pointer; color: var(--cyan); font-size: 13px; }
+  .idx-empty { color: var(--muted); padding: 18px 0; }
+  .nav-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin: 18px 0 26px; }
+  .nav-card { display: block; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; transition: .15s; }
+  .nav-card:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .nav-card b { display: block; font-size: 15px; margin-bottom: 4px; color: var(--ink); }
+  .nav-card span { font-size: 12.5px; color: var(--muted-strong); }
+  .nav-card .cnt { display: inline-block; margin-top: 8px; font-size: 11px; color: var(--cyan); border: 1px solid var(--cyan-soft); background: var(--cyan-soft); padding: 2px 8px; border-radius: 999px; }
+  .nav-section-title { font-size: 20px; margin: 30px 0 4px; }
+  .nav-section-sub { color: var(--muted); margin: 0 0 12px; font-size: 13px; }
+  .nav-collection-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; border-bottom: 1px solid var(--border); font-size: 13.5px; text-decoration: none; color: inherit; }
+  .nav-collection-row:hover { background: var(--surface-hover); }
+  .nav-collection-row b { color: var(--ink); font-weight: 600; }
+  .nav-collection-row small { color: var(--muted); margin-left: 10px; font-weight: 400; }
+  .nav-collection-row .right { color: var(--muted-strong); white-space: nowrap; }
+  .brand-banner { display: flex; gap: 14px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 18px; margin: 14px 0 22px; }
+  .brand-banner img { height: 42px; width: auto; }
+  .brand-banner div { font-size: 13px; color: var(--muted-strong); }
+  .brand-banner b { color: var(--ink); }
+  @media (max-width: 720px) { .idx-table .idx-hide { display: none; } }
+</style><script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"WebPage","name":"Ionity Assets Navigation","url":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-navigation.html","description":"Branded navigation hub for all Ionity Global (Pty) Ltd / AEDI assets, collections, portals and forks."},
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Ionity Global","item":"https://www.ionity.today/"},
+      {"@type":"ListItem","position":2,"name":"Ionity Assets","item":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/"},
+      {"@type":"ListItem","position":3,"name":"Navigation","item":"https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-navigation.html"}
+    ]}
+  ]}</script>
+  </head>
+  <body>
+    <div class="brand-accent-bar" aria-hidden="true"></div>
+    <header class="masthead">
+      <a class="brand" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index.html" aria-label="Ionity Assets home">
+        <img src="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/brand/logos/ionity-global-logo-primary.svg" alt="Ionity Global (Pty) Ltd" onerror="this.onerror=null;this.src='https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/Ionity_Global_Pty_LTD_Transparrent_optimized_1000.png';">
+        <span class="brand-badge">Assets Hub</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index.html#collections">Collections</a>
+        <a href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html">Index</a>
+        <a href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-navigation.html">Navigation</a>
+        <a href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Home.html">Wiki Docs</a>
+        <a href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/card/">Digital Cards</a>
+        <a href="https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/wiki" target="_blank" rel="noreferrer">GH Wiki</a>
+        <a class="github-link" href="https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward" target="_blank" rel="noreferrer"><span>GitHub</span></a>
+      </nav>
+    </header>
+    <main class="idx-main">
+    <div class="brand-banner">
+      <img src="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/brand/logos/ionity-global-logo-primary.svg" alt="Ionity Global (Pty) Ltd" onerror="this.onerror=null;this.src='https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/Ionity_Global_Pty_LTD_Transparrent_optimized_1000.png';">
+      <div><b>Ionity Global (Pty) Ltd &middot; AEDI</b><br>Unified Assets Hub 2027 &middot; Policy 986 AED &middot; License AED 900 &middot; Building Tomorrow, Today.</div>
+    </div>
+    <div class="idx-hero">
+      <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> Branded Navigation Hub</p>
+      <h1>Navigation</h1>
+      <p class="lede">Jump straight to any collection, portal, resource or fork of the Ionity assets ecosystem.  6 345 assets &middot; 27 collections &middot; 4.15 GB.</p>
+    </div>
+
+    <h2 class="nav-section-title">Explore Assets</h2>
+    <div class="nav-grid">
+      <a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html"><b>Asset Index</b><span>All 6 345 files, searchable & filterable</span><span class="cnt">6 345 files</span></a>
+      <a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index.html"><b>Interactive Directory</b><span>Visual gallery with previews</span><span class="cnt">Live</span></a>
+      <a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Asset-Catalog.html"><b>Asset Catalog</b><span>Taxonomy, formats, URL contracts & schema</span></a>
+      <a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json"><b>assets.json</b><span>Machine-readable catalog of every asset</span></a>
+    </div>
+
+    <h2 class="nav-section-title">Collections</h2>
+    <p class="nav-section-sub">27 classified folders — click a collection to open its index.</p>
+    <div class="table-scroll"><div class="nav-collections"><a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-derivatives">
+      <span><b>Derivatives</b><small>Web-ready PNG, AVIF, PWA, favicon, ICO, poster &amp; social exports.</small></span>
+      <span class="right">2 982 files &middot; 376.5 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-ionity-gif">
+      <span><b>Ionity GIF — Stickers &amp; Emoji</b><small>WhatsApp/Telegram/Discord sticker packs, emoji sets, animated GIFs &amp; master archive.</small></span>
+      <span class="right">1 079 files &middot; 1.44 GB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-ansi">
+      <span><b>ANSI &amp; ASCII Art</b><small>Terminal art banners, logos &amp; shell scripts.</small></span>
+      <span class="right">425 files &middot; 31.9 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-media-images">
+      <span><b>Media — Images</b><small>PNG, JPG, WEBP &amp; AVIF product logos, artwork, banners, screenshots.</small></span>
+      <span class="right">403 files &middot; 115.0 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-business-pack">
+      <span><b>Business Pack</b><small>12-folder press &amp; partner kit: logos, marks, favicons, social, team, portfolios, motion, brand system, terminal, vectors, modern formats.</small></span>
+      <span class="right">343 files &middot; 204.0 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-assets">
+      <span><b>Web Assets</b><small>Core web media, videos, audio clips &amp; governance texts.</small></span>
+      <span class="right">198 files &middot; 423.4 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-archive">
+      <span><b>Archive by Source</b><small>Unique files pulled from the other asset repositories (2026 canonical, JWVA, AEDI general, ionity-assets1, .ionity-assets, founder repo).</small></span>
+      <span class="right">186 files &middot; 125.3 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-root">
+      <span><b>Root Files</b><small>Top-level portfolios, standards PDFs, animated cards, banners &amp; icons.</small></span>
+      <span class="right">119 files &middot; 509.8 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-brand">
+      <span><b>Brand — logos, marks, tokens</b><small>Canonical Ionity Global &amp; AEDI logos, marks, product marks, swatches, design tokens, music &amp; brand clips.</small></span>
+      <span class="right">105 files &middot; 158.2 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-rag">
+      <span><b>RAG · Templates · Playbooks</b><small>Official vector brand marks &amp; icons, 2027 templates (DOCX/PDF), playbooks, Codex Memoria book &amp; illustrations.</small></span>
+      <span class="right">85 files &middot; 34.8 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-metadata">
+      <span><b>Metadata &amp; Manifests</b><small>Manifests, ionity-metadata, Meta-Data-AEDI, org profiles, SEO snippets, ecosystem-registry.json.</small></span>
+      <span class="right">77 files &middot; 891 KB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-licenses">
+      <span><b>Licenses &amp; Policy 986 AED</b><small>Policy 986 AED, AED 900/990, EULAs, SECURITY.md, PRIVACY.md, CITATION.cff.</small></span>
+      <span class="right">63 files &middot; 821 KB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-media-motion">
+      <span><b>Media — Motion</b><small>GIF, MP4 &amp; WEBM animations and clips.</small></span>
+      <span class="right">62 files &middot; 177.5 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-media-vectors">
+      <span><b>Media — Vectors</b><small>SVG vector graphics, icons &amp; diagrams.</small></span>
+      <span class="right">44 files &middot; 13.5 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-card">
+      <span><b>Digital Business Cards</b><small>Interactive cards, QR codes, signatures &amp; vCards (Johan, Ian, Dennis, Robin, William).</small></span>
+      <span class="right">40 files &middot; 9.4 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-4k-walls">
+      <span><b>4K Wallpapers</b><small>High-resolution 4K Ionity wallpapers &amp; desktop backdrops.</small></span>
+      <span class="right">29 files &middot; 404.8 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-wiki">
+      <span><b>Wiki Documentation</b><small>Indexable HTML &amp; Markdown documentation mirroring the GitHub Wiki.</small></span>
+      <span class="right">23 files &middot; 8.0 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-data">
+      <span><b>Data &amp; Links</b><small>Official link registries &amp; mirror JSON catalog.</small></span>
+      <span class="right">18 files &middot; 134 KB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-media-icons">
+      <span><b>Media — Icons</b><small>ICO favicons &amp; Windows/web app icons.</small></span>
+      <span class="right">16 files &middot; 542 KB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-media-documents">
+      <span><b>Media — Documents</b><small>PDF &amp; DOCX standards, guides &amp; specifications.</small></span>
+      <span class="right">12 files &middot; 18.0 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-provenance">
+      <span><b>Provenance</b><small>Source repositories, per-file source→repo path maps and every skipped duplicate.</small></span>
+      <span class="right">10 files &middot; 1.7 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-mario-sounds">
+      <span><b>Mario Sounds</b><small>Retro sound-effect assets.</small></span>
+      <span class="right">7 files &middot; 250 KB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-themes">
+      <span><b>Themes &amp; Design Tokens</b><small>Ionity CSS design system (ionity-css-and-theme), variables &amp; cross-repo UI themes.</small></span>
+      <span class="right">6 files &middot; 30 KB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-media-fonts">
+      <span><b>Media — Fonts</b><small>Typography &amp; font files.</small></span>
+      <span class="right">5 files &middot; 310 KB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-archives">
+      <span><b>Archives</b><small>Packaged media &amp; asset archive bundles.</small></span>
+      <span class="right">4 files &middot; 86.5 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-process">
+      <span><b>Process</b><small>Scope visualisations, briefings &amp; architecture diagrams.</small></span>
+      <span class="right">3 files &middot; 14.0 MB</span>
+    </a>
+<a class="nav-collection-row" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html#g-scripts">
+      <span><b>scripts</b><small></small></span>
+      <span class="right">1 files &middot; 30 KB</span>
+    </a></div></div>
+
+    <h2 class="nav-section-title">Documentation & Resources</h2>
+    <div class="nav-grid"><a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/" target="_blank" rel="noreferrer"><b>Interactive Asset Directory</b><span>Searchable gallery, previews, one-click copy raw URLs.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html" target="_blank" rel="noreferrer"><b>Asset Index (all files)</b><span>6 345 files, searchable &amp; filterable.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Asset-Catalog.html" target="_blank" rel="noreferrer"><b>Asset Catalog &amp; Taxonomy</b><span>Folder taxonomy, formats, URL contracts, JSON schema.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Repository-Ecosystem.html" target="_blank" rel="noreferrer"><b>Repository Ecosystem</b><span>All public Ionity repositories audited &amp; linked.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Brand-and-Licensing.html" target="_blank" rel="noreferrer"><b>Brand &amp; Licensing</b><span>Brand colours, logo rules, Policy 986 AED, licenses.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/AI-and-Agent-Access.html" target="_blank" rel="noreferrer"><b>AI &amp; Agent Access</b><span>assets.json, ecosystem-registry.json &amp; llms.txt recipes.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/IoT.html" target="_blank" rel="noreferrer"><b>IoT &amp; Edge AI Ecosystem</b><span>Edge AI, AIoT, IO // WAY gateway &amp; hardware stack.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/SEO-and-Indexing.html" target="_blank" rel="noreferrer"><b>SEO &amp; Indexing</b><span>Schema.org @graph, Open Graph, sitemap, crawlers.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Official-Links.html" target="_blank" rel="noreferrer"><b>Official Links &amp; Identity</b><span>Verified domains, ORCID, GitHub orgs &amp; socials.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/card/" target="_blank" rel="noreferrer"><b>Digital Business Cards</b><span>Interactive cards, QR codes, signatures &amp; vCards.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json" target="_blank" rel="noreferrer"><b>Machine Catalog assets.json</b><span>Every asset: path, category, format, bytes, URLs.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/llms.txt" target="_blank" rel="noreferrer"><b>AI discovery llms.txt</b><span>AI/agent discovery guide.</span></a>
+<a class="nav-card" href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/metadata/ecosystem-registry.json" target="_blank" rel="noreferrer"><b>Ecosystem provenance</b><span>Every source repository and its contributed files.</span></a>
+<a class="nav-card" href="https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward" target="_blank" rel="noreferrer"><b>GitHub Repository</b><span>Canonical source repository (main).</span></a>
+<a class="nav-card" href="https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/wiki" target="_blank" rel="noreferrer"><b>GitHub Wiki</b><span>Community wiki (Markdown).</span></a>
+<a class="nav-card" href="https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/releases/tag/assets-2027" target="_blank" rel="noreferrer"><b>Release: large assets</b><span>706 MB sticker &amp; emoji master archive.</span></a>
+<a class="nav-card" href="https://github.com/Ionity-Global/Ionity-assets-2027-foward" target="_blank" rel="noreferrer"><b>Fork: Ionity-Global</b><span>Fork for PR workflow.</span></a>
+<a class="nav-card" href="https://github.com/Ionity-Global-Pty-Ltd/Ionity-assets-2027-foward" target="_blank" rel="noreferrer"><b>Fork: Ionity-Global-Pty-Ltd</b><span>Fork for PR workflow.</span></a>
+<a class="nav-card" href="https://github.com/Antwerp-Ecosystem-Designs-Ionity/Ionity-assets-2027-foward" target="_blank" rel="noreferrer"><b>Fork: Antwerp-Ecosystem-Designs-Ionity</b><span>Fork for PR workflow.</span></a>
+<a class="nav-card" href="https://www.ionity.today" target="_blank" rel="noreferrer"><b>ionity.today</b><span>Official website.</span></a>
+<a class="nav-card" href="https://www.ionity.co.za" target="_blank" rel="noreferrer"><b>ionity.co.za</b><span>Official website (ZA).</span></a></div>
+
+    <h2 class="nav-section-title">Official Channels</h2>
+    <div class="nav-grid"><a class="nav-card" href="https://github.com/AntwerpDesignsIonity" target="_blank" rel="noreferrer"><b>GitHub</b><span>https://github.com/AntwerpDesignsIonity</span></a>
+<a class="nav-card" href="https://www.linkedin.com/in/ionity" target="_blank" rel="noreferrer"><b>LinkedIn</b><span>linkedin.com/in/ionity</span></a>
+<a class="nav-card" href="https://www.ionity.today" target="_blank" rel="noreferrer"><b>ionity.today</b><span>ionity.today</span></a>
+<a class="nav-card" href="https://www.ionity.co.za" target="_blank" rel="noreferrer"><b>ionity.co.za</b><span>ionity.co.za</span></a></div>
+
+    <h2 class="nav-section-title">Forks & Main</h2>
+    <div class="nav-grid">
+      <a class="nav-card" href="https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward" target="_blank" rel="noreferrer"><b>AntwerpDesignsIonity</b><span>MAIN / canonical</span></a>
+<a class="nav-card" href="https://github.com/Ionity-Global/Ionity-assets-2027-foward" target="_blank" rel="noreferrer"><b>Ionity-Global</b><span>fork</span></a>
+<a class="nav-card" href="https://github.com/Ionity-Global-Pty-Ltd/Ionity-assets-2027-foward" target="_blank" rel="noreferrer"><b>Ionity-Global-Pty-Ltd</b><span>fork</span></a>
+<a class="nav-card" href="https://github.com/Antwerp-Ecosystem-Designs-Ionity/Ionity-assets-2027-foward" target="_blank" rel="noreferrer"><b>Antwerp-Ecosystem-Designs-Ionity</b><span>fork</span></a>
+    </div>
+  </main>
+    <footer class="site-footer container" role="contentinfo">
+      <p>Ionity Global (Pty) Ltd &middot; AEDI &middot; Policy 986 AED &middot; (c) 2018-2026 Antwerp Designs - All Rights Reserved - TM2</p>
+      <p>
+        <a href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/">Hosted Asset Directory</a> &middot;
+        <a href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Home.html">Wiki Docs</a> &middot;
+        <a href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json">assets.json</a> &middot;
+        <a href="https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/llms.txt">llms.txt</a> &middot;
+        <a href="https://www.ionity.today">ionity.today</a> &middot;
+        <a href="https://www.ionity.co.za">ionity.co.za</a> &middot;
+        Not affiliated with ionity.com.
+      </p>
+    </footer>
+  </body>
+</html>

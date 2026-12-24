@@ -2,7 +2,7 @@
 
 > **Brand Disambiguation:** *Ionity* here refers exclusively to **Ionity Global (Pty) Ltd / Ionity (Pty) Ltd** (https://www.ionity.today · https://www.ionity.co.za) in Centurion, Gauteng, South Africa. It is **not affiliated** with the European EV-charging company at `ionity.com`.
 
-Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — consolidating **6 338 indexed files (3.9 GB)** across **26 classified collections** and **60 public Ionity repositories** (2 388 exact duplicates automatically skipped via Git SHA & SHA-256).
+Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — consolidating **6 345 indexed files (3.9 GB)** across **27 classified collections** and **60 public Ionity repositories** (2 388 exact duplicates automatically skipped via Git SHA & SHA-256).
 
 ## Hub at a Glance
 
@@ -11,15 +11,17 @@ Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — c
 | **Hosted Interactive Directory (GitHub Pages)** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/ |
 | **Indexable HTML Documentation** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Home.html |
 | **GitHub Wiki** | https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/wiki |
-| **Full JSON Catalog (`6 338` assets)** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json |
+| **Full JSON Catalog (`6 345` assets)** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json |
 | **35-Repo Ecosystem Provenance** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/metadata/ecosystem-registry.json |
 | **Digital Business Cards** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/card/ |
 | **AI Discovery Guide (`llms.txt`)** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/llms.txt |
 
 ## Wiki Guide Map
 
-- [[Repository-Ecosystem]] — All 60 public Ionity Global repositories audited & consolidated
-- [[Asset-Catalog]] — Full 23-collection folder taxonomy, formats, URLs & `assets.json` schema
+- [[Index]] - Complete asset index: every file grouped by collection (searchable HTML at index-assets.html)
+- [[Navigation]] - Branded navigation hub: collections, portals, resources, socials & forks
+- [[Repository-Ecosystem]] - All 60 public Ionity Global repositories audited & consolidated
+- [[Asset-Catalog]] - Full 27-collection folder taxonomy, formats, URLs & `assets.json` schema
 - [[Brand-and-Licensing]] — Official brand colors, logo rules, Policy 986 AED & 63 consolidated licenses
 - [[AI-and-Agent-Access]] — Programmatic APIs, `assets.json`, `ecosystem-registry.json` & `llms.txt`
 - [[IoT]] — Edge AI, AIoT, IO // WAY gateway & industrial IoT hardware stack

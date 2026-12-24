@@ -16,6 +16,8 @@ Official public registry for **Ionity Global (Pty) Ltd / Ionity (Pty) Ltd / AEDI
 | Destination | URL |
 |---|---|
 | **Hosted Asset Directory (GitHub Pages)** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/ |
+| **Asset Index — all files, searchable** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html |
+| **Navigation Hub — branded** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-navigation.html |
 | **Indexable Documentation Hub (HTML Wiki)** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Home.html |
 | **GitHub Wiki** | https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward/wiki |
 | **Public Repository Ecosystem Map** | https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/wiki/Repository-Ecosystem.html |

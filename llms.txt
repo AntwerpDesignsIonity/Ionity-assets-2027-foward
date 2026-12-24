@@ -5,6 +5,8 @@
 ## Canonical Endpoints
 
 - Hosted Asset Directory: https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/
+- Asset Index (all files, searchable): https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-assets.html
+- Navigation Hub (branded): https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/index-navigation.html
 - Full JSON Asset Catalog: https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json
 - JSON Schema (2020-12): https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.schema.json
 - Public Ecosystem Registry (60 repos · 3 orgs): https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/metadata/ecosystem-registry.json

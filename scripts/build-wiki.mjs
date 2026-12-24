@@ -93,6 +93,8 @@ const PAGES = [
           <thead><tr><th>Page</th><th>Purpose</th></tr></thead>
           <tbody>
             <tr><td><a href="../"><strong>Interactive Asset Directory</strong></a></td><td>Searchable visual gallery &amp; compact index table with lightbox previews, backdrop switcher &amp; one-click copy.</td></tr>
+            <tr><td><a href="../index-assets.html"><strong>Asset Index (All Files)</strong></a></td><td>Every file in the repository (${catalog.asset_count.toLocaleString()}) grouped by collection, searchable &amp; filterable by format.</td></tr>
+            <tr><td><a href="../index-navigation.html"><strong>Navigation Hub</strong></a></td><td>Branded navigation page: collections, portals, resources, socials &amp; forks.</td></tr>
             <tr><td><a href="Repository-Ecosystem.html"><strong>Repository Ecosystem</strong></a></td><td>Complete directory of all ${ecosystem.public_repos_audited} public Ionity Global &amp; Ionity-Global repositories consolidated into this hub.</td></tr>
             <tr><td><a href="Asset-Catalog.html"><strong>Asset Catalog &amp; Classifications</strong></a></td><td>Folder-by-folder breakdown, format counts, raw/Pages/LFS URL contracts &amp; JSON schema.</td></tr>
             <tr><td><a href="Brand-and-Licensing.html"><strong>Brand &amp; Licensing</strong></a></td><td>Official color palette, logo usage rules, Policy 986 AED &amp; consolidated license index.</td></tr>
@@ -130,8 +132,10 @@ Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — c
 
 ## Wiki Guide Map
 
-- [[Repository-Ecosystem]] — All ${ecosystem.public_repos_audited} public Ionity Global repositories audited & consolidated
-- [[Asset-Catalog]] — Full 23-collection folder taxonomy, formats, URLs & \`assets.json\` schema
+- [[Index]] - Complete asset index: every file grouped by collection (searchable HTML at index-assets.html)
+- [[Navigation]] - Branded navigation hub: collections, portals, resources, socials & forks
+- [[Repository-Ecosystem]] - All ${ecosystem.public_repos_audited} public Ionity Global repositories audited & consolidated
+- [[Asset-Catalog]] - Full ${collectionEntries.length}-collection folder taxonomy, formats, URLs & \`assets.json\` schema
 - [[Brand-and-Licensing]] — Official brand colors, logo rules, Policy 986 AED & ${licenseAssets.length} consolidated licenses
 - [[AI-and-Agent-Access]] — Programmatic APIs, \`assets.json\`, \`ecosystem-registry.json\` & \`llms.txt\`
 - [[IoT]] — Edge AI, AIoT, IO // WAY gateway & industrial IoT hardware stack
@@ -579,6 +583,72 @@ Submit \`${BASE_URL}sitemap.xml\` in Google Search Console and link this hub fro
 > *Ionity* refers exclusively to **Ionity Global (Pty) Ltd** (\`www.ionity.today\` / \`www.ionity.co.za\`) and is **not affiliated** with \`ionity.com\`.
 `,
   },
+
+  {
+    slug: 'Asset-Index',
+    navTitle: 'Asset Index (All Files)',
+    title: 'Asset Index \u2014 Every File in the Ionity Assets Repository',
+    description: 'Complete searchable index of every file in the unified Ionity Global (Pty) Ltd / AEDI assets repository, grouped by classified collection with direct Pages, raw and GitHub links.',
+    lead: 'The complete asset index: every file in the repository, grouped by classified collection. Use the search box and format filter to find any asset; click a filename to open it on GitHub Pages.',
+    htmlBody: () => `
+      <div class="callout">
+        <strong>${catalog.asset_count.toLocaleString()} indexed files</strong> across <strong>${collectionEntries.length} classified collections</strong> (${totalSizeStr} total). Prefer the richer standalone page: <a href="${BASE_URL}index-assets.html">open the full Asset Index</a>.
+      </div>
+      <h2>Collections</h2>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Collection</th><th>Files</th><th>Size</th></tr></thead>
+        <tbody>
+          ${collectionEntries.map(([col, info]) => `<tr><td><a href="${BASE_URL}index-assets.html#g-${col.replace(/[^a-z0-9]+/gi, '-').toLowerCase()}"><code>${esc(col === 'root' ? '/' : col + '/')}</code></a></td><td>${info.count.toLocaleString()}</td><td>${fmtBytes(info.bytes)}</td></tr>`).join('\n          ')}
+        </tbody>
+      </table></div>
+      <h2>All Files</h2>
+      <p>See <a href="${BASE_URL}index-assets.html">index-assets.html</a> for the full searchable listing of all ${catalog.asset_count.toLocaleString()} assets, or fetch <a href="../assets.json"><code>assets.json</code></a> for the machine-readable catalog.</p>
+    `,
+    mdBody: () => `# Asset Index \u2014 Every File in the Ionity Assets Repository
+
+> **${catalog.asset_count.toLocaleString()} indexed files** across **${collectionEntries.length} classified collections** (${totalSizeStr} total).
+
+- **Full searchable index (HTML):** ${BASE_URL}index-assets.html
+- **Machine-readable catalog:** ${BASE_URL}assets.json
+- **Branded navigation hub:** ${BASE_URL}index-navigation.html
+
+## Collections
+
+| Collection | Files | Size |
+|---|---:|---:|
+${collectionEntries.map(([col, info]) => `| [${col === 'root' ? '/' : col + '/'}](${BASE_URL}index-assets.html#g-${col.replace(/[^a-z0-9]+/gi, '-').toLowerCase()}) | ${info.count.toLocaleString()} | ${fmtBytes(info.bytes)} |`).join('\n')}
+
+> The complete per-file listing lives in [${BASE_URL}index-assets.html](${BASE_URL}index-assets.html) and is generated from \`assets.json\` by \`node scripts/build-index.mjs\`.
+`,
+  },
+
+  {
+    slug: 'Navigation',
+    navTitle: 'Navigation Hub',
+    title: 'Navigation Hub \u2014 Ionity Assets',
+    description: 'Branded navigation hub for the unified Ionity Global (Pty) Ltd / AEDI assets repository \u2014 jump to any collection, portal, resource, social channel or fork.',
+    lead: 'One branded page to reach everything in the Ionity assets ecosystem: collections, documentation, catalogs, cards, official channels and forks.',
+    htmlBody: () => `
+      <div class="table-scroll"><table>
+        <thead><tr><th>Section</th><th>Link</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Branded Navigation (live)</strong></td><td><a href="${BASE_URL}index-navigation.html">${BASE_URL}index-navigation.html</a></td></tr>
+          <tr><td><strong>Asset Index</strong></td><td><a href="${BASE_URL}index-assets.html">${BASE_URL}index-assets.html</a></td></tr>
+          <tr><td><strong>Interactive Directory</strong></td><td><a href="${BASE_URL}">${BASE_URL}</a></td></tr>
+          <tr><td><strong>Repository</strong></td><td><a href="${REPO_URL}" target="_blank" rel="noreferrer">${REPO_URL}</a></td></tr>
+        </tbody>
+      </table></div>
+      <p>Open the <a href="${BASE_URL}index-navigation.html"><strong>branded Navigation hub</strong></a> for the full card-based map of every collection, portal, resource and fork.</p>
+    `,
+    mdBody: () => `# Navigation Hub \u2014 Ionity Assets
+
+- **Branded navigation (live):** ${BASE_URL}index-navigation.html
+- **Asset index:** ${BASE_URL}index-assets.html
+- **Interactive directory:** ${BASE_URL}
+- **Repository:** ${REPO_URL}
+- **assets.json:** ${BASE_URL}assets.json
+`,
+  },
 ]
 
 function renderHtmlPage(page, idx) {
@@ -749,6 +819,8 @@ if (GH_WIKI_DIR && fs.existsSync(GH_WIKI_DIR)) {
   const sidebar = `### Ionity Global Assets Hub
 
 - [[Home]]
+- [[Index|Asset Index (All Files)]]
+- [[Navigation|Navigation Hub]]
 - [[Repository-Ecosystem|Repository Ecosystem (${ecosystem.public_repos_audited} Repos)]]
 - [[Asset-Catalog|Asset Catalog & Folders]]
 - [[Brand-and-Licensing|Brand & Policy 986 AED]]
