@@ -1,6 +1,6 @@
 # Asset Catalog & Classification Folder Map
 
-Every file in [`AntwerpDesignsIonity/Ionity-assets-2027-foward`](https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward) is classified and indexed in [`assets.json`](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json) (**6 345 files · 3.9 GB**).
+Every file in [`AntwerpDesignsIonity/Ionity-assets-2027-foward`](https://github.com/AntwerpDesignsIonity/Ionity-assets-2027-foward) is classified and indexed in [`assets.json`](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/assets.json) (**6 433 files · 3.9 GB**).
 
 ## Classified Collections (27)
 
@@ -12,13 +12,13 @@ Every file in [`AntwerpDesignsIonity/Ionity-assets-2027-foward`](https://github.
 | `media/images/` | 403 | 109.7 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=media%2Fimages#catalog) | Non-duplicate PNG, JPG, WEBP & AVIF product logos, artwork, banners & screenshots across 35 public repos. |
 | `business-pack/` | 343 | 194.5 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=business-pack#catalog) | Curated 12-folder press & partner kit (logos, marks, favicons, social, team, portfolios, motion, brand system, terminal, vectors, modern formats). |
 | `assets/` | 198 | 403.7 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=assets#catalog) | Core web media, videos, audio clips & governance texts. |
+| `brand/` | 187 | 152.7 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=brand#catalog) | Canonical Ionity Global & AEDI logos, marks, product marks, swatches, design tokens, music & brand clips. |
 | `archive/` | 186 | 119.5 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=archive#catalog) | Unique files pulled from the other asset repositories (2026 canonical, JWVA, AEDI general, ionity-assets1, .ionity-assets, founder repo). |
 | `/` | 119 | 486.2 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=root#catalog) | Top-level portfolios, software standards PDFs, animated cards, banners & icons. |
-| `brand/` | 105 | 150.9 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=brand#catalog) | Canonical Ionity Global & AEDI logos, marks, product marks, swatches, design tokens, music & brand clips. |
 | `rag/` | 85 | 33.2 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=rag#catalog) | Public RAG index deliverables: official vector brand marks & icons, 2027 templates (DOCX/PDF), playbooks, Codex Memoria book & illustrations. |
-| `metadata/` | 77 | 870 KB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=metadata#catalog) | Consolidated manifests, ionity-metadata, Meta-Data-AEDI, org profiles, SEO snippets & ecosystem-registry.json. |
+| `metadata/` | 77 | 864 KB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=metadata#catalog) | Consolidated manifests, ionity-metadata, Meta-Data-AEDI, org profiles, SEO snippets & ecosystem-registry.json. |
+| `media/motion/` | 66 | 169.3 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=media%2Fmotion#catalog) | Non-duplicate GIF, MP4 & WEBM animations and clips. |
 | `licenses/` | 63 | 802 KB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=licenses#catalog) | Deduplicated licenses, Policy 986 AED, AED 900/990, EULAs, SECURITY.md, PRIVACY.md & CITATION.cff from all public repos. |
-| `media/motion/` | 62 | 169.3 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=media%2Fmotion#catalog) | Non-duplicate GIF, MP4 & WEBM animations and clips. |
 | `media/vectors/` | 44 | 12.9 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=media%2Fvectors#catalog) | Non-duplicate SVG vector graphics, icons & diagrams across public Ionity repos. |
 | `card/` | 40 | 8.9 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=card#catalog) | Interactive digital business cards, QR codes, signatures & vCards for Johan, Ian, Dennis, Robin & William. |
 | `4k Walls/` | 29 | 386.0 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=4k%20Walls#catalog) | High-resolution 4K Ionity wallpapers & desktop backdrops. |
@@ -32,7 +32,7 @@ Every file in [`AntwerpDesignsIonity/Ionity-assets-2027-foward`](https://github.
 | `media/fonts/` | 5 | 303 KB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=media%2Ffonts#catalog) | Non-duplicate typography & font files. |
 | `archives/` | 4 | 82.5 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=archives#catalog) | Packaged media & asset archive bundles. |
 | `process/` | 3 | 13.4 MB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=process#catalog) | Scope visualisations, briefings & architecture diagrams. |
-| `scripts/` | 1 | 29 KB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=scripts#catalog) | Assets in scripts/ |
+| `scripts/` | 3 | 35 KB | [Filter →](https://antwerpdesignsionity.github.io/Ionity-assets-2027-foward/?col=scripts#catalog) | Assets in scripts/ |
 
 ## URL Contracts
 

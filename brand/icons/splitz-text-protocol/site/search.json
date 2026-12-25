@@ -1,0 +1,19 @@
+# Search for Agents
+
+`https://text.ionity.co.za/.well-known/search` is the Cloudflare Search for Agents endpoint for this site. Send a natural-language question and get the most relevant passages from this site's content as Markdown.
+
+## Usage
+
+```sh
+curl 'https://text.ionity.co.za/.well-known/search?q=how%20do%20I%20get%20started'
+```
+
+URL-encode `q`. The response is `200` `text/markdown`: a `## <source> (score: <n>)` section per matching passage, or `No results found.`
+
+## Notes
+
+- Queries are trimmed and limited to 8000 characters.
+- `QUERY` with a `text/plain` or JSON `{"q": "..."}` body (UTF-8, up to 64 KiB) is also supported.
+- `503` means search is being set up or is unavailable; retry later (honor `Retry-After`).
+
+Docs: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/

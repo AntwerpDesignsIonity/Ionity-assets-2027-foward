@@ -1,0 +1,42 @@
+name: aether-visuals
+path: media/motion/aether-visuals
+title: AETHER Visuals - Animated Backdrop Collection
+classification: PUBLIC
+author: Johan Wilhelm van Antwerp
+organisation: Ionity Global (Pty) Ltd | AEDI
+governance: Policy 986 AED
+license: AED 900
+rights: (c) 2018-2026 Antwerp Designs | Ionity Global (Pty) Ltd - All Rights Reserved - TM2
+web: https://www.ionity.today
+reference: https://www.ionity.co.za
+updated: 2026-12-25
+version: 1.0.0
+purpose: >-
+  AETHER (Chromatic Halftone Wave and Free-Floating Neural Manifold) - two
+  self-contained, dependency-free HTML5 animated backdrop visuals. Open in any
+  browser at full screen; used as living brand backgrounds for screens, sites,
+  stream overlays and presentations.
+asset_count: 2
+total_bytes: 53865
+formats:
+  html: 2
+keywords:
+  - aether
+  - matrix
+  - neuralia
+  - backdrop
+  - webgl
+  - canvas
+  - animation
+  - visual
+assets:
+  - file: aether-matrix-v3.html
+    bytes: 18478
+    format: html
+    engine: WebGL
+    description: AETHER // MATRIX v3 - Chromatic Halftone Wave Backdrop (micro-dot matrix, iridescent wave sweep, click ripples)
+  - file: aether-neuralia.html
+    bytes: 35387
+    format: html
+    engine: Canvas 2D
+    description: AETHER // NEURALIA - Ultra-Crisp Free-Floating Backdrop (6 sculptural neural formations, shockwaves, auto-morph)

@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>AETHER // NEURALIA — Ultra-Crisp Free-Floating Backdrop</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #02040a;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    #aether-backdrop {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      display: block;
+      touch-action: none;
+      cursor: default;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="aether-backdrop"></canvas>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /* --------------------------------------------------------------------------
+       * 1. CANVAS & TRUE HIDPI INITIALIZATION
+       * -------------------------------------------------------------------------- */
+      const canvas = document.getElementById('aether-backdrop');
+      const ctx = canvas.getContext('2d', { alpha: false, desynchronized: true });
+
+      const FORMATION_COUNT = 6;
+
+      const state = {
+        width: window.innerWidth,
+        height: window.innerHeight,
+        dpr: Math.min(window.devicePixelRatio || 1, 3),
+        time: 0,
+        formation: 0, // 0..5
+        autoMorph: true,
+        nextMorphTime: 16,
+        mouse: {
+          x: window.innerWidth * 0.5,
+          y: window.innerHeight * 0.5,
+          targetX: window.innerWidth * 0.5,
+          targetY: window.innerHeight * 0.5,
+          active: false,
+        },
+        floater: {
+          x: window.innerWidth * 0.5,
+          y: window.innerHeight * 0.5,
+          z: 0,
+          vx: 16,
+          vy: -10,
+          vz: 0,
+          tiltX: 0,
+          tiltY: 0,
+        },
+        shockwaves: [],
+        pulses: [],
+      };
+
+      /* --------------------------------------------------------------------------
+       * 2. HIGH-RES OPTICAL SPRITES & ANTI-BANDING FILM GRAIN
+       * -------------------------------------------------------------------------- */
+      // Curated luminous jewel-tone palette
+      const PALETTE = [
+        [56, 232, 255],  // Crystalline Cyan
+        [124, 108, 255], // Electric Periwinkle
+        [168, 85, 247],  // Astral Violet
+        [244, 114, 182], // Rose Plasma
+        [96, 165, 250],  // Deep Sapphire
+      ];
+
+      // 256x256 ultra-smooth Gaussian glow sprite (eliminates blocky/fuzzy pixels)
+      function createOpticalGlow(r, g, b, withFlare = false) {
+        const size = 256;
+        const off = document.createElement('canvas');
+        off.width = size;
+        off.height = size;
+        const o = off.getContext('2d');
+        const c = size * 0.5;
+
+        // Soft outer atmospheric bloom (true Gaussian-like multi-stop curve)
+        const halo = o.createRadialGradient(c, c, 0, c, c, c);
+        halo.addColorStop(0.00, `rgba(255, 255, 255, 1.0)`);
+        halo.addColorStop(0.07, `rgba(${Math.min(255, r + 90)}, ${Math.min(255, g + 90)}, ${Math.min(255, b + 90)}, 0.96)`);
+        halo.addColorStop(0.16, `rgba(${r}, ${g}, ${b}, 0.62)`);
+        halo.addColorStop(0.32, `rgba(${r}, ${g}, ${b}, 0.20)`);
+        halo.addColorStop(0.56, `rgba(${r}, ${g}, ${b}, 0.055)`);
+        halo.addColorStop(0.80, `rgba(${r}, ${g}, ${b}, 0.012)`);
+        halo.addColorStop(1.00, `rgba(${r}, ${g}, ${b}, 0.0)`);
+
+        o.fillStyle = halo;
+        o.fillRect(0, 0, size, size);
+
+        // Subtle 4-point optical diffraction star flare for hero/hub nodes
+        if (withFlare) {
+          o.save();
+          o.translate(c, c);
+          o.globalCompositeOperation = 'lighter';
+
+          for (let a = 0; a < 2; a++) {
+            o.rotate(a * Math.PI * 0.5);
+            const flare = o.createLinearGradient(-c * 0.85, 0, c * 0.85, 0);
+            flare.addColorStop(0.0, `rgba(${r}, ${g}, ${b}, 0)`);
+            flare.addColorStop(0.42, `rgba(${r}, ${g}, ${b}, 0.16)`);
+            flare.addColorStop(0.50, `rgba(255, 255, 255, 0.72)`);
+            flare.addColorStop(0.58, `rgba(${r}, ${g}, ${b}, 0.16)`);
+            flare.addColorStop(1.0, `rgba(${r}, ${g}, ${b}, 0)`);
+            o.fillStyle = flare;
+            o.fillRect(-c * 0.85, -1.3, c * 1.7, 2.6);
+          }
+          o.restore();
+        }
+
+        return off;
+      }
+
+      // Fine monochrome dither pattern to eliminate 8-bit gradient banding in dark voids
+      function createDitherPattern() {
+        const size = 128;
+        const off = document.createElement('canvas');
+        off.width = size;
+        off.height = size;
+        const o = off.getContext('2d');
+        const img = o.createImageData(size, size);
+        const d = img.data;
+        for (let i = 0; i < d.length; i += 4) {
+          const v = Math.random() > 0.5 ? 255 : 0;
+          d[i] = v;
+          d[i + 1] = v;
+          d[i + 2] = v;
+          d[i + 3] = 5; // Ultra-subtle ~2% optical grain
+        }
+        o.putImageData(img, 0, 0);
+        return ctx.createPattern(off, 'repeat');
+      }
+
+      const glowSprites = PALETTE.map(([r, g, b]) => createOpticalGlow(r, g, b, false));
+      const heroSprites = PALETTE.map(([r, g, b]) => createOpticalGlow(r, g, b, true));
+      const shockSprite = createOpticalGlow(215, 248, 255, true);
+      let ditherPattern = null;
+
+      /* --------------------------------------------------------------------------
+       * 3. MULTI-LAYER DEEP SPACE BACKDROP (ZERO BANDING, VOLUMETRIC DEPTH)
+       * -------------------------------------------------------------------------- */
+      const nebulae = [
+        { color: [22, 30, 96],   alpha: 0.34, radiusScale: 0.82, speedX: 0.06, speedY: 0.05, phase: 0.2, follow: 0.14 },
+        { color: [14, 116, 168], alpha: 0.16, radiusScale: 0.58, speedX: 0.09, speedY: 0.07, phase: 1.8, follow: 0.28 },
+        { color: [98, 48, 188],  alpha: 0.18, radiusScale: 0.64, speedX: 0.07, speedY: 0.09, phase: 3.4, follow: 0.22 },
+        { color: [190, 56, 132], alpha: 0.10, radiusScale: 0.48, speedX: 0.10, speedY: 0.06, phase: 5.0, follow: 0.18 },
+      ];
+
+      // Layer A: Razor-sharp distant pinpoint starfield (1px crisp stars)
+      const STAR_COUNT = 260;
+      const deepStars = new Array(STAR_COUNT);
+      for (let i = 0; i < STAR_COUNT; i++) {
+        deepStars[i] = {
+          x: Math.random(),
+          y: Math.random(),
+          depth: 0.15 + Math.random() * 0.55,
+          radius: 0.45 + Math.random() * 0.9,
+          phase: Math.random() * Math.PI * 2,
+          speed: 0.5 + Math.random() * 1.4,
+          tint: i % 5 === 0 ? [185, 232, 255] : i % 7 === 0 ? [225, 200, 255] : [235, 242, 255],
+        };
+      }
+
+      // Layer B: Mid-ground free-floating luminous dust motes (bokeh parallax)
+      const MOTE_COUNT = 95;
+      const dustMotes = new Array(MOTE_COUNT);
+      for (let i = 0; i < MOTE_COUNT; i++) {
+        dustMotes[i] = {
+          x: Math.random(),
+          y: Math.random(),
+          z: 0.35 + Math.random() * 0.85,
+          vx: (Math.random() - 0.5) * 0.009,
+          vy: (Math.random() - 0.5) * 0.009,
+          size: 0.9 + Math.random() * 2.1,
+          phase: Math.random() * Math.PI * 2,
+          paletteIndex: i % PALETTE.length,
+        };
+      }
+
+      function drawBackdrop(dt, t) {
+        const w = state.width;
+        const h = state.height;
+        const maxDim = Math.max(w, h);
+
+        // 1. Deep Obsidian-to-Midnight Void Gradient (clean opaque frame = zero muddy trails)
+        ctx.globalCompositeOperation = 'source-over';
+        const baseGrad = ctx.createRadialGradient(
+          w * 0.5, h * 0.48, 0,
+          w * 0.5, h * 0.5, maxDim * 0.85
+        );
+        baseGrad.addColorStop(0.0, '#070b18');
+        baseGrad.addColorStop(0.55, '#040711');
+        baseGrad.addColorStop(1.0, '#010206');
+        ctx.fillStyle = baseGrad;
+        ctx.fillRect(0, 0, w, h);
+
+        // 2. Volumetric Drifting Nebula Clouds
+        ctx.globalCompositeOperation = 'screen';
+        for (let i = 0; i < nebulae.length; i++) {
+          const n = nebulae[i];
+          const driftX = w * (0.5 + 0.36 * Math.sin(t * n.speedX + n.phase));
+          const driftY = h * (0.5 + 0.32 * Math.cos(t * n.speedY + n.phase * 1.27));
+          const nx = driftX * (1 - n.follow) + state.floater.x * n.follow;
+          const ny = driftY * (1 - n.follow) + state.floater.y * n.follow;
+          const r = maxDim * n.radiusScale;
+
+          const grad = ctx.createRadialGradient(nx, ny, 0, nx, ny, r);
+          grad.addColorStop(0.0, `rgba(${n.color[0]}, ${n.color[1]}, ${n.color[2]}, ${n.alpha})`);
+          grad.addColorStop(0.45, `rgba(${n.color[0]}, ${n.color[1]}, ${n.color[2]}, ${(n.alpha * 0.36).toFixed(4)})`);
+          grad.addColorStop(1.0, 'rgba(2, 4, 10, 0)');
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, w, h);
+        }
+
+        // 3. Ambient Core Aura that moves with the Free-Floating Entity
+        const coreAuraR = Math.min(w, h) * (0.42 + state.floater.z * 0.08);
+        const coreAura = ctx.createRadialGradient(
+          state.floater.x, state.floater.y, 0,
+          state.floater.x, state.floater.y, coreAuraR
+        );
+        coreAura.addColorStop(0.0, 'rgba(56, 189, 248, 0.12)');
+        coreAura.addColorStop(0.45, 'rgba(124, 92, 255, 0.055)');
+        coreAura.addColorStop(1.0, 'rgba(2, 4, 10, 0)');
+        ctx.fillStyle = coreAura;
+        ctx.fillRect(0, 0, w, h);
+
+        // 4. Razor-Sharp Distant Pinpoint Stars
+        const normMX = (state.mouse.x - w * 0.5) / (w || 1);
+        const normMY = (state.mouse.y - h * 0.5) / (h || 1);
+
+        ctx.globalCompositeOperation = 'lighter';
+        for (let i = 0; i < STAR_COUNT; i++) {
+          const s = deepStars[i];
+          // Slow celestial drift
+          s.x += dt * 0.0016 * s.depth;
+          s.y -= dt * 0.0007 * s.depth;
+          if (s.x > 1.02) s.x -= 1.04;
+          if (s.y < -0.02) s.y += 1.04;
+
+          const px = s.x * w - normMX * 14 * s.depth;
+          const py = s.y * h - normMY * 12 * s.depth;
+          const twinkle = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(t * s.speed + s.phase));
+          const alpha = (0.18 + s.depth * 0.62) * twinkle;
+
+          ctx.fillStyle = `rgba(${s.tint[0]}, ${s.tint[1]}, ${s.tint[2]}, ${alpha.toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(px, py, s.radius, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // 5. Free-Floating Luminous Dust Motes
+        for (let i = 0; i < MOTE_COUNT; i++) {
+          const m = dustMotes[i];
+          const flowX = Math.sin(m.y * 4.5 + t * 0.2 + m.phase) * 0.0038;
+          const flowY = Math.cos(m.x * 4.5 - t * 0.17 + m.phase) * 0.0038;
+
+          m.x += (m.vx + flowX) * dt * m.z;
+          m.y += (m.vy + flowY) * dt * m.z;
+          if (m.x < -0.05) m.x += 1.1;
+          else if (m.x > 1.05) m.x -= 1.1;
+          if (m.y < -0.05) m.y += 1.1;
+          else if (m.y > 1.05) m.y -= 1.1;
+
+          const px = m.x * w - normMX * 34 * m.z;
+          const py = m.y * h - normMY * 28 * m.z;
+          const pulse = 0.45 + 0.55 * Math.sin(t * 1.1 + m.phase);
+          const drawSize = m.size * (9 + m.z * 7);
+
+          ctx.globalAlpha = (0.12 + 0.24 * m.z) * pulse;
+          ctx.drawImage(
+            glowSprites[m.paletteIndex],
+            px - drawSize * 0.5,
+            py - drawSize * 0.5,
+            drawSize,
+            drawSize
+          );
+        }
+        ctx.globalAlpha = 1;
+      }
+
+      /* --------------------------------------------------------------------------
+       * 4. 3D NEURAL MANIFOLD — 6 SCULPTURAL FORMATION TYPES
+       * -------------------------------------------------------------------------- */
+      const NODE_COUNT = 1080;
+      const GOLDEN_ANGLE = Math.PI * (3 - Math.sqrt(5));
+      const nodes = new Array(NODE_COUNT);
+
+      for (let i = 0; i < NODE_COUNT; i++) {
+        const frac = i / NODE_COUNT;
+        const rand1 = Math.random();
+        const rand2 = Math.random();
+
+        // Type 0: Neural Sovereign (Dual-shell Fibonacci sphere + inner nucleus + tilted ring)
+        let s0x, s0y, s0z;
+        if (i < NODE_COUNT * 0.18) {
+          // Dense glowing inner nucleus
+          const f = i / (NODE_COUNT * 0.18);
+          const phi = Math.acos(1 - 2 * f);
+          const theta = GOLDEN_ANGLE * i;
+          const r = 0.36;
+          s0x = Math.sin(phi) * Math.cos(theta) * r;
+          s0y = Math.sin(phi) * Math.sin(theta) * r;
+          s0z = Math.cos(phi) * r;
+        } else if (i < NODE_COUNT * 0.78) {
+          // Main Fibonacci geodesic shell
+          const idx = i - Math.floor(NODE_COUNT * 0.18);
+          const f = idx / (NODE_COUNT * 0.60);
+          const phi = Math.acos(1 - 2 * f);
+          const theta = GOLDEN_ANGLE * idx;
+          s0x = Math.sin(phi) * Math.cos(theta);
+          s0y = Math.sin(phi) * Math.sin(theta);
+          s0z = Math.cos(phi);
+        } else {
+          // Tilted orbital Dyson ring
+          const idx = i - Math.floor(NODE_COUNT * 0.78);
+          const a = (idx / (NODE_COUNT * 0.22)) * Math.PI * 2;
+          const r = 1.24 + (rand1 - 0.5) * 0.14;
+          const tilt = 0.42;
+          const rx = Math.cos(a) * r;
+          const ry = (rand2 - 0.5) * 0.06;
+          const rz = Math.sin(a) * r;
+          s0x = rx;
+          s0y = ry * Math.cos(tilt) - rz * Math.sin(tilt);
+          s0z = rz * Math.cos(tilt) + ry * Math.sin(tilt);
+        }
+
+        // Type 1: Trefoil Quantum Ribbon parameters
+        const trefoilT = frac * Math.PI * 2;
+        const ribbonAngle = (i % 12) / 12 * Math.PI * 2;
+        const ribbonSpread = 0.14 + (rand1 * 0.14);
+
+        // Type 2: Astral Double Helix parameters
+        const helixRole = i % 10; // 0..3 strand A, 4..7 strand B, 8..9 cross-rungs
+        const helixT = frac * Math.PI * 5.2 - Math.PI * 2.6;
+        const helixRungLerp = (i % 2 === 0 ? 0.25 : 0.75) + (rand1 - 0.5) * 0.4;
+
+        // Type 3: Braided Quantum Torus Knot parameters
+        const torusU = frac * Math.PI * 2;
+        const torusV = (i % 36) / 36 * Math.PI * 2;
+
+        // Type 4: Celestial Butterfly / Harmonic Attractor
+        const bfT = frac * Math.PI * 12;
+        const bfTerm = Math.exp(Math.cos(bfT)) - 2 * Math.cos(4 * bfT) - Math.pow(Math.sin(bfT / 12), 5);
+        const bfScale = 0.34;
+        const s4x = Math.sin(bfT) * bfTerm * bfScale;
+        const s4y = -Math.cos(bfT) * bfTerm * bfScale;
+        const s4z = Math.sin(bfT * 2) * 0.42 + (rand1 - 0.5) * 0.22;
+
+        // Type 5: Barred Spiral Galaxy (4 logarithmic arms + dense core)
+        let s5x, s5y, s5z;
+        if (i < NODE_COUNT * 0.20) {
+          const a = rand1 * Math.PI * 2;
+          const r = Math.pow(rand2, 1.5) * 0.34;
+          s5x = Math.cos(a) * r;
+          s5y = (Math.random() - 0.5) * 0.22 * (1 - r * 2);
+          s5z = Math.sin(a) * r;
+        } else {
+          const arm = i % 4;
+          const r = 0.18 + Math.pow((i - NODE_COUNT * 0.20) / (NODE_COUNT * 0.80), 0.78) * 1.25;
+          const angle = (arm * Math.PI * 0.5) + r * 3.1 + (rand1 - 0.5) * (0.48 / (r + 0.35));
+          s5x = Math.cos(angle) * r;
+          s5y = (rand2 - 0.5) * 0.16 * Math.exp(-r * 0.8);
+          s5z = Math.sin(angle) * r;
+        }
+
+        nodes[i] = {
+          x: s0x, y: s0y, z: s0z,
+          s0x, s0y, s0z,
+          trefoilT, ribbonAngle, ribbonSpread,
+          helixRole, helixT, helixRungLerp,
+          torusU, torusV,
+          s4x, s4y, s4z,
+          s5x, s5y, s5z,
+          phase: Math.random() * Math.PI * 2,
+          driftFreq: 0.45 + Math.random() * 0.75,
+          size: 0.75 + Math.random() * 1.45,
+          paletteIndex: i % PALETTE.length,
+          color: PALETTE[i % PALETTE.length],
+          isHub: i % 9 === 0,
+          isHero: i % 17 === 0, // Gets subtle 4-point optical diffraction flare
+          px: 0, py: 0,
+          prevPx: 0, prevPy: 0,
+          hasPrev: false,
+          depth: 0, alpha: 0,
+        };
+      }
+
+      /* --------------------------------------------------------------------------
+       * 5. FREE-FLOATING PHYSICS ENGINE (WEIGHTLESS ROAMING IN BACKDROP SPACE)
+       * -------------------------------------------------------------------------- */
+      function lerp(a, b, t) {
+        return a + (b - a) * t;
+      }
+
+      function updateFloater(dt, t) {
+        const f = state.floater;
+        const w = state.width;
+        const h = state.height;
+        const minDim = Math.min(w, h);
+
+        // Wide, organic non-repeating roaming area across the full viewport
+        const padX = Math.min(w * 0.22, Math.max(115, minDim * 0.20));
+        const padY = Math.min(h * 0.22, Math.max(95, minDim * 0.20));
+
+        const wanderX =
+          w * 0.5 +
+          (w * 0.5 - padX) * (0.60 * Math.sin(t * 0.16) + 0.40 * Math.cos(t * 0.067 + 1.3));
+        const wanderY =
+          h * 0.5 +
+          (h * 0.5 - padY) * (0.56 * Math.cos(t * 0.125 + 0.8) + 0.44 * Math.sin(t * 0.083 + 2.4));
+        const wanderZ = 0.55 * Math.sin(t * 0.105 + 0.5) + 0.35 * Math.cos(t * 0.049);
+
+        let ax = (wanderX - f.x) * 0.24;
+        let ay = (wanderY - f.y) * 0.24;
+        let az = (wanderZ - f.z) * 0.36;
+
+        // Gentle cursor curiosity
+        if (state.mouse.active) {
+          const dx = state.mouse.x - f.x;
+          const dy = state.mouse.y - f.y;
+          const dist = Math.hypot(dx, dy) || 1;
+          const range = minDim * 0.78;
+          if (dist > 85 && dist < range) {
+            const pull = 20 * (1 - dist / range);
+            ax += (dx / dist) * pull;
+            ay += (dy / dist) * pull;
+          }
+        }
+
+        // Soft edge containment
+        const marginX = Math.min(w * 0.16, 150);
+        const marginY = Math.min(h * 0.16, 130);
+        if (f.x < marginX) ax += (marginX - f.x) * 1.5;
+        if (f.x > w - marginX) ax -= (f.x - (w - marginX)) * 1.5;
+        if (f.y < marginY) ay += (marginY - f.y) * 1.5;
+        if (f.y > h - marginY) ay -= (f.y - (h - marginY)) * 1.5;
+
+        const damping = Math.exp(-1.32 * dt);
+        f.vx = (f.vx + ax * dt) * damping;
+        f.vy = (f.vy + ay * dt) * damping;
+        f.vz = (f.vz + az * dt) * damping;
+
+        f.x += f.vx * dt;
+        f.y += f.vy * dt;
+        f.z += f.vz * dt;
+
+        f.tiltY = lerp(f.tiltY, Math.max(-0.55, Math.min(0.55, f.vx * 0.0028)), dt * 2.6);
+        f.tiltX = lerp(f.tiltX, Math.max(-0.45, Math.min(0.45, -f.vy * 0.0028)), dt * 2.6);
+      }
+
+      /* --------------------------------------------------------------------------
+       * 6. INTERACTION: SHOCKWAVES, IMPULSE NUDGE & FORMATION SWITCHING
+       * -------------------------------------------------------------------------- */
+      function emitShockwave(x, y, nudgeFloater = true) {
+        const sx = x ?? state.floater.x;
+        const sy = y ?? state.floater.y;
+
+        state.shockwaves.push({
+          x: sx,
+          y: sy,
+          radius: 8,
+          maxRadius: Math.max(state.width, state.height) * 0.88,
+          strength: 1.0,
+        });
+
+        if (nudgeFloater) {
+          const dx = state.floater.x - sx;
+          const dy = state.floater.y - sy;
+          const dist = Math.hypot(dx, dy) || 1;
+          const maxRange = Math.min(state.width, state.height) * 0.65;
+          if (dist < maxRange) {
+            const impulse = (1 - dist / maxRange) * 155;
+            state.floater.vx += (dx / dist) * impulse;
+            state.floater.vy += (dy / dist) * impulse;
+          }
+        }
+      }
+
+      function setFormation(index, manual = true) {
+        state.formation = ((index % FORMATION_COUNT) + FORMATION_COUNT) % FORMATION_COUNT;
+        if (manual) {
+          state.nextMorphTime = state.time + 22;
+        }
+        emitShockwave(state.floater.x, state.floater.y, false);
+      }
+
+      function resizeCanvas() {
+        const prevW = state.width || window.innerWidth;
+        const prevH = state.height || window.innerHeight;
+        state.width = window.innerWidth;
+        state.height = window.innerHeight;
+        state.dpr = Math.min(window.devicePixelRatio || 1, 3);
+        canvas.width = Math.floor(state.width * state.dpr);
+        canvas.height = Math.floor(state.height * state.dpr);
+        ctx.setTransform(state.dpr, 0, 0, state.dpr, 0, 0);
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
+
+        state.floater.x = (state.floater.x / prevW) * state.width;
+        state.floater.y = (state.floater.y / prevH) * state.height;
+      }
+
+      window.addEventListener('mousemove', (e) => {
+        state.mouse.targetX = e.clientX;
+        state.mouse.targetY = e.clientY;
+        state.mouse.active = true;
+      });
+
+      window.addEventListener('mouseleave', () => {
+        state.mouse.active = false;
+      });
+
+      canvas.addEventListener('click', (e) => {
+        emitShockwave(e.clientX, e.clientY, true);
+      });
+
+      canvas.addEventListener('dblclick', () => {
+        setFormation(state.formation + 1, true);
+      });
+
+      canvas.addEventListener('touchstart', (e) => {
+        if (e.touches.length > 0) {
+          const touch = e.touches[0];
+          state.mouse.targetX = touch.clientX;
+          state.mouse.targetY = touch.clientY;
+          state.mouse.active = true;
+          emitShockwave(touch.clientX, touch.clientY, true);
+        }
+      }, { passive: true });
+
+      canvas.addEventListener('touchmove', (e) => {
+        if (e.touches.length > 0) {
+          state.mouse.targetX = e.touches[0].clientX;
+          state.mouse.targetY = e.touches[0].clientY;
+        }
+      }, { passive: true });
+
+      canvas.addEventListener('touchend', () => {
+        state.mouse.active = false;
+      }, { passive: true });
+
+      // Silent controls: 1-6 formations, Space pulse, A toggle auto-morph
+      window.addEventListener('keydown', (e) => {
+        if (e.key >= '1' && e.key <= '6') {
+          setFormation(Number(e.key) - 1, true);
+        } else if (e.code === 'Space') {
+          e.preventDefault();
+          emitShockwave(state.floater.x, state.floater.y, false);
+        } else if (e.key === 'a' || e.key === 'A') {
+          state.autoMorph = !state.autoMorph;
+          state.nextMorphTime = state.time + 16;
+        }
+      });
+
+      window.addEventListener('resize', resizeCanvas);
+
+      /* --------------------------------------------------------------------------
+       * 7. MAIN 60FPS RENDER LOOP
+       * -------------------------------------------------------------------------- */
+      let lastTime = performance.now();
+
+      function render(now) {
+        const dt = Math.min((now - lastTime) / 1000, 0.05);
+        lastTime = now;
+        state.time += dt;
+
+        const t = state.time;
+        const w = state.width;
+        const h = state.height;
+        const minDim = Math.min(w, h);
+
+        if (state.autoMorph && t >= state.nextMorphTime) {
+          state.nextMorphTime = t + 16;
+          setFormation(state.formation + 1, false);
+        }
+
+        state.mouse.x = lerp(state.mouse.x, state.mouse.targetX, 0.065);
+        state.mouse.y = lerp(state.mouse.y, state.mouse.targetY, 0.065);
+
+        updateFloater(dt, t);
+
+        // 1. Multi-layer deep space backdrop
+        drawBackdrop(dt, t);
+
+        const fx = state.floater.x;
+        const fy = state.floater.y;
+        const fz = state.floater.z;
+        const scale = minDim * (0.265 + fz * 0.045);
+        const fov = minDim * 0.96;
+
+        // 2. 3D Rotation + Parallax + Velocity Banking
+        const normMX = (state.mouse.x - w * 0.5) / (w * 0.5 || 1);
+        const normMY = (state.mouse.y - h * 0.5) / (h * 0.5 || 1);
+        const rotY = t * 0.16 + normMX * 0.34 + state.floater.tiltY;
+        const rotX = Math.sin(t * 0.11) * 0.24 + normMY * 0.28 + state.floater.tiltX;
+        const cosY = Math.cos(rotY), sinY = Math.sin(rotY);
+        const cosX = Math.cos(rotX), sinX = Math.sin(rotX);
+
+        // 3. Advance Shockwaves
+        for (let s = state.shockwaves.length - 1; s >= 0; s--) {
+          const sw = state.shockwaves[s];
+          sw.radius += dt * minDim * 0.85;
+          sw.strength = Math.max(0, 1 - sw.radius / sw.maxRadius);
+          if (sw.strength <= 0.01) {
+            state.shockwaves.splice(s, 1);
+          }
+        }
+
+        // 4. Update & Project 3D Nodes
+        ctx.globalCompositeOperation = 'lighter';
+        const morphRate = Math.min(1, dt * 2.9);
+        const activeHubs = [];
+
+        for (let i = 0; i < NODE_COUNT; i++) {
+          const n = nodes[i];
+          let tx = 0, ty = 0, tz = 0;
+
+          if (state.formation === 0) {
+            // 1: Neural Sovereign (Core + Shell + Orbiting Ring)
+            const breathe = 1 + 0.09 * Math.sin(t * 1.2 + n.phase + n.s0y * 2.4);
+            tx = n.s0x * breathe;
+            ty = n.s0y * breathe;
+            tz = n.s0z * breathe;
+          } else if (state.formation === 1) {
+            // 2: Trefoil Quantum Ribbon
+            const tt = n.trefoilT + t * 0.22;
+            const cxK = (Math.sin(tt) + 2 * Math.sin(2 * tt)) * 0.38;
+            const cyK = (Math.cos(tt) - 2 * Math.cos(2 * tt)) * 0.38;
+            const czK = (-Math.sin(3 * tt)) * 0.44;
+            const twist = n.ribbonAngle + tt * 3;
+            tx = cxK + Math.cos(twist) * n.ribbonSpread;
+            ty = cyK + Math.sin(twist) * n.ribbonSpread;
+            tz = czK + Math.sin(twist * 0.5) * n.ribbonSpread;
+          } else if (state.formation === 2) {
+            // 3: Astral Double Helix
+            const hFlow = n.helixT + t * 0.35;
+            const yNorm = ((hFlow + Math.PI * 2.6) % (Math.PI * 5.2)) / (Math.PI * 5.2) * 2.2 - 1.1;
+            const angle = yNorm * 4.2 + t * 0.5;
+            const r = 0.56 + 0.08 * Math.sin(yNorm * 3 + t);
+            if (n.helixRole < 4) {
+              tx = Math.cos(angle) * r;
+              tz = Math.sin(angle) * r;
+              ty = yNorm;
+            } else if (n.helixRole < 8) {
+              tx = Math.cos(angle + Math.PI) * r;
+              tz = Math.sin(angle + Math.PI) * r;
+              ty = yNorm;
+            } else {
+              // Luminous cross-rungs bridging both strands
+              const ax = Math.cos(angle) * r, az = Math.sin(angle) * r;
+              const bx = -ax, bz = -az;
+              tx = lerp(ax, bx, n.helixRungLerp);
+              tz = lerp(az, bz, n.helixRungLerp);
+              ty = yNorm;
+            }
+          } else if (state.formation === 3) {
+            // 4: Braided Quantum Torus
+            const u = n.torusU + t * 0.2;
+            const v = n.torusV + u * 3 + Math.sin(u * 2 - t) * 0.4;
+            const R = 0.86;
+            const rTube = 0.34 * (1 + 0.22 * Math.sin(u * 3 + t * 1.4));
+            tx = (R + rTube * Math.cos(v)) * Math.cos(u);
+            ty = (R + rTube * Math.cos(v)) * Math.sin(u) * 0.78;
+            tz = rTube * Math.sin(v) * 1.35;
+          } else if (state.formation === 4) {
+            // 5: Celestial Butterfly / Harmonic Attractor
+            const wingFlap = 1 + 0.14 * Math.sin(t * 1.35 + Math.abs(n.s4x) * 2.2);
+            tx = n.s4x * wingFlap;
+            ty = n.s4y * (1 + 0.06 * Math.cos(t * 1.1 + n.phase));
+            tz = n.s4z + Math.sin(t * 1.35 + n.s4x * 2.0) * 0.18;
+          } else {
+            // 6: Barred Spiral Galaxy
+            const swirl = t * 0.22;
+            const cS = Math.cos(swirl), sS = Math.sin(swirl);
+            tx = (n.s5x * cS - n.s5z * sS) * 1.02;
+            ty = n.s5y + Math.sin(t * 0.85 + n.phase) * 0.04;
+            tz = (n.s5z * cS + n.s5x * sS) * 1.02;
+          }
+
+          // Subtle weightless micro-float per node
+          tx += Math.sin(t * n.driftFreq + n.phase) * 0.025;
+          ty += Math.cos(t * n.driftFreq * 0.9 + n.phase) * 0.025;
+
+          n.x = lerp(n.x, tx, morphRate);
+          n.y = lerp(n.y, ty, morphRate);
+          n.z = lerp(n.z, tz, morphRate);
+
+          const wx = n.x * scale;
+          const wy = n.y * scale;
+          const wz = n.z * scale;
+
+          const x1 = wx * cosY - wz * sinY;
+          const z1 = wz * cosY + wx * sinY;
+          const y2 = wy * cosX - z1 * sinX;
+          const z2 = z1 * cosX + wy * sinX;
+
+          const depth = fov / (fov + z2 + minDim * (0.54 - fz * 0.14));
+          if (depth <= 0.06) {
+            n.hasPrev = false;
+            continue;
+          }
+
+          let px = fx + x1 * depth;
+          let py = fy + y2 * depth;
+
+          // Cursor Gravity & Swirl Field
+          if (state.mouse.active) {
+            const dx = px - state.mouse.x;
+            const dy = py - state.mouse.y;
+            const distSq = dx * dx + dy * dy;
+            const fieldR = 195;
+            if (distSq < fieldR * fieldR && distSq > 1) {
+              const dist = Math.sqrt(distSq);
+              const falloff = 1 - dist / fieldR;
+              const push = falloff * 18;
+              const swirl = falloff * 16;
+              px += (dx / dist) * push - (dy / dist) * swirl;
+              py += (dy / dist) * push + (dx / dist) * swirl;
+            }
+          }
+
+          // Radial Shockwave Ripple
+          let shockBoost = 0;
+          for (let s = 0; s < state.shockwaves.length; s++) {
+            const sw = state.shockwaves[s];
+            const dx = px - sw.x;
+            const dy = py - sw.y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            const band = Math.abs(dist - sw.radius);
+            if (band < 75) {
+              const ripple = (1 - band / 75) * sw.strength;
+              px += (dx / (dist || 1)) * ripple * 25;
+              py += (dy / (dist || 1)) * ripple * 25;
+              shockBoost = Math.max(shockBoost, ripple);
+            }
+          }
+
+          // Crisp vector velocity micro-trail when morphing or moving briskly
+          if (n.hasPrev) {
+            const mvx = px - n.prevPx;
+            const mvy = py - n.prevPy;
+            const moveSq = mvx * mvx + mvy * mvy;
+            if (moveSq > 3.5 && moveSq < 2600) {
+              const col = n.color;
+              const trailAlpha = Math.min(0.42, (Math.sqrt(moveSq) / 28) * depth * 0.45);
+              ctx.strokeStyle = `rgba(${col[0]}, ${col[1]}, ${col[2]}, ${trailAlpha.toFixed(3)})`;
+              ctx.lineWidth = Math.max(0.6, n.size * depth * 0.72);
+              ctx.beginPath();
+              ctx.moveTo(n.prevPx, n.prevPy);
+              ctx.lineTo(px, py);
+              ctx.stroke();
+            }
+          }
+
+          n.prevPx = px;
+          n.prevPy = py;
+          n.hasPrev = true;
+          n.px = px;
+          n.py = py;
+          n.depth = depth;
+
+          const focalDist = Math.abs(depth - 0.94);
+          const bokehSpread = 1 + focalDist * 1.85;
+          const coreR = Math.max(0.55, n.size * depth * (1 + shockBoost * 0.9));
+          const alpha = Math.min(1, Math.max(0.10, (depth - 0.28) * 1.18) + shockBoost * 0.65);
+          n.alpha = alpha;
+
+          // Layer 1: High-res soft optical bloom sprite
+          const sprite = shockBoost > 0.35
+            ? shockSprite
+            : (n.isHero && depth > 0.85 ? heroSprites[n.paletteIndex] : glowSprites[n.paletteIndex]);
+          const drawSize = coreR * (6.4 + bokehSpread * 2.2);
+
+          ctx.globalAlpha = Math.min(1, alpha * 0.86);
+          ctx.drawImage(sprite, px - drawSize * 0.5, py - drawSize * 0.5, drawSize, drawSize);
+
+          // Layer 2: Razor-sharp specular pinpoint core for foreground nodes (crisp pixel finish)
+          if (depth > 0.72 || shockBoost > 0.2) {
+            const pinR = Math.max(0.55, coreR * 0.62);
+            ctx.globalAlpha = Math.min(1, alpha * 0.95);
+            ctx.fillStyle = '#ffffff';
+            ctx.beginPath();
+            ctx.arc(px, py, pinR, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          if (n.isHub && depth > 0.58 && activeHubs.length < 115) {
+            activeHubs.push(n);
+          }
+        }
+        ctx.globalAlpha = 1;
+
+        // 5. Crisp Multi-Toned Synaptic Filaments & Traveling Light Pulses
+        const maxLinkDist = minDim * 0.132;
+        const maxLinkDistSq = maxLinkDist * maxLinkDist;
+        ctx.lineWidth = 0.75;
+
+        for (let i = 0; i < activeHubs.length; i++) {
+          const a = activeHubs[i];
+          for (let j = i + 1; j < activeHubs.length; j++) {
+            const b = activeHubs[j];
+            const dx = a.px - b.px;
+            const dy = a.py - b.py;
+            const dSq = dx * dx + dy * dy;
+            if (dSq < maxLinkDistSq) {
+              const proximity = 1 - Math.sqrt(dSq) / maxLinkDist;
+              const lineAlpha = proximity * 0.26 * Math.min(a.alpha, b.alpha);
+              const r = (a.color[0] + b.color[0]) >> 1;
+              const g = (a.color[1] + b.color[1]) >> 1;
+              const bl = (a.color[2] + b.color[2]) >> 1;
+
+              ctx.strokeStyle = `rgba(${r}, ${g}, ${bl}, ${lineAlpha.toFixed(3)})`;
+              ctx.beginPath();
+              ctx.moveTo(a.px, a.py);
+              ctx.lineTo(b.px, b.py);
+              ctx.stroke();
+
+              if (state.pulses.length < 20 && proximity > 0.42 && Math.random() < 0.0009) {
+                state.pulses.push({ a, b, progress: 0, speed: 1.5 + Math.random() * 1.4 });
+              }
+            }
+          }
+        }
+
+        // Traveling synaptic sparks
+        for (let p = state.pulses.length - 1; p >= 0; p--) {
+          const pulse = state.pulses[p];
+          pulse.progress += dt * pulse.speed;
+          if (pulse.progress >= 1) {
+            state.pulses.splice(p, 1);
+            continue;
+          }
+          const px = lerp(pulse.a.px, pulse.b.px, pulse.progress);
+          const py = lerp(pulse.a.py, pulse.b.py, pulse.progress);
+          const fade = Math.sin(pulse.progress * Math.PI);
+          const size = 18 * fade;
+          ctx.globalAlpha = fade * 0.95;
+          ctx.drawImage(shockSprite, px - size * 0.5, py - size * 0.5, size, size);
+        }
+        ctx.globalAlpha = 1;
+
+        // 6. Shockwave Halo Rings
+        for (let s = 0; s < state.shockwaves.length; s++) {
+          const sw = state.shockwaves[s];
+          ctx.strokeStyle = `rgba(120, 238, 255, ${(sw.strength * 0.25).toFixed(3)})`;
+          ctx.lineWidth = 1.25;
+          ctx.beginPath();
+          ctx.arc(sw.x, sw.y, sw.radius, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
+        // 7. Subtle Edge Vignette + Micro-Dither Film Grain (zero gradient banding)
+        ctx.globalCompositeOperation = 'source-over';
+        const vigR = Math.max(w, h) * 0.80;
+        const vig = ctx.createRadialGradient(w * 0.5, h * 0.5, vigR * 0.48, w * 0.5, h * 0.5, vigR);
+        vig.addColorStop(0, 'rgba(2, 4, 10, 0)');
+        vig.addColorStop(1, 'rgba(1, 2, 6, 0.55)');
+        ctx.fillStyle = vig;
+        ctx.fillRect(0, 0, w, h);
+
+        if (ditherPattern) {
+          ctx.fillStyle = ditherPattern;
+          ctx.fillRect(0, 0, w, h);
+        }
+
+        requestAnimationFrame(render);
+      }
+
+      /* --------------------------------------------------------------------------
+       * 8. BOOTSTRAP
+       * -------------------------------------------------------------------------- */
+      window.onload = function () {
+        resizeCanvas();
+        ditherPattern = createDitherPattern();
+        state.mouse.x = state.mouse.targetX = state.width * 0.5;
+        state.mouse.y = state.mouse.targetY = state.height * 0.5;
+        state.floater.x = state.width * 0.5;
+        state.floater.y = state.height * 0.5;
+        requestAnimationFrame(render);
+      };
+    })();
+  </script>
+</body>
+</html>

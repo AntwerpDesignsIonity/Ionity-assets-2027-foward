@@ -1,0 +1,170 @@
+{
+  "name": "IONITY OFFICIAL — SPLITZ v0.5 Unified Alphanumeric & 5-Set Segment Protocol",
+  "slug": "splitz-text-protocol",
+  "version": "0.5",
+  "updated": "2026-12-25",
+  "author": "Johan Wilhelm van Antwerp | Ionity Global (Pty) Ltd | AEDI",
+  "governance": "Policy 986 AED",
+  "license": "AED 900",
+  "canonical_host": "https://text.ionity.co.za",
+  "policy_id": "986aed",
+  "description": "SPLITZ unified 1-9 alphanumeric contact-point stencil codec, POLICY-986aed 5-set (5-5-5-5-6) segment coordinates, stroke weights, Text-Stencil ANSI dialect and PUA encoding — plus the site manifests, schema, MCP definitions, font, specimen, wiki and unified icon pack.",
+  "endpoints": {
+    "site": "https://text.ionity.co.za/",
+    "spec": "https://text.ionity.co.za/ionity.schema.json",
+    "mcp_manifest": "https://text.ionity.co.za/ionity.mcp.json",
+    "mcp_endpoint": "https://text.ionity.co.za/api/mcp",
+    "discovery": "https://text.ionity.co.za/.well-known/ionity-text.json",
+    "font": "https://text.ionity.co.za/packs/SPLITZ-v0.5.ttf",
+    "wiki": "https://text.ionity.co.za/wiki/",
+    "icon_pack": "https://text.ionity.co.za/unified-icon-pack/"
+  },
+  "counts": {
+    "total": 27,
+    "icons": 14,
+    "packs": 2,
+    "site": 8,
+    "wiki": 2
+  },
+  "notes": [
+    "branding/ionity-official-banner.svg and branding/ionity-official-lockup-dark.svg are referenced by the live icon-pack page but return HTTP 404 on text.ionity.co.za and index.ionity.co.za — not included.",
+    "Fetched from https://text.ionity.co.za on 2026-12-25 (snapshot). Canonical source remains the live host."
+  ],
+  "files": [
+    {
+      "path": "icons/ionity-favicon.svg",
+      "bytes": 1527,
+      "sha256": "f747ffafca3657109ae60816d423c580de34213816de44fece34dc86f4b06955"
+    },
+    {
+      "path": "icons/ionity-logo-primary-clean.svg",
+      "bytes": 550,
+      "sha256": "419a28a3892b09e37a347b8da6b844f5567bd0ef329db1f7db6a2271fd5765ff"
+    },
+    {
+      "path": "icons/ionity-node-mark-transparent.svg",
+      "bytes": 1186,
+      "sha256": "5f38f0e9956a9112eb5fbb9145a123a969415beb6cca1f747f2cb42827866722"
+    },
+    {
+      "path": "icons/ionity-orbit-logo.svg",
+      "bytes": 1984,
+      "sha256": "0fc4ec4932bc4e16a415c0fc8be3cb2d57a13676081f4bcb990f8c961dbfa456"
+    },
+    {
+      "path": "icons/ionity-splitz-code.svg",
+      "bytes": 1114,
+      "sha256": "66429e3f4eb56c923a4095f20600209e942567418546a3ab2fa76d24e31a7f6c"
+    },
+    {
+      "path": "icons/ionity-splitz-icon-128.png",
+      "bytes": 1080,
+      "sha256": "80819869ce16e9b4fc30dec722369b4c41334414040854f188506513c33cf491"
+    },
+    {
+      "path": "icons/ionity-splitz-icon-192.png",
+      "bytes": 1595,
+      "sha256": "ce17419984e2535a5afb7fffe6468f491403af1fb4311a8028ee637d5bd3efce"
+    },
+    {
+      "path": "icons/ionity-splitz-icon-512.png",
+      "bytes": 5250,
+      "sha256": "3dd999cb87d070664fe8c404ae5a00eff04e4acb625a023c67f5a715cb08be6b"
+    },
+    {
+      "path": "icons/ionity-splitz-icon-dark.svg",
+      "bytes": 1403,
+      "sha256": "4c04fb3dbc1830aa730741bf6ec4e8497e3390eed0f837bcffcb965e8aef85a1"
+    },
+    {
+      "path": "icons/ionity-splitz-icon.svg",
+      "bytes": 1403,
+      "sha256": "9c4103e873d0958132383b883042abbf87ce99e78067e1a2028b40c550f7444f"
+    },
+    {
+      "path": "icons/ionity-splitz-maskable-512.png",
+      "bytes": 4224,
+      "sha256": "71a1a6740c31a7fab1441557adb8e066a0087b9bc0d26c76edd4c92b729474e5"
+    },
+    {
+      "path": "icons/ionity-splitz-phase.svg",
+      "bytes": 904,
+      "sha256": "dcff6d5573901b733f54a17b95df23ad8b1857b485e636ca3ccc64a1daf8ae7c"
+    },
+    {
+      "path": "icons/ionity-wordmark-transparent-dark.svg",
+      "bytes": 10796,
+      "sha256": "8f9b0f11ddc7e0d0051c781addb210ec42b494f659e4abb01033f2c62f531a18"
+    },
+    {
+      "path": "icons/ionity-wordmark-transparent-light.svg",
+      "bytes": 10788,
+      "sha256": "add84cd5c4722b412bccba9ced4bd42d79609b800f487d48fa40e1375c611452"
+    },
+    {
+      "path": "packs/SPLITZ-v0.5-specimen.png",
+      "bytes": 112245,
+      "sha256": "256c85127b53095ce59a24483a5d6a233d787a8c779bde0eba3283bbae6ede91"
+    },
+    {
+      "path": "packs/SPLITZ-v0.5.ttf",
+      "bytes": 17432,
+      "sha256": "82cae8a55cd36fad1c135806d0d096022e4384a7ba21e43ce43c576159a35fff"
+    },
+    {
+      "path": "site/index.html",
+      "bytes": 27437,
+      "sha256": "66645b5026d8e4af53ca031ee6011d537847d44da087f52b64f38cdb5f888333"
+    },
+    {
+      "path": "site/ionity-api.js",
+      "bytes": 5402,
+      "sha256": "64a63494086e34c8423f863c5d646c2b5b1435a2262a4c20407c3e37e063d7fc"
+    },
+    {
+      "path": "site/ionity-static.js",
+      "bytes": 1610,
+      "sha256": "d9adf23264f59e6f818fcebc99ce3d83335071fb57fc9fde855a482228c3a3bf"
+    },
+    {
+      "path": "site/ionity-text.json",
+      "bytes": 493,
+      "sha256": "5d71017ca47ffc0bf98186a108891cc8f0d112b2d633c4da7f7121a7df6aa17c"
+    },
+    {
+      "path": "site/ionity.mcp.json",
+      "bytes": 7730,
+      "sha256": "c2169cf310314cfc34728a25c8f10c4ec9b478c389efbc9475cefcfbf27cb0ce"
+    },
+    {
+      "path": "site/ionity.schema.json",
+      "bytes": 5799,
+      "sha256": "34c93bdc0b3dbd7118c3c36983ea86567ef23f3f1c18f6eeec5ed9d1c08f3ca5"
+    },
+    {
+      "path": "site/search.json",
+      "bytes": 808,
+      "sha256": "897e7ee70197b594f7d9dbaae236aedc4cd26d2744d9dbede72c95b1a8be4472"
+    },
+    {
+      "path": "site/splitz.css",
+      "bytes": 208,
+      "sha256": "89f22dfa2326bdc16a14c79a3b88bee5bdf4e11ae2be9625ef1b2a42f9301fe6"
+    },
+    {
+      "path": "unified-icon-pack.html",
+      "bytes": 8631,
+      "sha256": "00c2c60af35dfd17a6043674bcba67d4a420501c7b14d6d0add518dbc40069bd"
+    },
+    {
+      "path": "wiki/index.html",
+      "bytes": 15805,
+      "sha256": "96e6207c7658a0f65ce48870b7c9162851ed6652639edce2c68310fece79dd9f"
+    },
+    {
+      "path": "wiki/IONITY-POLICY-986aed-POC.md",
+      "bytes": 4144,
+      "sha256": "33a66f62e5e456262dac41a9094d3ccfc6761feb53e243c36d220282a497de9b"
+    }
+  ]
+}
